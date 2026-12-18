@@ -1,7 +1,9 @@
 {
- "generated_at_taipei": "2026-12-19 02:27",
+ "generated_at_taipei": "2026-12-19 02:52",
  "source": "FinMind API v4（源 TWSE／TPEx／TAIFEX）",
- "errors": [],
+ "errors": [
+  "US ^RUT: list index out of range"
+ ],
  "taiex": {
   "id": "TAIEX",
   "name": "加權指數",
@@ -345,6 +347,204 @@
    }
   ]
  },
+ "tsmc_revenue": {
+  "period": "2026-11",
+  "announced": "2026-12-10",
+  "revenue_100m": 5619.07,
+  "mom_pct": -4.26,
+  "yoy_pct": 63.53
+ },
+ "gold_spot": {
+  "time_utc": "2026-12-18 18:30:00",
+  "price": 3658.9
+ },
+ "us_quotes": [
+  {
+   "id": "^GSPC",
+   "name": "S&P 500",
+   "date": "2026-12-17",
+   "close": 7196.6,
+   "prev_close": 6974.08,
+   "chg": 222.52,
+   "chg_pct": 3.19,
+   "high": 7198.5,
+   "low": 7055.47
+  },
+  {
+   "id": "^DJI",
+   "name": "Dow",
+   "date": "2026-12-17",
+   "close": 48973.79,
+   "prev_close": 47916.42,
+   "chg": 1057.37,
+   "chg_pct": 2.21,
+   "high": 48985.3,
+   "low": 48154.67
+  },
+  {
+   "id": "^IXIC",
+   "name": "Nasdaq",
+   "date": "2026-12-17",
+   "close": 24420.18,
+   "prev_close": 23448.5,
+   "chg": 971.68,
+   "chg_pct": 4.14,
+   "high": 24424.71,
+   "low": 23860.51
+  },
+  {
+   "id": "^VIX",
+   "name": "VIX",
+   "date": "2026-12-17",
+   "close": 20.38,
+   "prev_close": 23.77,
+   "chg": -3.39,
+   "chg_pct": -14.26,
+   "high": 22.76,
+   "low": 20.05
+  },
+  {
+   "id": "^SOX",
+   "name": "費半 SOX",
+   "date": "2026-12-17",
+   "close": 10180.03,
+   "prev_close": 9369.93,
+   "chg": 810.1,
+   "chg_pct": 8.65,
+   "high": 10197.12,
+   "low": 9747.93
+  },
+  {
+   "id": "TSM",
+   "name": "TSM",
+   "date": "2026-12-17",
+   "close": 357.07,
+   "prev_close": 333.4,
+   "chg": 23.67,
+   "chg_pct": 7.1,
+   "high": 357.82,
+   "low": 343.6
+  },
+  {
+   "id": "NVDA",
+   "name": "NVDA",
+   "date": "2026-12-17",
+   "close": 137.77,
+   "prev_close": 123.28,
+   "chg": 14.49,
+   "chg_pct": 11.75,
+   "high": 138.46,
+   "low": 130.35
+  },
+  {
+   "id": "AMD",
+   "name": "AMD",
+   "date": "2026-12-17",
+   "close": 507.18,
+   "prev_close": 454.45,
+   "chg": 52.73,
+   "chg_pct": 11.6,
+   "high": 509.38,
+   "low": 471.92
+  },
+  {
+   "id": "AVGO",
+   "name": "AVGO",
+   "date": "2026-12-17",
+   "close": 389.05,
+   "prev_close": 360.68,
+   "chg": 28.37,
+   "chg_pct": 7.87,
+   "high": 389.64,
+   "low": 368.0
+  },
+  {
+   "id": "MU",
+   "name": "MU",
+   "date": "2026-12-17",
+   "close": 859.81,
+   "prev_close": 801.79,
+   "chg": 58.02,
+   "chg_pct": 7.24,
+   "high": 877.0,
+   "low": 811.67
+  },
+  {
+   "id": "MSFT",
+   "name": "MSFT",
+   "date": "2026-12-17",
+   "close": 439.2,
+   "prev_close": 422.29,
+   "chg": 16.91,
+   "chg_pct": 4.0,
+   "high": 441.96,
+   "low": 430.91
+  },
+  {
+   "id": "META",
+   "name": "META",
+   "date": "2026-12-17",
+   "close": 703.8,
+   "prev_close": 677.91,
+   "chg": 25.89,
+   "chg_pct": 3.82,
+   "high": 712.45,
+   "low": 687.5
+  },
+  {
+   "id": "GOOGL",
+   "name": "GOOGL",
+   "date": "2026-12-17",
+   "close": 279.92,
+   "prev_close": 266.0,
+   "chg": 13.92,
+   "chg_pct": 5.23,
+   "high": 280.85,
+   "low": 270.91
+  },
+  {
+   "id": "AAPL",
+   "name": "AAPL",
+   "date": "2026-12-17",
+   "close": 328.73,
+   "prev_close": 326.57,
+   "chg": 2.16,
+   "chg_pct": 0.66,
+   "high": 329.9,
+   "low": 324.96
+  },
+  {
+   "id": "AMZN",
+   "name": "AMZN",
+   "date": "2026-12-17",
+   "close": 259.43,
+   "prev_close": 250.29,
+   "chg": 9.14,
+   "chg_pct": 3.65,
+   "high": 260.3,
+   "low": 253.87
+  }
+ ],
+ "us_yields": [
+  {
+   "name": "美 2 年",
+   "date": "2026-12-17",
+   "value": 4.81,
+   "chg_bp": 10.0
+  },
+  {
+   "name": "美 10 年",
+   "date": "2026-12-17",
+   "value": 4.99,
+   "chg_bp": 9.0
+  },
+  {
+   "name": "美 30 年",
+   "date": "2026-12-17",
+   "value": 5.38,
+   "chg_bp": 8.0
+  }
+ ],
  "stocks": [
   {
    "id": "2330",
@@ -388,6 +588,11 @@
    "holding": {
     "date": "2026-12-18",
     "foreign_holding_pct": 67.39
+   },
+   "sbl": {
+    "date": "2026-12-18",
+    "sbl_balance_lots": 12664,
+    "sbl_change_lots": -736
    }
   },
   {
@@ -432,6 +637,11 @@
    "holding": {
     "date": "2026-12-18",
     "foreign_holding_pct": 39.7
+   },
+   "sbl": {
+    "date": "2026-12-18",
+    "sbl_balance_lots": 83525,
+    "sbl_change_lots": -3345
    }
   },
   {
@@ -476,6 +686,11 @@
    "holding": {
     "date": "2026-12-18",
     "foreign_holding_pct": 51.58
+   },
+   "sbl": {
+    "date": "2026-12-18",
+    "sbl_balance_lots": 8998,
+    "sbl_change_lots": 126
    }
   },
   {
@@ -520,6 +735,11 @@
    "holding": {
     "date": "2026-12-18",
     "foreign_holding_pct": 58.21
+   },
+   "sbl": {
+    "date": "2026-12-18",
+    "sbl_balance_lots": 10653,
+    "sbl_change_lots": -137
    }
   },
   {
@@ -564,6 +784,11 @@
    "holding": {
     "date": "2026-12-18",
     "foreign_holding_pct": 21.48
+   },
+   "sbl": {
+    "date": "2026-12-18",
+    "sbl_balance_lots": 73784,
+    "sbl_change_lots": -2
    }
   },
   {
@@ -608,6 +833,11 @@
    "holding": {
     "date": "2026-12-18",
     "foreign_holding_pct": 18.51
+   },
+   "sbl": {
+    "date": "2026-12-18",
+    "sbl_balance_lots": 113928,
+    "sbl_change_lots": -1049
    }
   },
   {
@@ -652,6 +882,11 @@
    "holding": {
     "date": "2026-12-18",
     "foreign_holding_pct": 23.68
+   },
+   "sbl": {
+    "date": "2026-12-18",
+    "sbl_balance_lots": 36265,
+    "sbl_change_lots": -451
    }
   },
   {
@@ -696,6 +931,11 @@
    "holding": {
     "date": "2026-12-18",
     "foreign_holding_pct": 38.08
+   },
+   "sbl": {
+    "date": "2026-12-18",
+    "sbl_balance_lots": 155543,
+    "sbl_change_lots": -427
    }
   },
   {
@@ -740,6 +980,11 @@
    "holding": {
     "date": "2026-12-18",
     "foreign_holding_pct": 19.18
+   },
+   "sbl": {
+    "date": "2026-12-18",
+    "sbl_balance_lots": 36548,
+    "sbl_change_lots": -506
    }
   },
   {
@@ -784,6 +1029,11 @@
    "holding": {
     "date": "2026-12-18",
     "foreign_holding_pct": 74.26
+   },
+   "sbl": {
+    "date": "2026-12-18",
+    "sbl_balance_lots": 29417,
+    "sbl_change_lots": -177
    }
   }
  ]
