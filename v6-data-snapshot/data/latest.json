@@ -1,8 +1,8 @@
 {
- "generated_at_taipei": "2026-12-19 02:52",
+ "generated_at_taipei": "2026-12-19 03:13",
  "source": "FinMind API v4（源 TWSE／TPEx／TAIFEX）",
  "errors": [
-  "US ^RUT: list index out of range"
+  "FMP NQUSD: HTTP 402"
  ],
  "taiex": {
   "id": "TAIEX",
@@ -545,6 +545,970 @@
    "chg_bp": 8.0
   }
  ],
+ "fmp": {
+  "quotes": [
+   {
+    "symbol": "^RUT",
+    "name": "Russell 2000",
+    "kind": "指數",
+    "price": 2688.69571,
+    "prev_close": 2667.86267,
+    "chg": 20.83304,
+    "chg_pct": 0.78089,
+    "low": 2654.66864,
+    "high": 2702.07371,
+    "time_taipei": "12/19 03:13"
+   },
+   {
+    "symbol": "^VIX",
+    "name": "VIX",
+    "kind": "指數",
+    "price": 17.78,
+    "prev_close": 20.38,
+    "chg": -2.6,
+    "chg_pct": -12.75761,
+    "low": 17.78,
+    "high": 21.19,
+    "time_taipei": "12/19 03:13"
+   },
+   {
+    "symbol": "^N225",
+    "name": "日經 225",
+    "kind": "指數",
+    "price": 60482.35,
+    "prev_close": 59765.96,
+    "chg": 716.39,
+    "chg_pct": 1.19866,
+    "low": 60168.13,
+    "high": 60915.44,
+    "time_taipei": "12/18 14:45"
+   },
+   {
+    "symbol": "^HSI",
+    "name": "恆生",
+    "kind": "指數",
+    "price": 22006.64,
+    "prev_close": 21872.68,
+    "chg": 133.96,
+    "chg_pct": 0.61245,
+    "low": 21929.93,
+    "high": 22194.42,
+    "time_taipei": "12/18 16:09"
+   },
+   {
+    "symbol": "ESUSD",
+    "name": "E-mini S&P 500 期貨",
+    "kind": "期貨",
+    "price": 7366,
+    "prev_close": 7260.75,
+    "chg": 105.25,
+    "chg_pct": 1.44957,
+    "low": 7218.5,
+    "high": 7383.75,
+    "time_taipei": "12/19 03:03"
+   },
+   {
+    "symbol": "BZUSD",
+    "name": "Brent 原油期貨（近月）",
+    "kind": "期貨",
+    "price": 90.2,
+    "prev_close": 89.66,
+    "chg": 0.54,
+    "chg_pct": 0.60228,
+    "low": 88.47,
+    "high": 90.68,
+    "time_taipei": "12/19 03:13"
+   },
+   {
+    "symbol": "GCUSD",
+    "name": "黃金期貨（近月）",
+    "kind": "期貨",
+    "price": 3674.6,
+    "prev_close": 3734.6,
+    "chg": -60,
+    "chg_pct": -1.6066,
+    "low": 3645.3,
+    "high": 3731.8,
+    "time_taipei": "12/19 03:03"
+   },
+   {
+    "symbol": "XAUUSD",
+    "name": "黃金現貨",
+    "kind": "現貨",
+    "price": 3656.31,
+    "prev_close": 3695.06,
+    "chg": -38.75,
+    "chg_pct": -1.0487,
+    "low": 3627.755,
+    "high": 3712.645,
+    "time_taipei": "12/19 03:13"
+   },
+   {
+    "symbol": "USDTWD",
+    "name": "USD/TWD",
+    "kind": "外匯",
+    "price": 33.081,
+    "prev_close": 33.105,
+    "chg": -0.02399823,
+    "chg_pct": -0.07249126,
+    "low": 33.037,
+    "high": 33.167,
+    "time_taipei": "12/19 03:13"
+   },
+   {
+    "symbol": "USDJPY",
+    "name": "USD/JPY",
+    "kind": "外匯",
+    "price": 161.599,
+    "prev_close": 161.455,
+    "chg": 0.144,
+    "chg_pct": 0.08918894,
+    "low": 160.774,
+    "high": 161.773,
+    "time_taipei": "12/19 03:13"
+   },
+   {
+    "symbol": "USDCNH",
+    "name": "USD/CNH",
+    "kind": "外匯",
+    "price": 6.70937,
+    "prev_close": 6.71275,
+    "chg": -0.00338,
+    "chg_pct": -0.05035194,
+    "low": 6.70346,
+    "high": 6.71405,
+    "time_taipei": "12/19 03:13"
+   },
+   {
+    "symbol": "USDKRW",
+    "name": "USD/KRW",
+    "kind": "外匯",
+    "price": 1339.37,
+    "prev_close": 1337.13,
+    "chg": 2.24,
+    "chg_pct": 0.16752,
+    "low": 1334.96,
+    "high": 1346.79,
+    "time_taipei": "12/19 03:13"
+   },
+   {
+    "symbol": "EURUSD",
+    "name": "EUR/USD",
+    "kind": "外匯",
+    "price": 1.06851,
+    "prev_close": 1.07252,
+    "chg": -0.00401,
+    "chg_pct": -0.37389,
+    "low": 1.06698,
+    "high": 1.0746,
+    "time_taipei": "12/19 03:13"
+   },
+   {
+    "symbol": "GBPUSD",
+    "name": "GBP/USD",
+    "kind": "外匯",
+    "price": 1.27855,
+    "prev_close": 1.27882,
+    "chg": -0.00027,
+    "chg_pct": -0.02111321,
+    "low": 1.2764,
+    "high": 1.28181,
+    "time_taipei": "12/19 03:13"
+   },
+   {
+    "symbol": "USDCAD",
+    "name": "USD/CAD",
+    "kind": "外匯",
+    "price": 1.44134,
+    "prev_close": 1.44402,
+    "chg": -0.00268,
+    "chg_pct": -0.18559,
+    "low": 1.44088,
+    "high": 1.44502,
+    "time_taipei": "12/19 03:13"
+   },
+   {
+    "symbol": "USDSEK",
+    "name": "USD/SEK",
+    "kind": "外匯",
+    "price": 10.52762,
+    "prev_close": 10.54726,
+    "chg": -0.01964032,
+    "chg_pct": -0.18621,
+    "low": 10.51062,
+    "high": 10.56627,
+    "time_taipei": "12/19 03:13"
+   },
+   {
+    "symbol": "USDCHF",
+    "name": "USD/CHF",
+    "kind": "外匯",
+    "price": 0.86793,
+    "prev_close": 0.86656,
+    "chg": 0.00137004,
+    "chg_pct": 0.1581,
+    "low": 0.86478,
+    "high": 0.87027,
+    "time_taipei": "12/19 03:13"
+   }
+  ],
+  "earnings": [
+   {
+    "symbol": "NVDA",
+    "next_date": "2027-02-24",
+    "eps_est": 2.87,
+    "rev_est": 130049400000,
+    "last_date": "2026-11-17",
+    "eps_actual": 2.68,
+    "eps_est_last": 2.49,
+    "rev_actual": 115844000000,
+    "rev_est_last": 109280400000
+   },
+   {
+    "symbol": "AVGO",
+    "next_date": "2027-03-03",
+    "eps_est": 4.25,
+    "rev_est": 38519100000,
+    "last_date": "2026-12-09",
+    "eps_actual": 3.91,
+    "eps_est_last": 3.83,
+    "rev_actual": 35442000000,
+    "rev_est_last": 34889470000
+   },
+   {
+    "symbol": "MU",
+    "next_date": "2027-03-24",
+    "eps_est": 43.15,
+    "rev_est": 67990030000,
+    "last_date": "2026-12-17",
+    "eps_actual": 39.93,
+    "eps_est_last": 38.5,
+    "rev_actual": 63613000000,
+    "rev_est_last": 62280090000
+   },
+   {
+    "symbol": "AMD",
+    "next_date": "2027-02-02",
+    "eps_est": 2.9,
+    "rev_est": 17083740000,
+    "last_date": "2026-11-03",
+    "eps_actual": 2.09,
+    "eps_est_last": 1.95,
+    "rev_actual": 13377000000,
+    "rev_est_last": 13099620000
+   },
+   {
+    "symbol": "TSM",
+    "next_date": "2027-01-21",
+    "eps_est": 5.17,
+    "rev_est": 52580010000,
+    "last_date": "2026-10-15",
+    "eps_actual": 4.6,
+    "eps_est_last": 4.45,
+    "rev_actual": 46059610000,
+    "rev_est_last": 45667070000
+   },
+   {
+    "symbol": "MSFT",
+    "next_date": "2027-01-27",
+    "eps_est": 4.86,
+    "rev_est": 96675290000,
+    "last_date": "2026-10-28",
+    "eps_actual": 4.89,
+    "eps_est_last": 4.72,
+    "rev_actual": 92279000000,
+    "rev_est_last": 90616650000
+   },
+   {
+    "symbol": "GOOGL",
+    "next_date": "2027-02-03",
+    "eps_est": 3.13,
+    "rev_est": 142321000000,
+    "last_date": "2026-10-28",
+    "eps_actual": 2.12,
+    "eps_est_last": 3.02,
+    "rev_actual": 127577000000,
+    "rev_est_last": 128001400000
+   },
+   {
+    "symbol": "AMZN",
+    "next_date": "2027-02-04",
+    "eps_est": 2.47,
+    "rev_est": 245148700000,
+    "last_date": "2026-10-29",
+    "eps_actual": 1.89,
+    "eps_est_last": 1.97,
+    "rev_actual": 201944000000,
+    "rev_est_last": 202222400000
+   },
+   {
+    "symbol": "META",
+    "next_date": "2027-01-27",
+    "eps_est": 8.38,
+    "rev_est": 75064440000,
+    "last_date": "2026-10-21",
+    "eps_actual": 7.4,
+    "eps_est_last": 6.54,
+    "rev_actual": 64601000000,
+    "rev_est_last": 63343010000
+   },
+   {
+    "symbol": "AAPL",
+    "next_date": "2027-02-04",
+    "eps_est": 2.94,
+    "rev_est": 156172600000,
+    "last_date": "2026-11-02",
+    "eps_actual": 2.05,
+    "eps_est_last": 1.99,
+    "rev_actual": 114477000000,
+    "rev_est_last": 113404200000
+   },
+   {
+    "symbol": "NKE",
+    "next_date": "2027-03-30",
+    "eps_est": 0.2422,
+    "rev_est": 10134720000,
+    "last_date": "2026-12-17",
+    "eps_actual": 0.37,
+    "eps_est_last": 0.3859,
+    "rev_actual": 11023000000,
+    "rev_est_last": 11109180000
+   },
+   {
+    "symbol": "FDX",
+    "next_date": "2027-02-02",
+    "eps_est": 6.46,
+    "rev_est": 25516640000,
+    "last_date": "2026-10-28",
+    "eps_actual": 3.74,
+    "eps_est_last": 3.34,
+    "rev_actual": 22855000000,
+    "rev_est_last": 22549450000
+   },
+   {
+    "symbol": "COST",
+    "next_date": "2027-03-04",
+    "eps_est": 4.89,
+    "rev_est": 76523320000,
+    "last_date": "2026-12-10",
+    "eps_actual": 4.93,
+    "eps_est_last": 4.95,
+    "rev_actual": 75767000000,
+    "rev_est_last": 74897050000
+   },
+   {
+    "symbol": "WMT",
+    "next_date": "2027-02-18",
+    "eps_est": 0.77,
+    "rev_est": 200249300000,
+    "last_date": "2026-11-19",
+    "eps_actual": 0.65,
+    "eps_est_last": 0.638,
+    "rev_actual": 188835000000,
+    "rev_est_last": 187378800000
+   },
+   {
+    "symbol": "TGT",
+    "next_date": "2027-03-02",
+    "eps_est": 2.65,
+    "rev_est": 32083240000,
+    "last_date": "2026-11-18",
+    "eps_actual": 2.65,
+    "eps_est_last": 2.09,
+    "rev_actual": 27067000000,
+    "rev_est_last": 26532790000
+   }
+  ],
+  "calendar": [
+   {
+    "time_taipei": "12/16 08:00",
+    "sort": "2026-12-16T08:00:00+08:00",
+    "event": "G20 Meeting",
+    "impact": "High",
+    "actual": null,
+    "estimate": null,
+    "previous": null,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/16 20:00",
+    "sort": "2026-12-16T20:00:00+08:00",
+    "event": "MBA 30-Year Mortgage Rate (Dec/11)",
+    "impact": "Medium",
+    "actual": 7.32,
+    "estimate": null,
+    "previous": 7.35,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/16 21:30",
+    "sort": "2026-12-16T21:30:00+08:00",
+    "event": "Retail Sales Control Group MoM (Nov)",
+    "impact": "High",
+    "actual": 0.7,
+    "estimate": 0.4,
+    "previous": 0.4,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/16 21:30",
+    "sort": "2026-12-16T21:30:00+08:00",
+    "event": "Retail Sales YoY (Nov)",
+    "impact": "High",
+    "actual": 6.2,
+    "estimate": 6.7,
+    "previous": 6.9,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/16 21:30",
+    "sort": "2026-12-16T21:30:00+08:00",
+    "event": "Retail Sales Ex Gas/Autos MoM (Nov)",
+    "impact": "High",
+    "actual": 0.7,
+    "estimate": 0.2,
+    "previous": 0.4,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/16 21:30",
+    "sort": "2026-12-16T21:30:00+08:00",
+    "event": "Retail Sales Ex Autos MoM (Nov)",
+    "impact": "High",
+    "actual": 0,
+    "estimate": -0.1,
+    "previous": 0.6,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/16 21:30",
+    "sort": "2026-12-16T21:30:00+08:00",
+    "event": "Retail Sales MoM (Nov)",
+    "impact": "High",
+    "actual": 0,
+    "estimate": -0.1,
+    "previous": 0.3,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/16 22:00",
+    "sort": "2026-12-16T22:00:00+08:00",
+    "event": "Fed Bowman Speech",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": null,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/16 22:15",
+    "sort": "2026-12-16T22:15:00+08:00",
+    "event": "Industrial Production MoM (Nov)",
+    "impact": "Medium",
+    "actual": -0.1,
+    "estimate": 0.1,
+    "previous": -0.4,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/16 22:45",
+    "sort": "2026-12-16T22:45:00+08:00",
+    "event": "S&P Global Composite PMI (Dec)",
+    "impact": "Medium",
+    "actual": 51.3,
+    "estimate": null,
+    "previous": 53.7,
+    "unit": "Points"
+   },
+   {
+    "time_taipei": "12/16 22:45",
+    "sort": "2026-12-16T22:45:00+08:00",
+    "event": "S&P Global Manufacturing PMI (Dec)",
+    "impact": "High",
+    "actual": 52.2,
+    "estimate": 54,
+    "previous": 53.8,
+    "unit": "Points"
+   },
+   {
+    "time_taipei": "12/16 22:45",
+    "sort": "2026-12-16T22:45:00+08:00",
+    "event": "S&P Global Services PMI (Dec)",
+    "impact": "High",
+    "actual": 51.7,
+    "estimate": 54.5,
+    "previous": 53.8,
+    "unit": "Points"
+   },
+   {
+    "time_taipei": "12/16 23:00",
+    "sort": "2026-12-16T23:00:00+08:00",
+    "event": "NAHB Housing Market Index (Dec)",
+    "impact": "Medium",
+    "actual": 24,
+    "estimate": 26,
+    "previous": 25,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/16 23:00",
+    "sort": "2026-12-16T23:00:00+08:00",
+    "event": "Business Inventories MoM (Oct)",
+    "impact": "Medium",
+    "actual": 0.7,
+    "estimate": 0.7,
+    "previous": 0.7,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/16 23:30",
+    "sort": "2026-12-16T23:30:00+08:00",
+    "event": "EIA Gasoline Stocks Change (Dec/11)",
+    "impact": "Medium",
+    "actual": 3.109,
+    "estimate": 2.1,
+    "previous": 4.42,
+    "unit": "M"
+   },
+   {
+    "time_taipei": "12/16 23:30",
+    "sort": "2026-12-16T23:30:00+08:00",
+    "event": "EIA Crude Oil Stocks Change (Dec/11)",
+    "impact": "Medium",
+    "actual": -2.074,
+    "estimate": 0.9,
+    "previous": 2.36,
+    "unit": "M"
+   },
+   {
+    "time_taipei": "12/17 21:30",
+    "sort": "2026-12-17T21:30:00+08:00",
+    "event": "Continuing Jobless Claims (Dec/05)",
+    "impact": "High",
+    "actual": 1683,
+    "estimate": 1673,
+    "previous": 1653,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/17 21:30",
+    "sort": "2026-12-17T21:30:00+08:00",
+    "event": "Building Permits (Nov)",
+    "impact": "High",
+    "actual": 1.191,
+    "estimate": 1.315,
+    "previous": 1.297,
+    "unit": "M"
+   },
+   {
+    "time_taipei": "12/17 21:30",
+    "sort": "2026-12-17T21:30:00+08:00",
+    "event": "Import Prices MoM (Nov)",
+    "impact": "Medium",
+    "actual": 0.8,
+    "estimate": -0.4,
+    "previous": 1.1,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/17 21:30",
+    "sort": "2026-12-17T21:30:00+08:00",
+    "event": "Jobless Claims 4-Week Average (Dec/12)",
+    "impact": "High",
+    "actual": 187,
+    "estimate": 189,
+    "previous": 192.25,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/17 21:30",
+    "sort": "2026-12-17T21:30:00+08:00",
+    "event": "Building Permits MoM (Nov)",
+    "impact": "Medium",
+    "actual": -8.2,
+    "estimate": 0.9,
+    "previous": -7.2,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/17 21:30",
+    "sort": "2026-12-17T21:30:00+08:00",
+    "event": "Export Prices MoM (Nov)",
+    "impact": "Medium",
+    "actual": -0.7,
+    "estimate": -0.8,
+    "previous": 1.3,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/17 21:30",
+    "sort": "2026-12-17T21:30:00+08:00",
+    "event": "Initial Jobless Claims (Dec/12)",
+    "impact": "High",
+    "actual": 181,
+    "estimate": 194,
+    "previous": 195,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/17 21:30",
+    "sort": "2026-12-17T21:30:00+08:00",
+    "event": "Housing Starts MoM (Nov)",
+    "impact": "Medium",
+    "actual": -7.1,
+    "estimate": -2.2,
+    "previous": 7.1,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/17 21:30",
+    "sort": "2026-12-17T21:30:00+08:00",
+    "event": "Philadelphia Fed Manufacturing Index (Dec)",
+    "impact": "Medium",
+    "actual": 2.3,
+    "estimate": 12,
+    "previous": 6.3,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/17 21:30",
+    "sort": "2026-12-17T21:30:00+08:00",
+    "event": "Housing Starts (Nov)",
+    "impact": "High",
+    "actual": 1.191,
+    "estimate": 1.255,
+    "previous": 1.282,
+    "unit": "M"
+   },
+   {
+    "time_taipei": "12/17 23:00",
+    "sort": "2026-12-17T23:00:00+08:00",
+    "event": "Pending Home Sales MoM (Nov)",
+    "impact": "Medium",
+    "actual": -0.6,
+    "estimate": 0.3,
+    "previous": -4.5,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/17 23:00",
+    "sort": "2026-12-17T23:00:00+08:00",
+    "event": "Pending Home Sales YoY (Nov)",
+    "impact": "Medium",
+    "actual": -18.8,
+    "estimate": -18,
+    "previous": -16.7,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/18 21:30",
+    "sort": "2026-12-18T21:30:00+08:00",
+    "event": "Current Account (Q3)",
+    "impact": "Medium",
+    "actual": -361.4,
+    "estimate": -325,
+    "previous": -260,
+    "unit": "B"
+   },
+   {
+    "time_taipei": "12/18 23:00",
+    "sort": "2026-12-18T23:00:00+08:00",
+    "event": "Michigan Consumer Sentiment (Dec)",
+    "impact": "High",
+    "actual": 56.4,
+    "estimate": 55.8,
+    "previous": 51.5,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/19 04:30",
+    "sort": "2026-12-19T04:30:00+08:00",
+    "event": "CFTC Gold Speculative net positions",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": 160.3,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/19 04:30",
+    "sort": "2026-12-19T04:30:00+08:00",
+    "event": "CFTC Nasdaq 100 speculative net positions",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": 27.9,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/19 04:30",
+    "sort": "2026-12-19T04:30:00+08:00",
+    "event": "CFTC Crude Oil speculative net positions",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": 41.9,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/19 04:30",
+    "sort": "2026-12-19T04:30:00+08:00",
+    "event": "CFTC S&P 500 speculative net positions",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": -68.5,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/21 21:30",
+    "sort": "2026-12-21T21:30:00+08:00",
+    "event": "Chicago Fed National Activity Index (Nov)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": 0.2,
+    "previous": -0.06,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/22 21:15",
+    "sort": "2026-12-22T21:15:00+08:00",
+    "event": "ADP Employment Change (Dec)",
+    "impact": "High",
+    "actual": null,
+    "estimate": null,
+    "previous": 1.25,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/22 23:00",
+    "sort": "2026-12-22T23:00:00+08:00",
+    "event": "CB Consumer Confidence (Dec)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": 101.6,
+    "previous": 103.3,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/23 05:30",
+    "sort": "2026-12-23T05:30:00+08:00",
+    "event": "API Crude Oil Stock Change (Dec/18)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": -1.432,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/23 20:00",
+    "sort": "2026-12-23T20:00:00+08:00",
+    "event": "MBA 30-Year Mortgage Rate (Dec/18)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": 7.32,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "PCE Price Index MoM (Nov)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": 0,
+    "previous": 0.3,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Durable Goods Orders Ex Transp MoM (Nov)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 0.3,
+    "previous": 0.5,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Durable Goods Orders Ex Defense MoM (Nov)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 0.2,
+    "previous": 0.4,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "PCE Price Index YoY (Nov)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": 3.7,
+    "previous": 3.8,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Core PCE Price Index YoY (Nov)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 3.3,
+    "previous": 3.3,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Personal Income MoM (Nov)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 0.3,
+    "previous": 0.7,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Personal Spending MoM (Nov)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 0.3,
+    "previous": 0.3,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Durable Goods Orders MoM (Nov)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 0.1,
+    "previous": 0.2,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Core PCE Price Index MoM (Nov)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 0.2,
+    "previous": 0.3,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 23:00",
+    "sort": "2026-12-23T23:00:00+08:00",
+    "event": "New Home Sales MoM (Nov)",
+    "impact": "High",
+    "actual": null,
+    "estimate": -5.8,
+    "previous": 14.2,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 23:00",
+    "sort": "2026-12-23T23:00:00+08:00",
+    "event": "New Home Sales (Nov)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 0.66,
+    "previous": 0.701,
+    "unit": "M"
+   },
+   {
+    "time_taipei": "12/23 23:30",
+    "sort": "2026-12-23T23:30:00+08:00",
+    "event": "EIA Crude Oil Stocks Change (Dec/18)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": -2.074,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/23 23:30",
+    "sort": "2026-12-23T23:30:00+08:00",
+    "event": "EIA Gasoline Stocks Change (Dec/18)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": 3.109,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/24 21:30",
+    "sort": "2026-12-24T21:30:00+08:00",
+    "event": "Jobless Claims 4-Week Average (Dec/19)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 186,
+    "previous": 187,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/24 21:30",
+    "sort": "2026-12-24T21:30:00+08:00",
+    "event": "Initial Jobless Claims (Dec/19)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 190,
+    "previous": 181,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/24 21:30",
+    "sort": "2026-12-24T21:30:00+08:00",
+    "event": "Continuing Jobless Claims (Dec/12)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 1695,
+    "previous": 1683,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/24 22:30",
+    "sort": "2026-12-24T22:30:00+08:00",
+    "event": "Fed Cook Speech",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": null,
+    "unit": null
+   }
+  ],
+  "dxy_calc": 106.28,
+  "treasury": {
+   "date": "2026-12-17",
+   "prev_date": "2026-12-16",
+   "rates": {
+    "month3": {
+     "value": 4.4,
+     "chg_bp": 1.0
+    },
+    "year2": {
+     "value": 4.81,
+     "chg_bp": 10.0
+    },
+    "year5": {
+     "value": 4.82,
+     "chg_bp": 9.0
+    },
+    "year10": {
+     "value": 4.99,
+     "chg_bp": 9.0
+    },
+    "year30": {
+     "value": 5.38,
+     "chg_bp": 8.0
+    }
+   }
+  }
+ },
  "stocks": [
   {
    "id": "2330",
