@@ -6,6 +6,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -244,7 +245,7 @@ def options_pcr():
             "top_call_oi": top("call"), "top_put_oi": top("put")}
 
 
-US_INDEX = [("^GSPC", "S&P 500"), ("^DJI", "Dow"), ("^IXIC", "Nasdaq"), ("^RUT", "Russell 2000"), ("^VIX", "VIX"), ("^SOX", "費半 SOX")]
+US_INDEX = [("^GSPC", "S&P 500"), ("^DJI", "Dow"), ("^IXIC", "Nasdaq"), ("^VIX", "VIX"), ("^SOX", "費半 SOX")]
 US_STOCKS = ["TSM", "NVDA", "AMD", "AVGO", "MU", "MSFT", "META", "GOOGL", "AAPL", "AMZN"]
 US_YIELDS = [("United States 2-Year", "美 2 年"), ("United States 10-Year", "美 10 年"), ("United States 30-Year", "美 30 年")]
 
@@ -290,6 +291,94 @@ def month_revenue(sid):
     return out
 
 
+FMP_KEY = os.environ.get("FMP_API_KEY", "").strip()
+FMP = "https://financialmodelingprep.com/stable/"
+FMP_QUOTES = [("^RUT", "Russell 2000", "指數"), ("^VIX", "VIX", "指數"), ("^N225", "日經 225", "指數"), ("^HSI", "恆生", "指數"),
+              ("ESUSD", "E-mini S&P 500 期貨", "期貨"), ("NQUSD", "Nasdaq 100 期貨", "期貨"),
+              ("BZUSD", "Brent 原油期貨（近月）", "期貨"), ("GCUSD", "黃金期貨（近月）", "期貨"), ("XAUUSD", "黃金現貨", "現貨"),
+              ("USDTWD", "USD/TWD", "外匯"), ("USDJPY", "USD/JPY", "外匯"), ("USDCNH", "USD/CNH", "外匯"), ("USDKRW", "USD/KRW", "外匯"),
+              ("EURUSD", "EUR/USD", "外匯"), ("GBPUSD", "GBP/USD", "外匯"), ("USDCAD", "USD/CAD", "外匯"),
+              ("USDSEK", "USD/SEK", "外匯"), ("USDCHF", "USD/CHF", "外匯")]
+FMP_EARN = ["NVDA", "AVGO", "MU", "AMD", "TSM", "MSFT", "GOOGL", "AMZN", "META", "AAPL", "NKE", "FDX", "COST", "WMT", "TGT"]
+
+
+def fmp_get(path, **q):
+    q["apikey"] = FMP_KEY
+    req = urllib.request.Request(FMP + path + "?" + urllib.parse.urlencode(q))
+    try:
+        with urllib.request.urlopen(req, timeout=40) as r:
+            return json.loads(r.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        raise RuntimeError("HTTP %s" % e.code) from None
+    except Exception as e:  # noqa: BLE001
+        raise RuntimeError(type(e).__name__) from None
+
+
+def tpe_time(ts):
+    return dt.datetime.fromtimestamp(int(ts), TPE).strftime("%m/%d %H:%M")
+
+
+def fmp_block(snap):
+    out = {"quotes": [], "earnings": [], "calendar": []}
+    px = {}
+    for sym, name, kind in FMP_QUOTES:
+        try:
+            d = fmp_get("quote", symbol=sym)
+            d = d[0] if isinstance(d, list) and d else None
+            if not d or d.get("price") is None:
+                raise RuntimeError("empty")
+            px[sym] = float(d["price"])
+            out["quotes"].append({"symbol": sym, "name": name, "kind": kind, "price": d["price"], "prev_close": d.get("previousClose"),
+                                  "chg": d.get("change"), "chg_pct": d.get("changePercentage"), "low": d.get("dayLow"),
+                                  "high": d.get("dayHigh"), "time_taipei": tpe_time(d["timestamp"]) if d.get("timestamp") else None})
+        except Exception as e:  # noqa: BLE001
+            snap["errors"].append("FMP %s: %s" % (sym, e))
+    need = ["EURUSD", "USDJPY", "GBPUSD", "USDCAD", "USDSEK", "USDCHF"]
+    if all(k in px for k in need):
+        out["dxy_calc"] = round(50.14348112 * px["EURUSD"] ** -0.576 * px["USDJPY"] ** 0.136 * px["GBPUSD"] ** -0.119
+                                * px["USDCAD"] ** 0.091 * px["USDSEK"] ** 0.042 * px["USDCHF"] ** 0.036, 2)
+    today = dt.datetime.now(TPE).date()
+    try:
+        rows = fmp_get("treasury-rates", **{"from": (today - dt.timedelta(days=10)).isoformat(), "to": today.isoformat()})
+        rows = sorted(rows, key=lambda r: r["date"])
+        if len(rows) >= 2:
+            a, b = rows[-1], rows[-2]
+            out["treasury"] = {"date": a["date"], "prev_date": b["date"],
+                               "rates": {k: {"value": a[k], "chg_bp": round((a[k] - b[k]) * 100, 1)} for k in ("month3", "year2", "year5", "year10", "year30") if a.get(k) is not None and b.get(k) is not None}}
+    except Exception as e:  # noqa: BLE001
+        snap["errors"].append("FMP treasury: %s" % e)
+    for sym in FMP_EARN:
+        try:
+            rows = fmp_get("earnings", symbol=sym, limit=4) or []
+            nxt = sorted([r for r in rows if r.get("epsActual") is None and r.get("date", "") >= today.isoformat()], key=lambda r: r["date"])
+            last = sorted([r for r in rows if r.get("epsActual") is not None], key=lambda r: r["date"])
+            item = {"symbol": sym}
+            if nxt:
+                item.update(next_date=nxt[0]["date"], eps_est=nxt[0].get("epsEstimated"), rev_est=nxt[0].get("revenueEstimated"))
+            if last:
+                l = last[-1]
+                item.update(last_date=l["date"], eps_actual=l.get("epsActual"), eps_est_last=l.get("epsEstimated"),
+                            rev_actual=l.get("revenueActual"), rev_est_last=l.get("revenueEstimated"))
+            out["earnings"].append(item)
+        except Exception as e:  # noqa: BLE001
+            snap["errors"].append("FMP earnings %s: %s" % (sym, e))
+    try:
+        rows = fmp_get("economic-calendar", **{"from": (today - dt.timedelta(days=3)).isoformat(), "to": (today + dt.timedelta(days=8)).isoformat()})
+        for r in rows or []:
+            if r.get("country") != "US" or r.get("impact") not in ("High", "Medium"):
+                continue
+            try:
+                t = dt.datetime.strptime(r["date"], "%Y-%m-%d %H:%M:%S").replace(tzinfo=dt.timezone.utc).astimezone(TPE)
+            except Exception:  # noqa: BLE001
+                continue
+            out["calendar"].append({"time_taipei": t.strftime("%m/%d %H:%M"), "sort": t.isoformat(), "event": r.get("event"), "impact": r.get("impact"),
+                                    "actual": r.get("actual"), "estimate": r.get("estimate"), "previous": r.get("previous"), "unit": r.get("unit")})
+        out["calendar"].sort(key=lambda x: x["sort"])
+    except Exception as e:  # noqa: BLE001
+        snap["errors"].append("FMP calendar: %s" % e)
+    return out
+
+
 def build():
     now = dt.datetime.now(TPE)
     snap = {"generated_at_taipei": now.strftime("%Y-%m-%d %H:%M"), "source": "FinMind API v4（源 TWSE／TPEx／TAIFEX）",
@@ -325,6 +414,13 @@ def build():
         except Exception as e:  # noqa: BLE001
             snap["errors"].append("%s: %s" % (name, str(e)[:120]))
     snap["us_yields"] = ys
+    if FMP_KEY:
+        try:
+            snap["fmp"] = fmp_block(snap)
+        except Exception as e:  # noqa: BLE001
+            snap["errors"].append("FMP: %s" % type(e).__name__)
+    else:
+        snap["errors"].append("FMP：未設定 FMP_API_KEY，本次略過 FMP 區塊")
     stocks = []
     for sid, name in WATCH:
         s = {"id": sid, "name": name}
@@ -352,7 +448,7 @@ def fmt(x, nd=2, sign=False):
 def to_markdown(s):
     L = ["# V6 籌碼與價量快照", "", "產生時間（台灣）：%s｜來源：%s" % (s["generated_at_taipei"], s["source"]),
          "", "每個區塊各自標示資料日期；日期不是最新交易日代表該資料集尚未更新，不得當成最新資料。",
-         "美股、殖利率、黃金、借券、月營收為 2026-12-19 新增區塊；美股資料通常在美股收盤後數小時才更新。", ""]
+         "美股、殖利率、黃金、借券、月營收與 FMP 區塊為 2026-12-19 新增；FinMind 的美股資料通常在美股收盤後數小時才更新。", ""]
     t = s.get("taiex")
     if t:
         L += ["## 加權指數（%s）" % t["date"], "",
@@ -429,6 +525,34 @@ def to_markdown(s):
     g = s.get("gold_spot")
     if g:
         L += ["", "## 黃金現貨（盤中報價，非收盤）", "", "%s 美元／盎司｜報價時間 %s（FinMind 時戳，時區以 UTC 判讀前請與其他來源核對）" % (fmt(g["price"]), g["time_utc"])]
+    F = s.get("fmp")
+    if F:
+        num = lambda x: "—" if x is None else ("{:,.4f}".format(x) if abs(x) < 20 else "{:,.2f}".format(x))
+        L += ["", "## 即時報價快照（FMP；抓取當下的報價，不是收盤價，引用時標 [中] 並寫報價時間）", "",
+              "| 代號 名稱 | 類別 | 報價 | 漲跌% | 前收（正式） | 日低 | 日高 | 報價時間（台灣） |", "| --- | --- | --- | --- | --- | --- | --- | --- |"]
+        for q in F["quotes"]:
+            L.append("| %s %s | %s | %s | %s | %s | %s | %s | %s |" % (q["symbol"], q["name"], q["kind"], num(q["price"]), fmt(q["chg_pct"], 2, True),
+                     num(q["prev_close"]), num(q["low"]), num(q["high"]), q["time_taipei"] or "—"))
+        if F.get("dxy_calc"):
+            L += ["", "美元指數 DXY（計算值，非 ICE 官方值）：%s。由上表六組匯率依 ICE 公式計算，引用時標 [估]。" % fmt(F["dxy_calc"])]
+        L += ["", "週末與休市時段的報價時間會停在最後一筆成交；「前收」欄是前一交易日正式收盤，可作為 [收] 引用。"]
+        T = F.get("treasury")
+        if T:
+            zh = {"month3": "3 個月", "year2": "2 年", "year5": "5 年", "year10": "10 年", "year30": "30 年"}
+            L += ["", "## 美國公債殖利率（FMP，%s 收盤；日變化較 %s）" % (T["date"], T["prev_date"]), "",
+                  "｜".join("%s %s%%（%s bp）" % (zh[k], fmt(v["value"]), fmt(v["chg_bp"], 1, True)) for k, v in T["rates"].items())]
+        if F["earnings"]:
+            bn = lambda x: "—" if x is None else "{:,.2f}".format(x / 1e8)
+            L += ["", "## 美股財報日期與共識（FMP；日期為美東日期，營收單位億美元）", "",
+                  "| 代號 | 下次財報日 | 預估 EPS | 預估營收 | 最近一次財報日 | 實際 EPS／預估 | 實際營收／預估 |", "| --- | --- | --- | --- | --- | --- | --- |"]
+            for e in F["earnings"]:
+                L.append("| %s | %s | %s | %s | %s | %s／%s | %s／%s |" % (e["symbol"], e.get("next_date") or "—", fmt(e.get("eps_est")), bn(e.get("rev_est")),
+                         e.get("last_date") or "—", fmt(e.get("eps_actual")), fmt(e.get("eps_est_last")), bn(e.get("rev_actual")), bn(e.get("rev_est_last"))))
+        if F["calendar"]:
+            L += ["", "## 美國經濟數據日曆（FMP；過去 3 天與未來 8 天，重要性中與高）", "",
+                  "| 時間（台灣） | 指標 | 重要性 | 實際 | 預期 | 前值 |", "| --- | --- | --- | --- | --- | --- |"]
+            for c in F["calendar"][:70]:
+                L.append("| %s | %s | %s | %s | %s | %s |" % (c["time_taipei"], c["event"], c["impact"], fmt(c["actual"]), fmt(c["estimate"]), fmt(c["previous"])))
     L += ["", "## 未取得", "", ("；".join(s["errors"]) if s["errors"] else "無")]
     return "\n".join(L) + "\n"
 
