@@ -28,6 +28,7 @@ jobs:
       - name: Build snapshot
         env:
           FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
+          FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
         run: python scripts/snapshot.py
       - name: Commit
         run: |
