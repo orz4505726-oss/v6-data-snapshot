@@ -293,12 +293,12 @@ def month_revenue(sid):
 
 FMP_KEY = os.environ.get("FMP_API_KEY", "").strip()
 FMP = "https://financialmodelingprep.com/stable/"
-FMP_QUOTES = [("^RUT", "Russell 2000", "指數"), ("^VIX", "VIX", "指數"), ("^N225", "日經 225", "指數"), ("^HSI", "恆生", "指數"),
+FMP_QUOTES = [("^GSPC", "S&P 500", "指數"), ("^DJI", "Dow", "指數"), ("^IXIC", "Nasdaq", "指數"), ("^RUT", "Russell 2000", "指數"), ("^VIX", "VIX", "指數"), ("^N225", "日經 225", "指數"), ("^HSI", "恆生", "指數"),
               ("ESUSD", "E-mini S&P 500 期貨", "期貨"),
               ("BZUSD", "Brent 原油期貨（近月）", "期貨"), ("GCUSD", "黃金期貨（近月）", "期貨"), ("XAUUSD", "黃金現貨", "現貨"),
               ("USDTWD", "USD/TWD", "外匯"), ("USDJPY", "USD/JPY", "外匯"), ("USDCNH", "USD/CNH", "外匯"), ("USDKRW", "USD/KRW", "外匯"),
               ("EURUSD", "EUR/USD", "外匯"), ("GBPUSD", "GBP/USD", "外匯"), ("USDCAD", "USD/CAD", "外匯"),
-              ("USDSEK", "USD/SEK", "外匯"), ("USDCHF", "USD/CHF", "外匯")]
+              ("USDSEK", "USD/SEK", "外匯"), ("USDCHF", "USD/CHF", "外匯")] + [(x, x, "美股") for x in US_STOCKS]
 FMP_EARN = ["NVDA", "AVGO", "MU", "AMD", "TSM", "MSFT", "GOOGL", "AMZN", "META", "AAPL", "NKE", "FDX", "COST", "WMT", "TGT"]
 
 
@@ -528,7 +528,7 @@ def to_markdown(s):
     F = s.get("fmp")
     if F:
         num = lambda x: "—" if x is None else ("{:,.4f}".format(x) if abs(x) < 20 else "{:,.2f}".format(x))
-        L += ["", "## 即時報價快照（FMP；抓取當下的報價，不是收盤價，引用時標 [中] 並寫報價時間）", "",
+        L += ["", "## 即時報價快照（FMP；抓取當下的報價。報價時間在該市場收盤之後者即為當日收盤，否則為盤中價）", "",
               "| 代號 名稱 | 類別 | 報價 | 漲跌% | 前收（正式） | 日低 | 日高 | 報價時間（台灣） |", "| --- | --- | --- | --- | --- | --- | --- | --- |"]
         for q in F["quotes"]:
             nf = (lambda x: "—" if x is None else ("{:,.4f}".format(x) if abs(x) < 20 else "{:,.3f}".format(x))) if q["kind"] == "外匯" else (lambda x: "—" if x is None else "{:,.2f}".format(x))
