@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-18 17:09",
+ "generated_at_taipei": "2026-12-19 02:27",
  "source": "FinMind API v4（源 TWSE／TPEx／TAIFEX）",
  "errors": [],
  "taiex": {
@@ -11,28 +11,28 @@
   "open": 39030.44,
   "high": 39409.04,
   "low": 38131.29,
-  "volume_lots": 12853394,
-  "vol_ratio_20d": 1.12,
+  "volume_lots": 12910292,
+  "vol_ratio_20d": 1.13,
   "sma20": 38970.0,
   "sma60": 43281.68,
   "sma120": 44226.96,
   "rsi14": 45.17,
   "prev_close": 38267.23,
   "prev_date": "2026-12-17",
-  "turnover_100m": 10436.06,
-  "turnover_ratio_20d": 1.29
+  "turnover_100m": 10597.04,
+  "turnover_ratio_20d": 1.31
  },
  "market_institutional": {
   "date": "2026-12-18",
   "unit": "億元",
   "foreign": 207.71,
-  "trust": -20.51,
+  "trust": -10.82,
   "dealer": 17.81,
-  "total": 205.02,
+  "total": 214.7,
   "foreign_streak_days": 1,
   "foreign_5d": 271.35,
-  "trust_5d": -33.09,
-  "total_5d": 353.64,
+  "trust_5d": -23.41,
+  "total_5d": 363.32,
   "history": [
    {
     "date": "2026-12-14",
@@ -61,19 +61,19 @@
    {
     "date": "2026-12-18",
     "foreign": 207.71,
-    "trust": -20.51,
+    "trust": -10.82,
     "dealer": 17.81
    }
   ]
  },
  "market_margin": {
-  "date": "2026-12-17",
-  "margin_balance_lots": 8531870,
-  "margin_change_lots": 35040,
-  "short_balance_lots": 186581,
-  "short_change_lots": 17136,
-  "margin_balance_100m": 4245.27,
-  "margin_change_100m": 48.79
+  "date": "2026-12-18",
+  "margin_balance_lots": 8473853,
+  "margin_change_lots": -56938,
+  "short_balance_lots": 187985,
+  "short_change_lots": 1404,
+  "margin_balance_100m": 4219.64,
+  "margin_change_100m": -25.62
  },
  "tx_futures": {
   "day": {
@@ -358,16 +358,16 @@
     "open": 2155.0,
     "high": 2165.0,
     "low": 2105.0,
-    "volume_lots": 50374,
-    "vol_ratio_20d": 1.24,
+    "volume_lots": 54350,
+    "vol_ratio_20d": 1.33,
     "sma20": 2148.75,
     "sma60": 2304.92,
     "sma120": 2350.96,
-    "rsi14": 46.9,
+    "rsi14": 46.89,
     "prev_close": 2090.0,
     "prev_date": "2026-12-17",
-    "turnover_100m": 1072.36,
-    "turnover_ratio_20d": 1.24
+    "turnover_100m": 1156.85,
+    "turnover_ratio_20d": 1.33
    },
    "chip": {
     "date": "2026-12-18",
@@ -379,15 +379,15 @@
     "foreign_5d_lots": -4902
    },
    "margin": {
-    "date": "2026-12-17",
-    "margin_balance_lots": 28596.0,
-    "margin_change_lots": -43.0,
-    "short_balance_lots": 5.0,
-    "short_change_lots": -5.0
+    "date": "2026-12-18",
+    "margin_balance_lots": 27964.0,
+    "margin_change_lots": -632.0,
+    "short_balance_lots": 18.0,
+    "short_change_lots": 13.0
    },
    "holding": {
-    "date": "2026-12-17",
-    "foreign_holding_pct": 67.36
+    "date": "2026-12-18",
+    "foreign_holding_pct": 67.39
    }
   },
   {
@@ -402,16 +402,16 @@
     "open": 220.5,
     "high": 222.5,
     "low": 217.5,
-    "volume_lots": 52742,
-    "vol_ratio_20d": 1.32,
+    "volume_lots": 53052,
+    "vol_ratio_20d": 1.33,
     "sma20": 216.72,
     "sma60": 233.83,
     "sma120": 241.18,
     "rsi14": 51.56,
     "prev_close": 216.0,
     "prev_date": "2026-12-17",
-    "turnover_100m": 116.45,
-    "turnover_ratio_20d": 1.35
+    "turnover_100m": 117.14,
+    "turnover_ratio_20d": 1.36
    },
    "chip": {
     "date": "2026-12-18",
@@ -423,15 +423,15 @@
     "foreign_5d_lots": 24920
    },
    "margin": {
-    "date": "2026-12-17",
-    "margin_balance_lots": 44204.0,
-    "margin_change_lots": -108.0,
-    "short_balance_lots": 518.0,
-    "short_change_lots": 14.0
+    "date": "2026-12-18",
+    "margin_balance_lots": 42876.0,
+    "margin_change_lots": -1328.0,
+    "short_balance_lots": 628.0,
+    "short_change_lots": 110.0
    },
    "holding": {
-    "date": "2026-12-17",
-    "foreign_holding_pct": 39.68
+    "date": "2026-12-18",
+    "foreign_holding_pct": 39.7
    }
   },
   {
@@ -446,16 +446,16 @@
     "open": 3735.0,
     "high": 3790.0,
     "low": 3570.0,
-    "volume_lots": 10157,
-    "vol_ratio_20d": 0.91,
+    "volume_lots": 11112,
+    "vol_ratio_20d": 0.99,
     "sma20": 3731.5,
     "sma60": 4095.5,
     "sma120": 4053.5,
     "rsi14": 47.14,
     "prev_close": 3610.0,
     "prev_date": "2026-12-17",
-    "turnover_100m": 371.05,
-    "turnover_ratio_20d": 0.89
+    "turnover_100m": 406.16,
+    "turnover_ratio_20d": 0.97
    },
    "chip": {
     "date": "2026-12-18",
@@ -467,15 +467,15 @@
     "foreign_5d_lots": 4023
    },
    "margin": {
-    "date": "2026-12-17",
-    "margin_balance_lots": 11110.0,
-    "margin_change_lots": 94.0,
-    "short_balance_lots": 23.0,
-    "short_change_lots": -1.0
+    "date": "2026-12-18",
+    "margin_balance_lots": 10873.0,
+    "margin_change_lots": -237.0,
+    "short_balance_lots": 27.0,
+    "short_change_lots": 4.0
    },
    "holding": {
-    "date": "2026-12-17",
-    "foreign_holding_pct": 51.45
+    "date": "2026-12-18",
+    "foreign_holding_pct": 51.58
    }
   },
   {
@@ -511,15 +511,15 @@
     "foreign_5d_lots": 4393
    },
    "margin": {
-    "date": "2026-12-17",
-    "margin_balance_lots": 9336.0,
-    "margin_change_lots": 23.0,
-    "short_balance_lots": 43.0,
-    "short_change_lots": -15.0
+    "date": "2026-12-18",
+    "margin_balance_lots": 9008.0,
+    "margin_change_lots": -328.0,
+    "short_balance_lots": 127.0,
+    "short_change_lots": 84.0
    },
    "holding": {
-    "date": "2026-12-17",
-    "foreign_holding_pct": 58.15
+    "date": "2026-12-18",
+    "foreign_holding_pct": 58.21
    }
   },
   {
@@ -534,16 +534,16 @@
     "open": 275.5,
     "high": 282.5,
     "low": 272.5,
-    "volume_lots": 43313,
-    "vol_ratio_20d": 3.24,
+    "volume_lots": 43814,
+    "vol_ratio_20d": 3.27,
     "sma20": 270.02,
     "sma60": 298.18,
     "sma120": 317.1,
     "rsi14": 53.59,
     "prev_close": 270.5,
     "prev_date": "2026-12-17",
-    "turnover_100m": 121.55,
-    "turnover_ratio_20d": 3.34
+    "turnover_100m": 122.96,
+    "turnover_ratio_20d": 3.37
    },
    "chip": {
     "date": "2026-12-18",
@@ -555,15 +555,15 @@
     "foreign_5d_lots": -20338
    },
    "margin": {
-    "date": "2026-12-17",
-    "margin_balance_lots": 12209.0,
-    "margin_change_lots": -94.0,
-    "short_balance_lots": 124.0,
-    "short_change_lots": -8.0
+    "date": "2026-12-18",
+    "margin_balance_lots": 12083.0,
+    "margin_change_lots": -126.0,
+    "short_balance_lots": 207.0,
+    "short_change_lots": 83.0
    },
    "holding": {
-    "date": "2026-12-17",
-    "foreign_holding_pct": 21.96
+    "date": "2026-12-18",
+    "foreign_holding_pct": 21.48
    }
   },
   {
@@ -599,15 +599,15 @@
     "foreign_5d_lots": 4042
    },
    "margin": {
-    "date": "2026-12-17",
-    "margin_balance_lots": 5100.0,
-    "margin_change_lots": -407.0,
-    "short_balance_lots": 72.0,
-    "short_change_lots": -213.0
+    "date": "2026-12-18",
+    "margin_balance_lots": 5174.0,
+    "margin_change_lots": 74.0,
+    "short_balance_lots": 64.0,
+    "short_change_lots": -8.0
    },
    "holding": {
-    "date": "2026-12-17",
-    "foreign_holding_pct": 18.49
+    "date": "2026-12-18",
+    "foreign_holding_pct": 18.51
    }
   },
   {
@@ -643,15 +643,15 @@
     "foreign_5d_lots": -18251
    },
    "margin": {
-    "date": "2026-12-17",
-    "margin_balance_lots": 4802.0,
-    "margin_change_lots": -118.0,
-    "short_balance_lots": 145.0,
-    "short_change_lots": 90.0
+    "date": "2026-12-18",
+    "margin_balance_lots": 4806.0,
+    "margin_change_lots": 4.0,
+    "short_balance_lots": 105.0,
+    "short_change_lots": -40.0
    },
    "holding": {
-    "date": "2026-12-17",
-    "foreign_holding_pct": 23.74
+    "date": "2026-12-18",
+    "foreign_holding_pct": 23.68
    }
   },
   {
@@ -687,15 +687,15 @@
     "foreign_5d_lots": -9540
    },
    "margin": {
-    "date": "2026-12-17",
-    "margin_balance_lots": 106327.0,
-    "margin_change_lots": 273.0,
-    "short_balance_lots": 873.0,
-    "short_change_lots": -23.0
+    "date": "2026-12-18",
+    "margin_balance_lots": 105398.0,
+    "margin_change_lots": -929.0,
+    "short_balance_lots": 664.0,
+    "short_change_lots": -209.0
    },
    "holding": {
-    "date": "2026-12-17",
-    "foreign_holding_pct": 38.34
+    "date": "2026-12-18",
+    "foreign_holding_pct": 38.08
    }
   },
   {
@@ -710,16 +710,16 @@
     "open": 170.5,
     "high": 172.5,
     "low": 169.0,
-    "volume_lots": 14639,
-    "vol_ratio_20d": 0.53,
+    "volume_lots": 16176,
+    "vol_ratio_20d": 0.59,
     "sma20": 166.35,
     "sma60": 158.39,
     "sma120": 148.4,
     "rsi14": 65.34,
     "prev_close": 171.0,
     "prev_date": "2026-12-17",
-    "turnover_100m": 25.12,
-    "turnover_ratio_20d": 0.55
+    "turnover_100m": 27.75,
+    "turnover_ratio_20d": 0.6
    },
    "chip": {
     "date": "2026-12-18",
@@ -731,15 +731,15 @@
     "foreign_5d_lots": 8473
    },
    "margin": {
-    "date": "2026-12-17",
-    "margin_balance_lots": 872.0,
-    "margin_change_lots": -333.0,
-    "short_balance_lots": 308.0,
-    "short_change_lots": -9.0
+    "date": "2026-12-18",
+    "margin_balance_lots": 867.0,
+    "margin_change_lots": -5.0,
+    "short_balance_lots": 301.0,
+    "short_change_lots": -7.0
    },
    "holding": {
-    "date": "2026-12-17",
-    "foreign_holding_pct": 19.16
+    "date": "2026-12-18",
+    "foreign_holding_pct": 19.18
    }
   },
   {
@@ -775,15 +775,15 @@
     "foreign_5d_lots": 4187
    },
    "margin": {
-    "date": "2026-12-17",
-    "margin_balance_lots": 10012.0,
-    "margin_change_lots": 317.0,
-    "short_balance_lots": 214.0,
-    "short_change_lots": -15.0
+    "date": "2026-12-18",
+    "margin_balance_lots": 9666.0,
+    "margin_change_lots": -346.0,
+    "short_balance_lots": 236.0,
+    "short_change_lots": 22.0
    },
    "holding": {
-    "date": "2026-12-17",
-    "foreign_holding_pct": 74.22
+    "date": "2026-12-18",
+    "foreign_holding_pct": 74.26
    }
   }
  ]
