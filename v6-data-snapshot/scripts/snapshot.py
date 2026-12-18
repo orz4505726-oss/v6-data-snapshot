@@ -294,7 +294,7 @@ def month_revenue(sid):
 FMP_KEY = os.environ.get("FMP_API_KEY", "").strip()
 FMP = "https://financialmodelingprep.com/stable/"
 FMP_QUOTES = [("^RUT", "Russell 2000", "指數"), ("^VIX", "VIX", "指數"), ("^N225", "日經 225", "指數"), ("^HSI", "恆生", "指數"),
-              ("ESUSD", "E-mini S&P 500 期貨", "期貨"), ("NQUSD", "Nasdaq 100 期貨", "期貨"),
+              ("ESUSD", "E-mini S&P 500 期貨", "期貨"),
               ("BZUSD", "Brent 原油期貨（近月）", "期貨"), ("GCUSD", "黃金期貨（近月）", "期貨"), ("XAUUSD", "黃金現貨", "現貨"),
               ("USDTWD", "USD/TWD", "外匯"), ("USDJPY", "USD/JPY", "外匯"), ("USDCNH", "USD/CNH", "外匯"), ("USDKRW", "USD/KRW", "外匯"),
               ("EURUSD", "EUR/USD", "外匯"), ("GBPUSD", "GBP/USD", "外匯"), ("USDCAD", "USD/CAD", "外匯"),
@@ -531,8 +531,9 @@ def to_markdown(s):
         L += ["", "## 即時報價快照（FMP；抓取當下的報價，不是收盤價，引用時標 [中] 並寫報價時間）", "",
               "| 代號 名稱 | 類別 | 報價 | 漲跌% | 前收（正式） | 日低 | 日高 | 報價時間（台灣） |", "| --- | --- | --- | --- | --- | --- | --- | --- |"]
         for q in F["quotes"]:
-            L.append("| %s %s | %s | %s | %s | %s | %s | %s | %s |" % (q["symbol"], q["name"], q["kind"], num(q["price"]), fmt(q["chg_pct"], 2, True),
-                     num(q["prev_close"]), num(q["low"]), num(q["high"]), q["time_taipei"] or "—"))
+            nf = (lambda x: "—" if x is None else ("{:,.4f}".format(x) if abs(x) < 20 else "{:,.3f}".format(x))) if q["kind"] == "外匯" else (lambda x: "—" if x is None else "{:,.2f}".format(x))
+            L.append("| %s %s | %s | %s | %s | %s | %s | %s | %s |" % (q["symbol"], q["name"], q["kind"], nf(q["price"]), fmt(q["chg_pct"], 2, True),
+                     nf(q["prev_close"]), nf(q["low"]), nf(q["high"]), q["time_taipei"] or "—"))
         if F.get("dxy_calc"):
             L += ["", "美元指數 DXY（計算值，非 ICE 官方值）：%s。由上表六組匯率依 ICE 公式計算，引用時標 [估]。" % fmt(F["dxy_calc"])]
         L += ["", "週末與休市時段的報價時間會停在最後一筆成交；「前收」欄是前一交易日正式收盤，可作為 [收] 引用。"]
