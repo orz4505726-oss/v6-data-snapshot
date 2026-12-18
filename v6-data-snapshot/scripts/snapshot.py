@@ -244,6 +244,52 @@ def options_pcr():
             "top_call_oi": top("call"), "top_put_oi": top("put")}
 
 
+US_INDEX = [("^GSPC", "S&P 500"), ("^DJI", "Dow"), ("^IXIC", "Nasdaq"), ("^RUT", "Russell 2000"), ("^VIX", "VIX"), ("^SOX", "費半 SOX")]
+US_STOCKS = ["TSM", "NVDA", "AMD", "AVGO", "MU", "MSFT", "META", "GOOGL", "AAPL", "AMZN"]
+US_YIELDS = [("United States 2-Year", "美 2 年"), ("United States 10-Year", "美 10 年"), ("United States 30-Year", "美 30 年")]
+
+
+def us_quote(sid, name):
+    rows = sorted(fetch("USStockPrice", sid, 15), key=lambda r: r["date"])
+    rows = [r for r in rows if r.get("Close")]
+    last, prev = rows[-1], rows[-2]
+    c, p0 = float(last["Close"]), float(prev["Close"])
+    return {"id": sid, "name": name, "date": last["date"], "close": round(c, 2), "prev_close": round(p0, 2),
+            "chg": round(c - p0, 2), "chg_pct": round((c / p0 - 1) * 100, 2),
+            "high": last.get("High"), "low": last.get("Low")}
+
+
+def us_yield(data_id, name):
+    rows = sorted(fetch("GovernmentBondsYield", data_id, 15), key=lambda r: r["date"])
+    last, prev = rows[-1], rows[-2]
+    return {"name": name, "date": last["date"], "value": last["value"],
+            "chg_bp": round((float(last["value"]) - float(prev["value"])) * 100, 1)}
+
+
+def gold_spot():
+    rows = sorted(fetch("GoldPrice", None, 2), key=lambda r: r["date"])
+    last = rows[-1]
+    return {"time_utc": last["date"], "price": last["Price"]}
+
+
+def stock_sbl(sid):
+    rows = sorted(fetch("TaiwanDailyShortSaleBalances", sid, 12), key=lambda r: r["date"])
+    r = rows[-1]
+    cur, prev = float(r.get("SBLShortSalesCurrentDayBalance") or 0), float(r.get("SBLShortSalesPreviousDayBalance") or 0)
+    return {"date": r["date"], "sbl_balance_lots": round(cur / 1000), "sbl_change_lots": round((cur - prev) / 1000)}
+
+
+def month_revenue(sid):
+    rows = sorted(fetch("TaiwanStockMonthRevenue", sid, 430), key=lambda r: (r["revenue_year"], r["revenue_month"]))
+    last, prev = rows[-1], rows[-2]
+    yoy = [r for r in rows if r["revenue_year"] == last["revenue_year"] - 1 and r["revenue_month"] == last["revenue_month"]]
+    out = {"period": "%d-%02d" % (last["revenue_year"], last["revenue_month"]), "announced": last.get("create_time"),
+           "revenue_100m": round(last["revenue"] / 1e8, 2), "mom_pct": round((last["revenue"] / prev["revenue"] - 1) * 100, 2)}
+    if yoy:
+        out["yoy_pct"] = round((last["revenue"] / yoy[0]["revenue"] - 1) * 100, 2)
+    return out
+
+
 def build():
     now = dt.datetime.now(TPE)
     snap = {"generated_at_taipei": now.strftime("%Y-%m-%d %H:%M"), "source": "FinMind API v4（源 TWSE／TPEx／TAIFEX）",
@@ -263,11 +309,28 @@ def build():
     run("mtx_institutional", futures_inst, "MTX")
     run("tmf_institutional", futures_inst, "TMF")
     run("txo_pcr", options_pcr)
+    run("tsmc_revenue", month_revenue, "2330")
+    run("gold_spot", gold_spot)
+    us = []
+    for sid, name in US_INDEX + [(x, x) for x in US_STOCKS]:
+        try:
+            us.append(us_quote(sid, name))
+        except Exception as e:  # noqa: BLE001
+            snap["errors"].append("US %s: %s" % (sid, str(e)[:120]))
+    snap["us_quotes"] = us
+    ys = []
+    for did, name in US_YIELDS:
+        try:
+            ys.append(us_yield(did, name))
+        except Exception as e:  # noqa: BLE001
+            snap["errors"].append("%s: %s" % (name, str(e)[:120]))
+    snap["us_yields"] = ys
     stocks = []
     for sid, name in WATCH:
         s = {"id": sid, "name": name}
         for key, fn in (("price", lambda: price_block(sid, name)), ("chip", lambda: stock_chip(sid)),
-                        ("margin", lambda: stock_margin(sid)), ("holding", lambda: stock_foreign_ratio(sid))):
+                        ("margin", lambda: stock_margin(sid)), ("holding", lambda: stock_foreign_ratio(sid)),
+                        ("sbl", lambda: stock_sbl(sid))):
             try:
                 s[key] = fn()
             except Exception as e:  # noqa: BLE001
@@ -288,7 +351,8 @@ def fmt(x, nd=2, sign=False):
 
 def to_markdown(s):
     L = ["# V6 籌碼與價量快照", "", "產生時間（台灣）：%s｜來源：%s" % (s["generated_at_taipei"], s["source"]),
-         "", "每個區塊各自標示資料日期；日期不是最新交易日代表該資料集尚未更新，不得當成最新資料。", ""]
+         "", "每個區塊各自標示資料日期；日期不是最新交易日代表該資料集尚未更新，不得當成最新資料。",
+         "美股、殖利率、黃金、借券、月營收為 2026-12-19 新增區塊；美股資料通常在美股收盤後數小時才更新。", ""]
     t = s.get("taiex")
     if t:
         L += ["## 加權指數（%s）" % t["date"], "",
@@ -339,13 +403,32 @@ def to_markdown(s):
         if x:
             L.append("| %s %s | %s | %s | %s | %s | %s | %s | %s | %s |" % (st["id"], st["name"], x["date"], fmt(x["close"]), fmt(x["chg_pct"], 2, True),
                      fmt(x["volume_lots"], 0), fmt(x["vol_ratio_20d"]), fmt(x["sma20"]), fmt(x["sma60"]), fmt(x["rsi14"])))
-    L += ["", "## 權值股籌碼", "", "| 代號 名稱 | 法人日期 | 外資(張) | 投信(張) | 自營(張) | 合計(張) | 外資連續日 | 外資5日(張) | 外資持股% | 融資日變化(張) |", "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
+    L += ["", "## 權值股籌碼", "", "| 代號 名稱 | 法人日期 | 外資(張) | 投信(張) | 自營(張) | 合計(張) | 外資連續日 | 外資5日(張) | 外資持股% | 融資日變化(張) | 借券賣出餘額(張) | 借券日變化(張) |", "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
     for st in s.get("stocks", []):
-        c, h, mg = st.get("chip"), st.get("holding") or {}, st.get("margin") or {}
+        c, h, mg, sb = st.get("chip"), st.get("holding") or {}, st.get("margin") or {}, st.get("sbl") or {}
         if c:
-            L.append("| %s %s | %s | %s | %s | %s | %s | %s | %s | %s | %s |" % (st["id"], st["name"], c["date"], fmt(c["foreign_lots"], 0, True), fmt(c["trust_lots"], 0, True),
+            L.append("| %s %s | %s | %s | %s | %s | %s | %s | %s | %s | %s | %s | %s |" % (st["id"], st["name"], c["date"], fmt(c["foreign_lots"], 0, True), fmt(c["trust_lots"], 0, True),
                      fmt(c["dealer_lots"], 0, True), fmt(c["total_lots"], 0, True), c["foreign_streak_days"], fmt(c["foreign_5d_lots"], 0, True),
-                     fmt(h.get("foreign_holding_pct")), fmt(mg.get("margin_change_lots"), 0, True)))
+                     fmt(h.get("foreign_holding_pct")), fmt(mg.get("margin_change_lots"), 0, True),
+                     fmt(sb.get("sbl_balance_lots"), 0), fmt(sb.get("sbl_change_lots"), 0, True)))
+    rv = s.get("tsmc_revenue")
+    if rv:
+        L += ["", "## 台積電月營收（%s，公告日 %s）" % (rv["period"], rv.get("announced")), "",
+              "營收 %s 億元｜月增 %s%%｜年增 %s%%" % (fmt(rv["revenue_100m"]), fmt(rv["mom_pct"], 2, True), fmt(rv.get("yoy_pct"), 2, True))]
+    uq = s.get("us_quotes") or []
+    if uq:
+        L += ["", "## 美股指數與個股（正式收盤；各列自帶日期，美東交易日）", "",
+              "| 代號 名稱 | 日期 | 收盤 | 漲跌 | 漲跌% | 前收 |", "| --- | --- | --- | --- | --- | --- |"]
+        for x in uq:
+            L.append("| %s %s | %s | %s | %s | %s | %s |" % (x["id"], "" if x["name"] == x["id"] else x["name"], x["date"], fmt(x["close"]),
+                     fmt(x["chg"], 2, True), fmt(x["chg_pct"], 2, True), fmt(x["prev_close"])))
+    uy = s.get("us_yields") or []
+    if uy:
+        L += ["", "## 美國公債殖利率（各列自帶日期）", ""]
+        L.append("｜".join("%s %s%%（%s，日變化 %s bp）" % (x["name"], fmt(x["value"]), x["date"], fmt(x["chg_bp"], 1, True)) for x in uy))
+    g = s.get("gold_spot")
+    if g:
+        L += ["", "## 黃金現貨（盤中報價，非收盤）", "", "%s 美元／盎司｜報價時間 %s（FinMind 時戳，時區以 UTC 判讀前請與其他來源核對）" % (fmt(g["price"]), g["time_utc"])]
     L += ["", "## 未取得", "", ("；".join(s["errors"]) if s["errors"] else "無")]
     return "\n".join(L) + "\n"
 
