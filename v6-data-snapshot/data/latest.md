@@ -1,6 +1,6 @@
 # V6 籌碼與價量快照
 
-產生時間（台灣）：2026-12-19 08:23｜來源：FinMind API v4（源 TWSE／TPEx／TAIFEX）
+產生時間（台灣）：2026-12-19 12:58｜來源：FinMind API v4（源 TWSE／TPEx／TAIFEX）
 
 每個區塊各自標示資料日期；日期不是最新交易日代表該資料集尚未更新，不得當成最新資料。
 美股、殖利率、黃金、借券、月營收與 FMP 區塊為 2026-12-19 新增；FinMind 的美股資料通常在美股收盤後數小時才更新。
@@ -121,7 +121,7 @@
 
 ## 黃金現貨（盤中報價，非收盤）
 
-3,657.25 美元／盎司｜報價時間 2026-12-18 22:10:00（FinMind 時戳，時區以 UTC 判讀前請與其他來源核對）
+3,657.25 美元／盎司｜報價時間 2026-12-18 23:05:00（FinMind 時戳，時區以 UTC 判讀前請與其他來源核對）
 
 ## 即時報價快照（FMP；抓取當下的報價。報價時間在該市場收盤之後者即為當日收盤，否則為盤中價）
 
@@ -133,15 +133,15 @@
 | ^RUT Russell 2000 | 指數 | 2,687.17 | +0.72 | 2,667.86 | 2,654.67 | 2,702.07 | 12/19 05:05 |
 | ^VIX VIX | 指數 | 17.39 | -14.67 | 20.38 | 17.15 | 21.19 | 12/19 05:14 |
 | ^N225 日經 225 | 指數 | 60,482.35 | +1.20 | 59,765.96 | 60,168.13 | 60,915.44 | 12/18 14:45 |
-| ^HSI 恆生 | 指數 | 22,006.64 | +0.61 | 21,872.68 | 21,929.93 | 22,194.42 | 12/18 16:09 |
+| ^HSI 恆生 | 指數 | 22,006.60 | +0.61 | 21,872.68 | 21,929.93 | 22,194.42 | 12/18 16:10 |
 | ESUSD E-mini S&P 500 期貨 | 期貨 | 7,372.00 | +0.00 | 7,372.00 | 7,372.00 | 7,372.00 | 12/19 07:00 |
 | BZUSD Brent 原油期貨（近月） | 期貨 | 90.02 | +0.40 | 89.66 | 88.47 | 90.68 | 12/19 06:00 |
-| GCUSD 黃金期貨（近月） | 期貨 | 3,677.90 | -1.52 | 3,734.60 | 3,645.30 | 3,731.80 | 12/19 06:00 |
+| GCUSD 黃金期貨（近月） | 期貨 | 3,677.90 | +0.00 | 3,677.90 | 3,677.90 | 3,677.90 | 12/19 09:27 |
 | XAUUSD 黃金現貨 | 現貨 | 3,657.89 | -1.01 | 3,695.06 | 3,627.76 | 3,712.64 | 12/19 05:59 |
-| USDTWD USD/TWD | 外匯 | 33.071 | -0.10 | 33.105 | 33.037 | 33.167 | 12/19 07:49 |
+| USDTWD USD/TWD | 外匯 | 33.071 | -0.10 | 33.105 | 33.037 | 33.167 | 12/19 09:13 |
 | USDJPY USD/JPY | 外匯 | 161.779 | +0.20 | 161.455 | 160.774 | 161.873 | 12/19 05:59 |
 | USDCNH USD/CNH | 外匯 | 6.7108 | -0.03 | 6.7127 | 6.7035 | 6.7141 | 12/19 05:59 |
-| USDKRW USD/KRW | 外匯 | 1,344.020 | +0.52 | 1,337.130 | 1,334.960 | 1,346.790 | 12/19 07:49 |
+| USDKRW USD/KRW | 外匯 | 1,347.000 | +0.74 | 1,337.130 | 1,334.960 | 1,347.000 | 12/19 11:30 |
 | EURUSD EUR/USD | 外匯 | 1.0671 | -0.50 | 1.0725 | 1.0664 | 1.0746 | 12/19 06:29 |
 | GBPUSD GBP/USD | 外匯 | 1.2769 | -0.15 | 1.2788 | 1.2763 | 1.2818 | 12/19 05:54 |
 | USDCAD USD/CAD | 外匯 | 1.4423 | -0.12 | 1.4440 | 1.4409 | 1.4450 | 12/19 08:00 |
@@ -172,7 +172,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | NVDA | 2027-02-24 | 2.87 | 1,300.49 | 2026-11-17 | 2.68／2.49 | 1,158.44／1,092.80 |
 | AVGO | 2027-03-03 | 4.25 | 385.19 | 2026-12-09 | 3.91／3.83 | 354.42／348.89 |
-| MU | 2027-03-24 | 43.25 | 680.73 | 2026-12-17 | 39.93／38.50 | 636.13／622.80 |
+| MU | 2027-03-24 | 43.25 | 681.01 | 2026-12-17 | 39.93／38.50 | 636.13／622.80 |
 | AMD | 2027-02-02 | 2.90 | 170.84 | 2026-11-03 | 2.09／1.95 | 133.77／131.00 |
 | TSM | 2027-01-21 | 5.17 | 525.80 | 2026-10-15 | 4.60／4.45 | 460.60／456.67 |
 | MSFT | 2027-01-27 | 4.86 | 966.75 | 2026-10-28 | 4.89／4.72 | 922.79／906.17 |
@@ -192,54 +192,54 @@
 | --- | --- | --- | --- | --- | --- |
 | 12/16 08:00 | G20 Meeting | High | — | — | — |
 | 12/16 20:00 | MBA 30-Year Mortgage Rate (Dec/11) | Medium | 7.32 | — | 7.35 |
-| 12/16 21:30 | Retail Sales MoM (Nov) | High | 0.00 | 0.00 | 0.30 |
-| 12/16 21:30 | Retail Sales Ex Gas/Autos MoM (Nov) | High | 0.70 | 0.20 | 0.40 |
 | 12/16 21:30 | Retail Sales YoY (Nov) | High | 6.20 | 6.70 | 6.90 |
-| 12/16 21:30 | Retail Sales Ex Autos MoM (Nov) | High | 0.00 | -0.10 | 0.60 |
+| 12/16 21:30 | Retail Sales Ex Gas/Autos MoM (Nov) | High | 0.70 | 0.20 | 0.40 |
 | 12/16 21:30 | Retail Sales Control Group MoM (Nov) | High | 0.70 | 0.40 | 0.40 |
+| 12/16 21:30 | Retail Sales MoM (Nov) | High | 0.00 | -0.10 | 0.30 |
+| 12/16 21:30 | Retail Sales Ex Autos MoM (Nov) | High | 0.00 | -0.10 | 0.60 |
 | 12/16 22:00 | Fed Bowman Speech | Medium | — | — | — |
 | 12/16 22:15 | Industrial Production MoM (Nov) | Medium | -0.10 | 0.10 | -0.40 |
 | 12/16 22:45 | S&P Global Manufacturing PMI (Dec) | High | 52.20 | 54.00 | 53.80 |
 | 12/16 22:45 | S&P Global Composite PMI (Dec) | Medium | 51.30 | — | 53.70 |
 | 12/16 22:45 | S&P Global Services PMI (Dec) | High | 51.70 | 54.50 | 53.80 |
-| 12/16 23:00 | Business Inventories MoM (Oct) | Medium | 0.70 | 0.70 | 0.70 |
 | 12/16 23:00 | NAHB Housing Market Index (Dec) | Medium | 24.00 | 26.00 | 25.00 |
+| 12/16 23:00 | Business Inventories MoM (Oct) | Medium | 0.70 | 0.70 | 0.70 |
 | 12/16 23:30 | EIA Gasoline Stocks Change (Dec/11) | Medium | 3.11 | 2.10 | 4.42 |
 | 12/16 23:30 | EIA Crude Oil Stocks Change (Dec/11) | Medium | -2.07 | 0.90 | 2.36 |
 | 12/17 21:30 | Continuing Jobless Claims (Dec/05) | High | 1,683.00 | 1,673.00 | 1,653.00 |
-| 12/17 21:30 | Initial Jobless Claims (Dec/12) | High | 181.00 | 194.00 | 195.00 |
-| 12/17 21:30 | Jobless Claims 4-Week Average (Dec/12) | High | 187.00 | 189.00 | 192.25 |
-| 12/17 21:30 | Housing Starts MoM (Nov) | Medium | -7.10 | -2.20 | 7.10 |
-| 12/17 21:30 | Import Prices MoM (Nov) | Medium | 0.80 | -0.40 | 1.10 |
 | 12/17 21:30 | Housing Starts (Nov) | High | 1.19 | 1.25 | 1.28 |
-| 12/17 21:30 | Export Prices MoM (Nov) | Medium | -0.70 | -0.80 | 1.30 |
-| 12/17 21:30 | Building Permits MoM (Nov) | Medium | -8.20 | 0.90 | -7.20 |
+| 12/17 21:30 | Jobless Claims 4-Week Average (Dec/12) | High | 187.00 | 189.00 | 192.25 |
 | 12/17 21:30 | Philadelphia Fed Manufacturing Index (Dec) | Medium | 2.30 | 12.00 | 6.30 |
+| 12/17 21:30 | Initial Jobless Claims (Dec/12) | High | 181.00 | 194.00 | 195.00 |
+| 12/17 21:30 | Import Prices MoM (Nov) | Medium | 0.80 | -0.40 | 1.10 |
+| 12/17 21:30 | Housing Starts MoM (Nov) | Medium | -7.10 | -2.20 | 7.10 |
+| 12/17 21:30 | Building Permits MoM (Nov) | Medium | -8.20 | 0.90 | -7.20 |
+| 12/17 21:30 | Export Prices MoM (Nov) | Medium | -0.70 | -0.80 | 1.30 |
 | 12/17 21:30 | Building Permits (Nov) | High | 1.19 | 1.31 | 1.30 |
 | 12/17 23:00 | Pending Home Sales YoY (Nov) | Medium | -18.80 | -18.00 | -16.70 |
 | 12/17 23:00 | Pending Home Sales MoM (Nov) | Medium | -0.60 | 0.30 | -4.50 |
 | 12/18 21:30 | Current Account (Q3) | Medium | -361.40 | -325.00 | -260.00 |
 | 12/18 23:00 | Michigan Consumer Sentiment (Dec) | High | 56.40 | 55.80 | 51.50 |
+| 12/19 04:30 | CFTC S&P 500 speculative net positions | Medium | -46.20 | — | -68.50 |
 | 12/19 04:30 | CFTC Gold Speculative net positions | Medium | 168.60 | — | 160.30 |
 | 12/19 04:30 | CFTC Nasdaq 100 speculative net positions | Medium | 22.30 | — | 27.90 |
-| 12/19 04:30 | CFTC S&P 500 speculative net positions | Medium | -46.20 | — | -68.50 |
 | 12/19 04:30 | CFTC Crude Oil speculative net positions | Medium | 28.80 | — | 41.90 |
 | 12/21 21:30 | Chicago Fed National Activity Index (Nov) | Medium | — | 0.20 | -0.06 |
 | 12/22 21:15 | ADP Employment Change (Dec) | High | — | — | 1.25 |
 | 12/22 23:00 | CB Consumer Confidence (Dec) | Medium | — | 101.60 | 103.30 |
 | 12/23 05:30 | API Crude Oil Stock Change (Dec/18) | Medium | — | — | -1.43 |
 | 12/23 20:00 | MBA 30-Year Mortgage Rate (Dec/18) | Medium | — | — | 7.32 |
-| 12/23 21:30 | Core PCE Price Index YoY (Nov) | High | — | 3.30 | 3.30 |
-| 12/23 21:30 | Personal Spending MoM (Nov) | High | — | 0.30 | 0.30 |
-| 12/23 21:30 | Personal Income MoM (Nov) | High | — | 0.30 | 0.70 |
+| 12/23 21:30 | Durable Goods Orders MoM (Nov) | High | — | 0.10 | 0.20 |
 | 12/23 21:30 | Durable Goods Orders Ex Defense MoM (Nov) | High | — | 0.20 | 0.40 |
 | 12/23 21:30 | Durable Goods Orders Ex Transp MoM (Nov) | High | — | 0.30 | 0.50 |
 | 12/23 21:30 | PCE Price Index MoM (Nov) | Medium | — | 0.00 | 0.30 |
 | 12/23 21:30 | PCE Price Index YoY (Nov) | Medium | — | 3.70 | 3.80 |
+| 12/23 21:30 | Personal Income MoM (Nov) | High | — | 0.30 | 0.70 |
+| 12/23 21:30 | Core PCE Price Index YoY (Nov) | High | — | 3.30 | 3.30 |
 | 12/23 21:30 | Core PCE Price Index MoM (Nov) | High | — | 0.20 | 0.30 |
-| 12/23 21:30 | Durable Goods Orders MoM (Nov) | High | — | 0.10 | 0.20 |
-| 12/23 23:00 | New Home Sales (Nov) | High | — | 0.66 | 0.70 |
+| 12/23 21:30 | Personal Spending MoM (Nov) | High | — | 0.30 | 0.30 |
 | 12/23 23:00 | New Home Sales MoM (Nov) | High | — | -5.80 | 14.20 |
+| 12/23 23:00 | New Home Sales (Nov) | High | — | 0.66 | 0.70 |
 | 12/23 23:30 | EIA Gasoline Stocks Change (Dec/18) | Medium | — | — | 3.11 |
 | 12/23 23:30 | EIA Crude Oil Stocks Change (Dec/18) | Medium | — | — | -2.07 |
 | 12/24 21:30 | Continuing Jobless Claims (Dec/12) | High | — | 1,695.00 | 1,683.00 |
@@ -247,9 +247,9 @@
 | 12/24 21:30 | Initial Jobless Claims (Dec/19) | High | — | 190.00 | 181.00 |
 | 12/24 22:30 | Fed Cook Speech | Medium | — | — | — |
 | 12/26 04:30 | CFTC Nasdaq 100 speculative net positions | Medium | — | — | 22.30 |
-| 12/26 04:30 | CFTC Gold Speculative net positions | Medium | — | — | 168.60 |
-| 12/26 04:30 | CFTC S&P 500 speculative net positions | Medium | — | — | -46.20 |
 | 12/26 04:30 | CFTC Crude Oil speculative net positions | Medium | — | — | 28.80 |
+| 12/26 04:30 | CFTC S&P 500 speculative net positions | Medium | — | — | -46.20 |
+| 12/26 04:30 | CFTC Gold Speculative net positions | Medium | — | — | 168.60 |
 
 ## 未取得
 
