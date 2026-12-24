@@ -1,0 +1,2008 @@
+{
+ "generated_at_taipei": "2026-12-24 22:42",
+ "source": "FinMind API v4（源 TWSE／TPEx／TAIFEX）",
+ "errors": [],
+ "taiex": {
+  "id": "TAIEX",
+  "name": "加權指數",
+  "date": "2026-12-24",
+  "close": 38040.02,
+  "chg_pct": 2.06,
+  "open": 37460.48,
+  "high": 38215.63,
+  "low": 37460.48,
+  "volume_lots": 7991930,
+  "vol_ratio_20d": 0.76,
+  "sma20": 38930.89,
+  "sma60": 42644.99,
+  "sma120": 43983.49,
+  "rsi14": 45.02,
+  "prev_close": 37271.13,
+  "prev_date": "2026-12-23",
+  "turnover_100m": 5882.95,
+  "turnover_ratio_20d": 0.77
+ },
+ "market_institutional": {
+  "date": "2026-12-24",
+  "unit": "億元",
+  "foreign": 253.0,
+  "trust": -49.9,
+  "dealer": 20.69,
+  "total": 223.79,
+  "foreign_streak_days": 2,
+  "foreign_5d": 912.56,
+  "trust_5d": -134.64,
+  "total_5d": 855.62,
+  "history": [
+   {
+    "date": "2026-12-18",
+    "foreign": 207.71,
+    "trust": -10.82,
+    "dealer": 17.81
+   },
+   {
+    "date": "2026-12-21",
+    "foreign": 505.59,
+    "trust": 41.8,
+    "dealer": 97.82
+   },
+   {
+    "date": "2026-12-22",
+    "foreign": -158.11,
+    "trust": -20.6,
+    "dealer": 0.12
+   },
+   {
+    "date": "2026-12-23",
+    "foreign": 104.37,
+    "trust": -95.12,
+    "dealer": -58.75
+   },
+   {
+    "date": "2026-12-24",
+    "foreign": 253.0,
+    "trust": -49.9,
+    "dealer": 20.69
+   }
+  ]
+ },
+ "market_margin": {
+  "date": "2026-12-24",
+  "short_balance_lots": 240891,
+  "short_change_lots": 15675,
+  "margin_balance_lots": 8542124,
+  "margin_change_lots": -21024,
+  "margin_balance_100m": 4203.95,
+  "margin_change_100m": 1.65
+ },
+ "tx_futures": {
+  "day": {
+   "date": "2026-12-24",
+   "main": {
+    "contract": "202701",
+    "open": 37935.0,
+    "high": 38471.0,
+    "low": 37777.0,
+    "close": 38306.0,
+    "change": 942.0,
+    "change_pct": 2.52,
+    "volume": 46609,
+    "settlement": 38287.0,
+    "open_interest": 119912
+   },
+   "others": [
+    {
+     "contract": "202702",
+     "open": 38111.0,
+     "high": 38520.0,
+     "low": 38000.0,
+     "close": 38438.0,
+     "change": 910.0,
+     "change_pct": 2.42,
+     "volume": 102,
+     "settlement": 38434.0,
+     "open_interest": 635
+    },
+    {
+     "contract": "202703",
+     "open": 38180.0,
+     "high": 38581.0,
+     "low": 38150.0,
+     "close": 38581.0,
+     "change": 908.0,
+     "change_pct": 2.41,
+     "volume": 9,
+     "settlement": 38581.0,
+     "open_interest": 344
+    }
+   ]
+  },
+  "night": {
+   "date": "2026-12-24",
+   "main": {
+    "contract": "202701",
+    "open": 37450.0,
+    "high": 38203.0,
+    "low": 37272.0,
+    "close": 38162.0,
+    "change": 798.0,
+    "change_pct": 2.14,
+    "volume": 36025,
+    "settlement": null,
+    "open_interest": null
+   },
+   "others": [
+    {
+     "contract": "202702",
+     "open": 37599.0,
+     "high": 38305.0,
+     "low": 37550.0,
+     "close": 38305.0,
+     "change": 777.0,
+     "change_pct": 2.07,
+     "volume": 98,
+     "settlement": null,
+     "open_interest": null
+    },
+    {
+     "contract": "202703",
+     "open": 37962.0,
+     "high": 38260.0,
+     "low": 37789.0,
+     "close": 38260.0,
+     "change": 587.0,
+     "change_pct": 1.56,
+     "volume": 14,
+     "settlement": null,
+     "open_interest": null
+    }
+   ]
+  }
+ },
+ "tx_institutional": {
+  "date": "2026-12-24",
+  "contract": "TX",
+  "unit": "口",
+  "dealer": {
+   "long_oi": 1749,
+   "short_oi": 4420,
+   "net_oi": -2671
+  },
+  "trust": {
+   "long_oi": 102353,
+   "short_oi": 3736,
+   "net_oi": 98617
+  },
+  "foreign": {
+   "long_oi": 6071,
+   "short_oi": 105555,
+   "net_oi": -99484,
+   "net_oi_change": -881,
+   "net_oi_change_streak_days": -1,
+   "short_long_ratio": 17.39
+  },
+  "foreign_net_oi_history": [
+   {
+    "date": "2026-12-17",
+    "net_oi": -101935
+   },
+   {
+    "date": "2026-12-18",
+    "net_oi": -104631
+   },
+   {
+    "date": "2026-12-21",
+    "net_oi": -107488
+   },
+   {
+    "date": "2026-12-22",
+    "net_oi": -105166
+   },
+   {
+    "date": "2026-12-23",
+    "net_oi": -98603
+   },
+   {
+    "date": "2026-12-24",
+    "net_oi": -99484
+   }
+  ]
+ },
+ "mtx_institutional": {
+  "date": "2026-12-24",
+  "contract": "MTX",
+  "unit": "口",
+  "dealer": {
+   "long_oi": 850,
+   "short_oi": 7300,
+   "net_oi": -6450
+  },
+  "trust": {
+   "long_oi": 106,
+   "short_oi": 142,
+   "net_oi": -36
+  },
+  "foreign": {
+   "long_oi": 3641,
+   "short_oi": 2254,
+   "net_oi": 1387,
+   "net_oi_change": -716,
+   "net_oi_change_streak_days": -1,
+   "short_long_ratio": 0.62
+  },
+  "foreign_net_oi_history": [
+   {
+    "date": "2026-12-17",
+    "net_oi": 373
+   },
+   {
+    "date": "2026-12-18",
+    "net_oi": 936
+   },
+   {
+    "date": "2026-12-21",
+    "net_oi": 1810
+   },
+   {
+    "date": "2026-12-22",
+    "net_oi": 1497
+   },
+   {
+    "date": "2026-12-23",
+    "net_oi": 2103
+   },
+   {
+    "date": "2026-12-24",
+    "net_oi": 1387
+   }
+  ]
+ },
+ "tmf_institutional": {
+  "date": "2026-12-24",
+  "contract": "TMF",
+  "unit": "口",
+  "dealer": {
+   "long_oi": 2111,
+   "short_oi": 32255,
+   "net_oi": -30144
+  },
+  "trust": {
+   "long_oi": 0,
+   "short_oi": 0,
+   "net_oi": 0
+  },
+  "foreign": {
+   "long_oi": 15226,
+   "short_oi": 776,
+   "net_oi": 14450,
+   "net_oi_change": 7907,
+   "net_oi_change_streak_days": 2,
+   "short_long_ratio": 0.05
+  },
+  "foreign_net_oi_history": [
+   {
+    "date": "2026-12-17",
+    "net_oi": 11053
+   },
+   {
+    "date": "2026-12-18",
+    "net_oi": 3570
+   },
+   {
+    "date": "2026-12-21",
+    "net_oi": 12198
+   },
+   {
+    "date": "2026-12-22",
+    "net_oi": 5451
+   },
+   {
+    "date": "2026-12-23",
+    "net_oi": 6543
+   },
+   {
+    "date": "2026-12-24",
+    "net_oi": 14450
+   }
+  ]
+ },
+ "txo_pcr": {
+  "date": "2026-12-24",
+  "volume_pcr_pct": 155.53,
+  "oi_pcr_pct": 59.95,
+  "top_call_oi": [
+   {
+    "contract": "202612F4",
+    "strike": 36800.0,
+    "oi": 4008
+   },
+   {
+    "contract": "202612F4",
+    "strike": 36900.0,
+    "oi": 4003
+   },
+   {
+    "contract": "202612F4",
+    "strike": 37900.0,
+    "oi": 3799
+   }
+  ],
+  "top_put_oi": [
+   {
+    "contract": "202612F4",
+    "strike": 36000.0,
+    "oi": 2697
+   },
+   {
+    "contract": "202612F4",
+    "strike": 32400.0,
+    "oi": 2522
+   },
+   {
+    "contract": "202612F4",
+    "strike": 37500.0,
+    "oi": 2081
+   }
+  ]
+ },
+ "tsmc_revenue": {
+  "period": "2026-11",
+  "announced": "2026-12-10",
+  "revenue_100m": 5619.07,
+  "mom_pct": -4.26,
+  "yoy_pct": 63.53
+ },
+ "gold_spot": {
+  "time_utc": "2026-12-24 14:30:00",
+  "price": 3636.96
+ },
+ "us_quotes": [
+  {
+   "id": "^GSPC",
+   "name": "S&P 500",
+   "date": "2026-12-23",
+   "close": 7378.44,
+   "prev_close": 7318.07,
+   "chg": 60.37,
+   "chg_pct": 0.82,
+   "high": 7380.31,
+   "low": 7301.82
+  },
+  {
+   "id": "^DJI",
+   "name": "Dow",
+   "date": "2026-12-23",
+   "close": 50106.46,
+   "prev_close": 49781.23,
+   "chg": 325.23,
+   "chg_pct": 0.65,
+   "high": 50118.84,
+   "low": 49794.08
+  },
+  {
+   "id": "^IXIC",
+   "name": "Nasdaq",
+   "date": "2026-12-23",
+   "close": 25028.96,
+   "prev_close": 24745.98,
+   "chg": 282.98,
+   "chg_pct": 1.14,
+   "high": 25039.29,
+   "low": 24659.3
+  },
+  {
+   "id": "^VIX",
+   "name": "VIX",
+   "date": "2026-12-23",
+   "close": 15.68,
+   "prev_close": 17.35,
+   "chg": -1.67,
+   "chg_pct": -9.63,
+   "high": 17.5,
+   "low": 15.68
+  },
+  {
+   "id": "^SOX",
+   "name": "費半 SOX",
+   "date": "2026-12-23",
+   "close": 9831.27,
+   "prev_close": 9662.64,
+   "chg": 168.63,
+   "chg_pct": 1.75,
+   "high": 9857.64,
+   "low": 9499.32
+  },
+  {
+   "id": "TSM",
+   "name": "TSM",
+   "date": "2026-12-23",
+   "close": 349.85,
+   "prev_close": 347.09,
+   "chg": 2.76,
+   "chg_pct": 0.8,
+   "high": 350.35,
+   "low": 338.97
+  },
+  {
+   "id": "NVDA",
+   "name": "NVDA",
+   "date": "2026-12-23",
+   "close": 140.81,
+   "prev_close": 134.93,
+   "chg": 5.88,
+   "chg_pct": 4.36,
+   "high": 141.33,
+   "low": 133.61
+  },
+  {
+   "id": "AMD",
+   "name": "AMD",
+   "date": "2026-12-23",
+   "close": 487.62,
+   "prev_close": 475.64,
+   "chg": 11.98,
+   "chg_pct": 2.52,
+   "high": 490.21,
+   "low": 467.4
+  },
+  {
+   "id": "AVGO",
+   "name": "AVGO",
+   "date": "2026-12-23",
+   "close": 399.65,
+   "prev_close": 388.94,
+   "chg": 10.71,
+   "chg_pct": 2.75,
+   "high": 400.68,
+   "low": 384.0
+  },
+  {
+   "id": "MU",
+   "name": "MU",
+   "date": "2026-12-23",
+   "close": 771.03,
+   "prev_close": 773.92,
+   "chg": -2.89,
+   "chg_pct": -0.37,
+   "high": 778.65,
+   "low": 755.5
+  },
+  {
+   "id": "MSFT",
+   "name": "MSFT",
+   "date": "2026-12-23",
+   "close": 460.21,
+   "prev_close": 458.91,
+   "chg": 1.3,
+   "chg_pct": 0.28,
+   "high": 460.32,
+   "low": 454.6
+  },
+  {
+   "id": "META",
+   "name": "META",
+   "date": "2026-12-23",
+   "close": 730.22,
+   "prev_close": 732.04,
+   "chg": -1.82,
+   "chg_pct": -0.25,
+   "high": 737.0,
+   "low": 722.76
+  },
+  {
+   "id": "GOOGL",
+   "name": "GOOGL",
+   "date": "2026-12-23",
+   "close": 289.42,
+   "prev_close": 289.92,
+   "chg": -0.5,
+   "chg_pct": -0.17,
+   "high": 290.25,
+   "low": 286.89
+  },
+  {
+   "id": "AAPL",
+   "name": "AAPL",
+   "date": "2026-12-23",
+   "close": 342.43,
+   "prev_close": 341.54,
+   "chg": 0.89,
+   "chg_pct": 0.26,
+   "high": 343.11,
+   "low": 340.38
+  },
+  {
+   "id": "AMZN",
+   "name": "AMZN",
+   "date": "2026-12-23",
+   "close": 273.24,
+   "prev_close": 272.83,
+   "chg": 0.41,
+   "chg_pct": 0.15,
+   "high": 273.5,
+   "low": 270.01
+  }
+ ],
+ "us_yields": [
+  {
+   "name": "美 2 年",
+   "date": "2026-12-23",
+   "value": 4.86,
+   "chg_bp": 1.0
+  },
+  {
+   "name": "美 10 年",
+   "date": "2026-12-23",
+   "value": 5.03,
+   "chg_bp": 1.0
+  },
+  {
+   "name": "美 30 年",
+   "date": "2026-12-23",
+   "value": 5.42,
+   "chg_bp": 1.0
+  }
+ ],
+ "fmp": {
+  "quotes": [
+   {
+    "symbol": "^GSPC",
+    "name": "S&P 500",
+    "kind": "指數",
+    "price": 7420.27,
+    "prev_close": 7378.44,
+    "chg": 41.83,
+    "chg_pct": 0.56692,
+    "low": 7393.87,
+    "high": 7420.96,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "^DJI",
+    "name": "Dow",
+    "kind": "指數",
+    "price": 50408.11,
+    "prev_close": 50106.46,
+    "chg": 301.65,
+    "chg_pct": 0.60202,
+    "low": 50223.47,
+    "high": 50412.29,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "^IXIC",
+    "name": "Nasdaq",
+    "kind": "指數",
+    "price": 25200.24,
+    "prev_close": 25028.963,
+    "chg": 171.277,
+    "chg_pct": 0.68432,
+    "low": 25108.719,
+    "high": 25200.984,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "^RUT",
+    "name": "Russell 2000",
+    "kind": "指數",
+    "price": 2700.95784,
+    "prev_close": 2688.7797,
+    "chg": 12.17814,
+    "chg_pct": 0.45292,
+    "low": 2688.7798,
+    "high": 2700.95784,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "^VIX",
+    "name": "VIX",
+    "kind": "指數",
+    "price": 15.24,
+    "prev_close": 15.68,
+    "chg": -0.44,
+    "chg_pct": -2.80612,
+    "low": 15.24,
+    "high": 17.26,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "^N225",
+    "name": "日經 225",
+    "kind": "指數",
+    "price": 60615.39,
+    "prev_close": 60196.63,
+    "chg": 418.76,
+    "chg_pct": 0.69565,
+    "low": 60390.58,
+    "high": 61036.02,
+    "time_taipei": "12/24 14:25"
+   },
+   {
+    "symbol": "^HSI",
+    "name": "恆生",
+    "kind": "指數",
+    "price": 22697.41,
+    "prev_close": 22593.5,
+    "chg": 103.91,
+    "chg_pct": 0.45991,
+    "low": 22512.29,
+    "high": 22697.41,
+    "time_taipei": "12/24 12:09"
+   },
+   {
+    "symbol": "ESUSD",
+    "name": "E-mini S&P 500 期貨",
+    "kind": "期貨",
+    "price": 7465.5,
+    "prev_close": 7441.5,
+    "chg": 24,
+    "chg_pct": 0.32252,
+    "low": 7440,
+    "high": 7469.75,
+    "time_taipei": "12/24 22:32"
+   },
+   {
+    "symbol": "BZUSD",
+    "name": "Brent 原油期貨（近月）",
+    "kind": "期貨",
+    "price": 87.77,
+    "prev_close": 88.45,
+    "chg": -0.68,
+    "chg_pct": -0.7688,
+    "low": 87.41,
+    "high": 88.51,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "GCUSD",
+    "name": "黃金期貨（近月）",
+    "kind": "期貨",
+    "price": 3648.6,
+    "prev_close": 3618.6,
+    "chg": 30,
+    "chg_pct": 0.82905,
+    "low": 3621.4,
+    "high": 3677.6,
+    "time_taipei": "12/24 22:32"
+   },
+   {
+    "symbol": "XAUUSD",
+    "name": "黃金現貨",
+    "kind": "現貨",
+    "price": 3634.345,
+    "prev_close": 3625.635,
+    "chg": 8.71,
+    "chg_pct": 0.24023,
+    "low": 3606.64,
+    "high": 3662.565,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "USDTWD",
+    "name": "USD/TWD",
+    "kind": "外匯",
+    "price": 32.966,
+    "prev_close": 33.048,
+    "chg": -0.0820013,
+    "chg_pct": -0.24813,
+    "low": 32.95,
+    "high": 33.12,
+    "time_taipei": "12/24 22:40"
+   },
+   {
+    "symbol": "USDJPY",
+    "name": "USD/JPY",
+    "kind": "外匯",
+    "price": 161.893,
+    "prev_close": 161.767,
+    "chg": 0.126,
+    "chg_pct": 0.0778898,
+    "low": 161.705,
+    "high": 161.988,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "USDCNH",
+    "name": "USD/CNH",
+    "kind": "外匯",
+    "price": 6.68229,
+    "prev_close": 6.70747,
+    "chg": -0.02518,
+    "chg_pct": -0.3754,
+    "low": 6.68062,
+    "high": 6.7103,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "USDKRW",
+    "name": "USD/KRW",
+    "kind": "外匯",
+    "price": 1330.72,
+    "prev_close": 1334.79,
+    "chg": -4.07,
+    "chg_pct": -0.30492,
+    "low": 1330.27,
+    "high": 1334.79,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "EURUSD",
+    "name": "EUR/USD",
+    "kind": "外匯",
+    "price": 1.07065,
+    "prev_close": 1.0676,
+    "chg": 0.00305,
+    "chg_pct": 0.28569,
+    "low": 1.06724,
+    "high": 1.07112,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "GBPUSD",
+    "name": "GBP/USD",
+    "kind": "外匯",
+    "price": 1.27945,
+    "prev_close": 1.27528,
+    "chg": 0.00417,
+    "chg_pct": 0.32699,
+    "low": 1.27419,
+    "high": 1.27967,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "USDCAD",
+    "name": "USD/CAD",
+    "kind": "外匯",
+    "price": 1.43217,
+    "prev_close": 1.43665,
+    "chg": -0.00448,
+    "chg_pct": -0.31184,
+    "low": 1.43198,
+    "high": 1.43693,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "USDSEK",
+    "name": "USD/SEK",
+    "kind": "外匯",
+    "price": 10.4875,
+    "prev_close": 10.50917,
+    "chg": -0.02166925,
+    "chg_pct": -0.20619,
+    "low": 10.47558,
+    "high": 10.5208,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "USDCHF",
+    "name": "USD/CHF",
+    "kind": "外匯",
+    "price": 0.86299,
+    "prev_close": 0.8649,
+    "chg": -0.00191,
+    "chg_pct": -0.22083,
+    "low": 0.86295,
+    "high": 0.86574,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "TSM",
+    "name": "TSM",
+    "kind": "美股",
+    "price": 351.81229,
+    "prev_close": 349.74,
+    "chg": 2.07229,
+    "chg_pct": 0.59252,
+    "low": 349.64999,
+    "high": 352.48019,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "NVDA",
+    "name": "NVDA",
+    "kind": "美股",
+    "price": 141.59,
+    "prev_close": 140.81,
+    "chg": 0.78,
+    "chg_pct": 0.55394,
+    "low": 139.88,
+    "high": 142.34,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "AMD",
+    "name": "AMD",
+    "kind": "美股",
+    "price": 486.22,
+    "prev_close": 487.62,
+    "chg": -1.4,
+    "chg_pct": -0.28711,
+    "low": 481.944,
+    "high": 488.99,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "AVGO",
+    "name": "AVGO",
+    "kind": "美股",
+    "price": 398.33,
+    "prev_close": 399.65,
+    "chg": -1.32,
+    "chg_pct": -0.33029,
+    "low": 397.6201,
+    "high": 400.15,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "MU",
+    "name": "MU",
+    "kind": "美股",
+    "price": 776.23,
+    "prev_close": 771.03,
+    "chg": 5.2,
+    "chg_pct": 0.67442,
+    "low": 763.6,
+    "high": 783,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "MSFT",
+    "name": "MSFT",
+    "kind": "美股",
+    "price": 465.5,
+    "prev_close": 460.21,
+    "chg": 5.29,
+    "chg_pct": 1.14948,
+    "low": 463.47,
+    "high": 465.97,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "META",
+    "name": "META",
+    "kind": "美股",
+    "price": 742,
+    "prev_close": 730.22,
+    "chg": 11.78,
+    "chg_pct": 1.61321,
+    "low": 729.91,
+    "high": 742,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "GOOGL",
+    "name": "GOOGL",
+    "kind": "美股",
+    "price": 292.75,
+    "prev_close": 289.42,
+    "chg": 3.33,
+    "chg_pct": 1.15058,
+    "low": 290.9,
+    "high": 292.8,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "AAPL",
+    "name": "AAPL",
+    "kind": "美股",
+    "price": 343.4215,
+    "prev_close": 342.43,
+    "chg": 0.9915,
+    "chg_pct": 0.28955,
+    "low": 342.66,
+    "high": 343.78,
+    "time_taipei": "12/24 22:42"
+   },
+   {
+    "symbol": "AMZN",
+    "name": "AMZN",
+    "kind": "美股",
+    "price": 274.33,
+    "prev_close": 273.24,
+    "chg": 1.09,
+    "chg_pct": 0.39892,
+    "low": 274.15,
+    "high": 275.56,
+    "time_taipei": "12/24 22:42"
+   }
+  ],
+  "earnings": [
+   {
+    "symbol": "NVDA",
+    "next_date": "2027-02-24",
+    "eps_est": 2.87,
+    "rev_est": 130218500000,
+    "last_date": "2026-11-17",
+    "eps_actual": 2.68,
+    "eps_est_last": 2.49,
+    "rev_actual": 115844000000,
+    "rev_est_last": 109280400000
+   },
+   {
+    "symbol": "AVGO",
+    "next_date": "2027-03-03",
+    "eps_est": 4.25,
+    "rev_est": 38519100000,
+    "last_date": "2026-12-09",
+    "eps_actual": 3.91,
+    "eps_est_last": 3.83,
+    "rev_actual": 35442000000,
+    "rev_est_last": 34889470000
+   },
+   {
+    "symbol": "MU",
+    "next_date": "2027-03-24",
+    "eps_est": 43.38,
+    "rev_est": 68177440000,
+    "last_date": "2026-12-17",
+    "eps_actual": 39.93,
+    "eps_est_last": 38.51,
+    "rev_actual": 63613000000,
+    "rev_est_last": 62307200000
+   },
+   {
+    "symbol": "AMD",
+    "next_date": "2027-02-02",
+    "eps_est": 2.9,
+    "rev_est": 17083740000,
+    "last_date": "2026-11-03",
+    "eps_actual": 2.09,
+    "eps_est_last": 1.95,
+    "rev_actual": 13377000000,
+    "rev_est_last": 13099620000
+   },
+   {
+    "symbol": "TSM",
+    "next_date": "2027-01-21",
+    "eps_est": 5.07,
+    "rev_est": 52580010000,
+    "last_date": "2026-10-15",
+    "eps_actual": 4.6,
+    "eps_est_last": 4.45,
+    "rev_actual": 46059610000,
+    "rev_est_last": 45667070000
+   },
+   {
+    "symbol": "MSFT",
+    "next_date": "2027-01-27",
+    "eps_est": 4.86,
+    "rev_est": 96650490000,
+    "last_date": "2026-10-28",
+    "eps_actual": 4.89,
+    "eps_est_last": 4.72,
+    "rev_actual": 92279000000,
+    "rev_est_last": 90616650000
+   },
+   {
+    "symbol": "GOOGL",
+    "next_date": "2027-02-03",
+    "eps_est": 3.13,
+    "rev_est": 142314800000,
+    "last_date": "2026-10-28",
+    "eps_actual": 2.12,
+    "eps_est_last": 3.02,
+    "rev_actual": 127577000000,
+    "rev_est_last": 128001400000
+   },
+   {
+    "symbol": "AMZN",
+    "next_date": "2027-02-04",
+    "eps_est": 2.47,
+    "rev_est": 245148700000,
+    "last_date": "2026-10-29",
+    "eps_actual": 1.89,
+    "eps_est_last": 1.97,
+    "rev_actual": 201944000000,
+    "rev_est_last": 202222400000
+   },
+   {
+    "symbol": "META",
+    "next_date": "2027-01-27",
+    "eps_est": 8.39,
+    "rev_est": 75083970000,
+    "last_date": "2026-10-21",
+    "eps_actual": 7.4,
+    "eps_est_last": 6.54,
+    "rev_actual": 64601000000,
+    "rev_est_last": 63343010000
+   },
+   {
+    "symbol": "AAPL",
+    "next_date": "2027-02-04",
+    "eps_est": 2.94,
+    "rev_est": 156172600000,
+    "last_date": "2026-11-02",
+    "eps_actual": 2.05,
+    "eps_est_last": 1.99,
+    "rev_actual": 114477000000,
+    "rev_est_last": 113404200000
+   },
+   {
+    "symbol": "NKE",
+    "next_date": "2027-03-30",
+    "eps_est": 0.2357,
+    "rev_est": 10104200000,
+    "last_date": "2026-12-17",
+    "eps_actual": 0.37,
+    "eps_est_last": 0.3859,
+    "rev_actual": 11023000000,
+    "rev_est_last": 11109180000
+   },
+   {
+    "symbol": "FDX",
+    "next_date": "2027-02-02",
+    "eps_est": 6.46,
+    "rev_est": 25516640000,
+    "last_date": "2026-10-28",
+    "eps_actual": 3.74,
+    "eps_est_last": 3.34,
+    "rev_actual": 22855000000,
+    "rev_est_last": 22549450000
+   },
+   {
+    "symbol": "COST",
+    "next_date": "2027-03-04",
+    "eps_est": 4.88,
+    "rev_est": 76541400000,
+    "last_date": "2026-12-10",
+    "eps_actual": 4.93,
+    "eps_est_last": 4.95,
+    "rev_actual": 75767000000,
+    "rev_est_last": 74897050000
+   },
+   {
+    "symbol": "WMT",
+    "next_date": "2027-02-18",
+    "eps_est": 0.77,
+    "rev_est": 200225600000,
+    "last_date": "2026-11-19",
+    "eps_actual": 0.65,
+    "eps_est_last": 0.638,
+    "rev_actual": 188835000000,
+    "rev_est_last": 187378800000
+   },
+   {
+    "symbol": "TGT",
+    "next_date": "2027-03-02",
+    "eps_est": 2.65,
+    "rev_est": 32083240000,
+    "last_date": "2026-11-18",
+    "eps_actual": 2.65,
+    "eps_est_last": 2.09,
+    "rev_actual": 27067000000,
+    "rev_est_last": 26532790000
+   }
+  ],
+  "calendar": [
+   {
+    "time_taipei": "12/21 21:30",
+    "sort": "2026-12-21T21:30:00+08:00",
+    "event": "Chicago Fed National Activity Index (Nov)",
+    "impact": "Medium",
+    "actual": -0.15,
+    "estimate": 0.2,
+    "previous": 0,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/22 23:00",
+    "sort": "2026-12-22T23:00:00+08:00",
+    "event": "CB Consumer Confidence (Dec)",
+    "impact": "Medium",
+    "actual": 92.2,
+    "estimate": 101.6,
+    "previous": 102.4,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/23 07:00",
+    "sort": "2026-12-23T07:00:00+08:00",
+    "event": "API Crude Oil Stock Change (Dec/18)",
+    "impact": "Medium",
+    "actual": 2.484,
+    "estimate": null,
+    "previous": -1.432,
+    "unit": "M"
+   },
+   {
+    "time_taipei": "12/23 20:00",
+    "sort": "2026-12-23T20:00:00+08:00",
+    "event": "MBA 30-Year Mortgage Rate (Dec/18)",
+    "impact": "Medium",
+    "actual": 7.3,
+    "estimate": null,
+    "previous": 7.32,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Core PCE Price Index YoY (Nov)",
+    "impact": "High",
+    "actual": 3.4,
+    "estimate": 3.4,
+    "previous": 3.3,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Durable Goods Orders Ex Defense MoM (Nov)",
+    "impact": "High",
+    "actual": -2.1,
+    "estimate": 0.2,
+    "previous": 0.4,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Personal Spending MoM (Nov)",
+    "impact": "High",
+    "actual": 0.4,
+    "estimate": 0.3,
+    "previous": 0.2,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Continuing Jobless Claims (Dec/12)",
+    "impact": "High",
+    "actual": 1652,
+    "estimate": 1695,
+    "previous": 1671,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Initial Jobless Claims (Dec/19)",
+    "impact": "High",
+    "actual": 181,
+    "estimate": 190,
+    "previous": 181,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Durable Goods Orders Ex Transp MoM (Nov)",
+    "impact": "High",
+    "actual": -0.2,
+    "estimate": 0.5,
+    "previous": 0.5,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Jobless Claims 4-Week Average (Dec/19)",
+    "impact": "High",
+    "actual": 184.5,
+    "estimate": 186,
+    "previous": 187,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "GDP Price Index QoQ (Q3)",
+    "impact": "Medium",
+    "actual": 2,
+    "estimate": 1.9,
+    "previous": 6.1,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Personal Income MoM (Nov)",
+    "impact": "High",
+    "actual": 0.3,
+    "estimate": 0.3,
+    "previous": 0.8,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "PCE Price Index YoY (Nov)",
+    "impact": "Medium",
+    "actual": 3.8,
+    "estimate": 3.7,
+    "previous": 3.9,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Core PCE Price Index MoM (Nov)",
+    "impact": "High",
+    "actual": 0.2,
+    "estimate": 0.2,
+    "previous": 0.3,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "GDP Growth Rate QoQ (Q3)",
+    "impact": "High",
+    "actual": 4.3,
+    "estimate": 4.3,
+    "previous": 2.2,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "PCE Price Index MoM (Nov)",
+    "impact": "Medium",
+    "actual": 0.1,
+    "estimate": 0.1,
+    "previous": 0.3,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Durable Goods Orders MoM (Nov)",
+    "impact": "High",
+    "actual": -1.6,
+    "estimate": -0.6,
+    "previous": 0.1,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 23:00",
+    "sort": "2026-12-23T23:00:00+08:00",
+    "event": "New Home Sales MoM (Nov)",
+    "impact": "High",
+    "actual": -11.1,
+    "estimate": -5.8,
+    "previous": 2.8,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 23:00",
+    "sort": "2026-12-23T23:00:00+08:00",
+    "event": "New Home Sales (Nov)",
+    "impact": "High",
+    "actual": 0.562,
+    "estimate": 0.652,
+    "previous": 0.632,
+    "unit": "M"
+   },
+   {
+    "time_taipei": "12/23 23:30",
+    "sort": "2026-12-23T23:30:00+08:00",
+    "event": "EIA Gasoline Stocks Change (Dec/18)",
+    "impact": "Medium",
+    "actual": 0.877,
+    "estimate": 1.8,
+    "previous": 3.109,
+    "unit": "M"
+   },
+   {
+    "time_taipei": "12/23 23:30",
+    "sort": "2026-12-23T23:30:00+08:00",
+    "event": "EIA Crude Oil Stocks Change (Dec/18)",
+    "impact": "Medium",
+    "actual": 0.828,
+    "estimate": -0.3,
+    "previous": -2.074,
+    "unit": "M"
+   },
+   {
+    "time_taipei": "12/24 22:30",
+    "sort": "2026-12-24T22:30:00+08:00",
+    "event": "Fed Cook Speech",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": null,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/26 04:30",
+    "sort": "2026-12-26T04:30:00+08:00",
+    "event": "CFTC Crude Oil speculative net positions",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": 28.8,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/26 04:30",
+    "sort": "2026-12-26T04:30:00+08:00",
+    "event": "CFTC Nasdaq 100 speculative net positions",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": 22.3,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/26 04:30",
+    "sort": "2026-12-26T04:30:00+08:00",
+    "event": "CFTC Gold Speculative net positions",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": 168.6,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/26 04:30",
+    "sort": "2026-12-26T04:30:00+08:00",
+    "event": "CFTC S&P 500 speculative net positions",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": -46.2,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/28 21:30",
+    "sort": "2026-12-28T21:30:00+08:00",
+    "event": "Goods Trade Balance (Nov)",
+    "impact": "High",
+    "actual": null,
+    "estimate": -0.16,
+    "previous": -149.7,
+    "unit": "B"
+   },
+   {
+    "time_taipei": "12/28 21:30",
+    "sort": "2026-12-28T21:30:00+08:00",
+    "event": "Retail Inventories Ex Autos MoM (Nov)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": 0.4,
+    "previous": 0.6,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/28 21:30",
+    "sort": "2026-12-28T21:30:00+08:00",
+    "event": "Wholesale Inventories MoM (Nov)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": 0.7,
+    "previous": 1,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/28 23:30",
+    "sort": "2026-12-28T23:30:00+08:00",
+    "event": "Dallas Fed Manufacturing Index (Dec)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": 6.5,
+    "previous": 6.8,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/29 22:00",
+    "sort": "2026-12-29T22:00:00+08:00",
+    "event": "S&P/Case-Shiller Home Price YoY (Oct)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": 2.4,
+    "previous": 2.6,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/30 05:30",
+    "sort": "2026-12-30T05:30:00+08:00",
+    "event": "API Crude Oil Stock Change (Dec/25)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": 2.484,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/30 20:00",
+    "sort": "2026-12-30T20:00:00+08:00",
+    "event": "MBA 30-Year Mortgage Rate (Dec/25)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": 7.3,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/30 22:45",
+    "sort": "2026-12-30T22:45:00+08:00",
+    "event": "Chicago PMI (Dec)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": 57,
+    "previous": 57.4,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/30 23:30",
+    "sort": "2026-12-30T23:30:00+08:00",
+    "event": "EIA Gasoline Stocks Change (Dec/25)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": 0.877,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/30 23:30",
+    "sort": "2026-12-30T23:30:00+08:00",
+    "event": "EIA Crude Oil Stocks Change (Dec/25)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": 0.828,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/31 03:00",
+    "sort": "2026-12-31T03:00:00+08:00",
+    "event": "FOMC Minutes",
+    "impact": "High",
+    "actual": null,
+    "estimate": null,
+    "previous": null,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/31 21:30",
+    "sort": "2026-12-31T21:30:00+08:00",
+    "event": "Initial Jobless Claims (Dec/26)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 190,
+    "previous": 181,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/31 21:30",
+    "sort": "2026-12-31T21:30:00+08:00",
+    "event": "Jobless Claims 4-Week Average (Dec/26)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 187,
+    "previous": 184.5,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/31 21:30",
+    "sort": "2026-12-31T21:30:00+08:00",
+    "event": "Continuing Jobless Claims (Dec/19)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 1698,
+    "previous": 1652,
+    "unit": null
+   }
+  ],
+  "dxy_calc": 106.08,
+  "treasury": {
+   "date": "2026-12-23",
+   "prev_date": "2026-12-22",
+   "rates": {
+    "month3": {
+     "value": 4.46,
+     "chg_bp": 1.0
+    },
+    "year2": {
+     "value": 4.86,
+     "chg_bp": 1.0
+    },
+    "year5": {
+     "value": 4.87,
+     "chg_bp": 1.0
+    },
+    "year10": {
+     "value": 5.03,
+     "chg_bp": 1.0
+    },
+    "year30": {
+     "value": 5.42,
+     "chg_bp": 1.0
+    }
+   }
+  }
+ },
+ "stocks": [
+  {
+   "id": "2330",
+   "name": "台積電",
+   "price": {
+    "id": "2330",
+    "name": "台積電",
+    "date": "2026-12-24",
+    "close": 2120.0,
+    "chg_pct": 2.66,
+    "open": 2100.0,
+    "high": 2140.0,
+    "low": 2095.0,
+    "volume_lots": 14879,
+    "vol_ratio_20d": 0.43,
+    "sma20": 2147.25,
+    "sma60": 2281.75,
+    "sma120": 2341.79,
+    "rsi14": 47.44,
+    "prev_close": 2065.0,
+    "prev_date": "2026-12-23",
+    "turnover_100m": 314.65,
+    "turnover_ratio_20d": 0.42
+   },
+   "chip": {
+    "date": "2026-12-24",
+    "foreign_lots": 3015,
+    "trust_lots": 134,
+    "dealer_lots": 653,
+    "total_lots": 3802,
+    "foreign_streak_days": 1,
+    "foreign_5d_lots": 5903
+   },
+   "margin": {
+    "date": "2026-12-24",
+    "margin_balance_lots": 27570.0,
+    "margin_change_lots": -418.0,
+    "short_balance_lots": 19.0,
+    "short_change_lots": 3.0
+   },
+   "holding": {
+    "date": "2026-12-24",
+    "foreign_holding_pct": 67.38
+   },
+   "sbl": {
+    "date": "2026-12-24",
+    "sbl_balance_lots": 12576,
+    "sbl_change_lots": -40
+   }
+  },
+  {
+   "id": "2317",
+   "name": "鴻海",
+   "price": {
+    "id": "2317",
+    "name": "鴻海",
+    "date": "2026-12-24",
+    "close": 225.0,
+    "chg_pct": 2.51,
+    "open": 221.0,
+    "high": 225.0,
+    "low": 219.0,
+    "volume_lots": 24257,
+    "vol_ratio_20d": 0.73,
+    "sma20": 218.85,
+    "sma60": 231.97,
+    "sma120": 240.38,
+    "rsi14": 52.68,
+    "prev_close": 219.5,
+    "prev_date": "2026-12-23",
+    "turnover_100m": 54.2,
+    "turnover_ratio_20d": 0.74
+   },
+   "chip": {
+    "date": "2026-12-24",
+    "foreign_lots": -7023,
+    "trust_lots": 12528,
+    "dealer_lots": 742,
+    "total_lots": 6246,
+    "foreign_streak_days": -4,
+    "foreign_5d_lots": -24215
+   },
+   "margin": {
+    "date": "2026-12-24",
+    "margin_balance_lots": 42102.0,
+    "margin_change_lots": -276.0,
+    "short_balance_lots": 604.0,
+    "short_change_lots": 25.0
+   },
+   "holding": {
+    "date": "2026-12-24",
+    "foreign_holding_pct": 39.51
+   },
+   "sbl": {
+    "date": "2026-12-24",
+    "sbl_balance_lots": 84360,
+    "sbl_change_lots": 310
+   }
+  },
+  {
+   "id": "2454",
+   "name": "聯發科",
+   "price": {
+    "id": "2454",
+    "name": "聯發科",
+    "date": "2026-12-24",
+    "close": 3515.0,
+    "chg_pct": 0.14,
+    "open": 3600.0,
+    "high": 3645.0,
+    "low": 3510.0,
+    "volume_lots": 5133,
+    "vol_ratio_20d": 0.52,
+    "sma20": 3706.5,
+    "sma60": 3994.25,
+    "sma120": 4038.62,
+    "rsi14": 44.69,
+    "prev_close": 3510.0,
+    "prev_date": "2026-12-23",
+    "turnover_100m": 182.86,
+    "turnover_ratio_20d": 0.5
+   },
+   "chip": {
+    "date": "2026-12-24",
+    "foreign_lots": 500,
+    "trust_lots": -514,
+    "dealer_lots": 187,
+    "total_lots": 172,
+    "foreign_streak_days": 1,
+    "foreign_5d_lots": 4950
+   },
+   "margin": {
+    "date": "2026-12-24",
+    "margin_balance_lots": 10660.0,
+    "margin_change_lots": 140.0,
+    "short_balance_lots": 29.0,
+    "short_change_lots": 3.0
+   },
+   "holding": {
+    "date": "2026-12-24",
+    "foreign_holding_pct": 51.77
+   },
+   "sbl": {
+    "date": "2026-12-24",
+    "sbl_balance_lots": 9374,
+    "sbl_change_lots": 121
+   }
+  },
+  {
+   "id": "2308",
+   "name": "台達電",
+   "price": {
+    "id": "2308",
+    "name": "台達電",
+    "date": "2026-12-24",
+    "close": 1035.0,
+    "chg_pct": 4.55,
+    "open": 1035.0,
+    "high": 1070.0,
+    "low": 1005.0,
+    "volume_lots": 9403,
+    "vol_ratio_20d": 0.6,
+    "sma20": 1066.0,
+    "sma60": 1325.0,
+    "sma120": 1553.75,
+    "rsi14": 45.5,
+    "prev_close": 990.0,
+    "prev_date": "2026-12-23",
+    "turnover_100m": 97.51,
+    "turnover_ratio_20d": 0.58
+   },
+   "chip": {
+    "date": "2026-12-24",
+    "foreign_lots": 862,
+    "trust_lots": -107,
+    "dealer_lots": 130,
+    "total_lots": 885,
+    "foreign_streak_days": 1,
+    "foreign_5d_lots": 941
+   },
+   "margin": {
+    "date": "2026-12-24",
+    "margin_balance_lots": 8686.0,
+    "margin_change_lots": -92.0,
+    "short_balance_lots": 138.0,
+    "short_change_lots": 47.0
+   },
+   "holding": {
+    "date": "2026-12-24",
+    "foreign_holding_pct": 58.22
+   },
+   "sbl": {
+    "date": "2026-12-24",
+    "sbl_balance_lots": 10578,
+    "sbl_change_lots": -32
+   }
+  },
+  {
+   "id": "2382",
+   "name": "廣達",
+   "price": {
+    "id": "2382",
+    "name": "廣達",
+    "date": "2026-12-24",
+    "close": 296.0,
+    "chg_pct": 2.25,
+    "open": 291.5,
+    "high": 296.0,
+    "low": 288.5,
+    "volume_lots": 18352,
+    "vol_ratio_20d": 1.35,
+    "sma20": 273.82,
+    "sma60": 294.69,
+    "sma120": 314.51,
+    "rsi14": 61.66,
+    "prev_close": 289.5,
+    "prev_date": "2026-12-23",
+    "turnover_100m": 53.75,
+    "turnover_ratio_20d": 1.42
+   },
+   "chip": {
+    "date": "2026-12-24",
+    "foreign_lots": -5460,
+    "trust_lots": 13246,
+    "dealer_lots": -140,
+    "total_lots": 7646,
+    "foreign_streak_days": -6,
+    "foreign_5d_lots": -57752
+   },
+   "margin": {
+    "date": "2026-12-24",
+    "margin_balance_lots": 11162.0,
+    "margin_change_lots": -53.0,
+    "short_balance_lots": 619.0,
+    "short_change_lots": 17.0
+   },
+   "holding": {
+    "date": "2026-12-24",
+    "foreign_holding_pct": 20.56
+   },
+   "sbl": {
+    "date": "2026-12-24",
+    "sbl_balance_lots": 74874,
+    "sbl_change_lots": 188
+   }
+  },
+  {
+   "id": "2881",
+   "name": "富邦金",
+   "price": {
+    "id": "2881",
+    "name": "富邦金",
+    "date": "2026-12-24",
+    "close": 124.5,
+    "chg_pct": -0.8,
+    "open": 126.5,
+    "high": 127.0,
+    "low": 123.0,
+    "volume_lots": 26368,
+    "vol_ratio_20d": 1.04,
+    "sma20": 128.43,
+    "sma60": 145.03,
+    "sma120": 139.99,
+    "rsi14": 40.79,
+    "prev_close": 125.5,
+    "prev_date": "2026-12-23",
+    "turnover_100m": 32.68,
+    "turnover_ratio_20d": 1.01
+   },
+   "chip": {
+    "date": "2026-12-24",
+    "foreign_lots": 8531,
+    "trust_lots": -12480,
+    "dealer_lots": 645,
+    "total_lots": -3305,
+    "foreign_streak_days": 6,
+    "foreign_5d_lots": 31161
+   },
+   "margin": {
+    "date": "2026-12-24",
+    "margin_balance_lots": 5371.0,
+    "margin_change_lots": 136.0,
+    "short_balance_lots": 41.0,
+    "short_change_lots": -83.0
+   },
+   "holding": {
+    "date": "2026-12-24",
+    "foreign_holding_pct": 18.68
+   },
+   "sbl": {
+    "date": "2026-12-24",
+    "sbl_balance_lots": 113147,
+    "sbl_change_lots": 170
+   }
+  },
+  {
+   "id": "2882",
+   "name": "國泰金",
+   "price": {
+    "id": "2882",
+    "name": "國泰金",
+    "date": "2026-12-24",
+    "close": 95.5,
+    "chg_pct": 1.38,
+    "open": 95.0,
+    "high": 96.4,
+    "low": 94.7,
+    "volume_lots": 16892,
+    "vol_ratio_20d": 0.45,
+    "sma20": 96.34,
+    "sma60": 105.95,
+    "sma120": 104.19,
+    "rsi14": 44.85,
+    "prev_close": 94.2,
+    "prev_date": "2026-12-23",
+    "turnover_100m": 16.15,
+    "turnover_ratio_20d": 0.44
+   },
+   "chip": {
+    "date": "2026-12-24",
+    "foreign_lots": -6710,
+    "trust_lots": 8025,
+    "dealer_lots": 32,
+    "total_lots": 1347,
+    "foreign_streak_days": -5,
+    "foreign_5d_lots": -36193
+   },
+   "margin": {
+    "date": "2026-12-24",
+    "margin_balance_lots": 4697.0,
+    "margin_change_lots": -87.0,
+    "short_balance_lots": 149.0,
+    "short_change_lots": 12.0
+   },
+   "holding": {
+    "date": "2026-12-24",
+    "foreign_holding_pct": 23.49
+   },
+   "sbl": {
+    "date": "2026-12-24",
+    "sbl_balance_lots": 37609,
+    "sbl_change_lots": 402
+   }
+  },
+  {
+   "id": "2303",
+   "name": "聯電",
+   "price": {
+    "id": "2303",
+    "name": "聯電",
+    "date": "2026-12-24",
+    "close": 82.3,
+    "chg_pct": 0.24,
+    "open": 83.7,
+    "high": 83.7,
+    "low": 81.3,
+    "volume_lots": 58272,
+    "vol_ratio_20d": 0.62,
+    "sma20": 87.14,
+    "sma60": 107.97,
+    "sma120": 121.63,
+    "rsi14": 39.92,
+    "prev_close": 82.1,
+    "prev_date": "2026-12-23",
+    "turnover_100m": 47.9,
+    "turnover_ratio_20d": 0.58
+   },
+   "chip": {
+    "date": "2026-12-24",
+    "foreign_lots": -13936,
+    "trust_lots": 10620,
+    "dealer_lots": 950,
+    "total_lots": -2366,
+    "foreign_streak_days": -5,
+    "foreign_5d_lots": -111255
+   },
+   "margin": {
+    "date": "2026-12-24",
+    "margin_balance_lots": 107216.0,
+    "margin_change_lots": 602.0,
+    "short_balance_lots": 491.0,
+    "short_change_lots": 43.0
+   },
+   "holding": {
+    "date": "2026-12-24",
+    "foreign_holding_pct": 37.36
+   },
+   "sbl": {
+    "date": "2026-12-24",
+    "sbl_balance_lots": 155816,
+    "sbl_change_lots": 1161
+   }
+  },
+  {
+   "id": "2412",
+   "name": "中華電",
+   "price": {
+    "id": "2412",
+    "name": "中華電",
+    "date": "2026-12-24",
+    "close": 170.0,
+    "chg_pct": 0.29,
+    "open": 169.5,
+    "high": 171.5,
+    "low": 169.0,
+    "volume_lots": 5543,
+    "vol_ratio_20d": 0.29,
+    "sma20": 167.62,
+    "sma60": 160.13,
+    "sma120": 149.37,
+    "rsi14": 57.59,
+    "prev_close": 169.5,
+    "prev_date": "2026-12-23",
+    "turnover_100m": 9.42,
+    "turnover_ratio_20d": 0.3
+   },
+   "chip": {
+    "date": "2026-12-24",
+    "foreign_lots": -21,
+    "trust_lots": -764,
+    "dealer_lots": 242,
+    "total_lots": -543,
+    "foreign_streak_days": -1,
+    "foreign_5d_lots": 12350
+   },
+   "margin": {
+    "date": "2026-12-24",
+    "margin_balance_lots": 853.0,
+    "margin_change_lots": -76.0,
+    "short_balance_lots": 294.0,
+    "short_change_lots": -1.0
+   },
+   "holding": {
+    "date": "2026-12-24",
+    "foreign_holding_pct": 19.3
+   },
+   "sbl": {
+    "date": "2026-12-24",
+    "sbl_balance_lots": 36580,
+    "sbl_change_lots": 138
+   }
+  },
+  {
+   "id": "3711",
+   "name": "日月光投控",
+   "price": {
+    "id": "3711",
+    "name": "日月光投控",
+    "date": "2026-12-24",
+    "close": 508.0,
+    "chg_pct": 2.32,
+    "open": 523.0,
+    "high": 529.0,
+    "low": 504.0,
+    "volume_lots": 14584,
+    "vol_ratio_20d": 0.74,
+    "sma20": 531.65,
+    "sma60": 598.98,
+    "sma120": 609.38,
+    "rsi14": 45.16,
+    "prev_close": 496.5,
+    "prev_date": "2026-12-23",
+    "turnover_100m": 75.16,
+    "turnover_ratio_20d": 0.71
+   },
+   "chip": {
+    "date": "2026-12-24",
+    "foreign_lots": 3466,
+    "trust_lots": -2595,
+    "dealer_lots": -75,
+    "total_lots": 797,
+    "foreign_streak_days": 5,
+    "foreign_5d_lots": 13669
+   },
+   "margin": {
+    "date": "2026-12-24",
+    "margin_balance_lots": 9689.0,
+    "margin_change_lots": 119.0,
+    "short_balance_lots": 137.0,
+    "short_change_lots": 26.0
+   },
+   "holding": {
+    "date": "2026-12-24",
+    "foreign_holding_pct": 74.51
+   },
+   "sbl": {
+    "date": "2026-12-24",
+    "sbl_balance_lots": 29858,
+    "sbl_change_lots": 493
+   }
+  }
+ ]
+}
