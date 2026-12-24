@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-24 09:23",
+ "generated_at_taipei": "2026-12-24 13:55",
  "source": "FinMind API v4（源 TWSE／TPEx／TAIFEX）",
  "errors": [],
  "taiex": {
@@ -353,8 +353,8 @@
   "yoy_pct": 63.53
  },
  "gold_spot": {
-  "time_utc": "2026-12-24 00:30:00",
-  "price": 3618.04
+  "time_utc": "2026-12-24 04:30:00",
+  "price": 3639.14
  },
  "us_quotes": [
   {
@@ -549,13 +549,13 @@
     "symbol": "^GSPC",
     "name": "S&P 500",
     "kind": "指數",
-    "price": 7378.14,
+    "price": 7378.44,
     "prev_close": 7318.07,
-    "chg": 60.07,
-    "chg_pct": 0.82084,
+    "chg": 60.37,
+    "chg_pct": 0.82494,
     "low": 7301.82,
     "high": 7380.31,
-    "time_taipei": "12/24 04:59"
+    "time_taipei": "12/24 05:31"
    },
    {
     "symbol": "^DJI",
@@ -585,13 +585,13 @@
     "symbol": "^RUT",
     "name": "Russell 2000",
     "kind": "指數",
-    "price": 2688.7797,
+    "price": 2688.7798,
     "prev_close": 2676.86652,
-    "chg": 11.91318,
-    "chg_pct": 0.44504,
-    "low": 2669.76631,
+    "chg": 11.91328,
+    "chg_pct": 0.44505,
+    "low": 2669.7664,
     "high": 2689.76448,
-    "time_taipei": "12/24 05:03"
+    "time_taipei": "12/24 05:30"
    },
    {
     "symbol": "^VIX",
@@ -609,181 +609,181 @@
     "symbol": "^N225",
     "name": "日經 225",
     "kind": "指數",
-    "price": 60554,
+    "price": 60618.87,
     "prev_close": 60196.63,
-    "chg": 357.37,
-    "chg_pct": 0.59367,
-    "low": 60453.6,
+    "chg": 422.24,
+    "chg_pct": 0.70143,
+    "low": 60390.58,
     "high": 61036.02,
-    "time_taipei": "12/24 09:08"
+    "time_taipei": "12/24 13:40"
    },
    {
     "symbol": "^HSI",
     "name": "恆生",
     "kind": "指數",
-    "price": 22593.49,
-    "prev_close": 22230.69,
-    "chg": 362.8,
-    "chg_pct": 1.63198,
-    "low": 22422.93,
-    "high": 22858.21,
-    "time_taipei": "12/23 16:08"
+    "price": 22697.41,
+    "prev_close": 22593.5,
+    "chg": 103.91,
+    "chg_pct": 0.45991,
+    "low": 22512.29,
+    "high": 22697.41,
+    "time_taipei": "12/24 12:09"
    },
    {
     "symbol": "ESUSD",
     "name": "E-mini S&P 500 期貨",
     "kind": "期貨",
-    "price": 7443.75,
+    "price": 7458,
     "prev_close": 7441.5,
-    "chg": 2.25,
-    "chg_pct": 0.03023584,
-    "low": 7440.25,
+    "chg": 16.5,
+    "chg_pct": 0.22173,
+    "low": 7440,
     "high": 7464.5,
-    "time_taipei": "12/24 09:13"
+    "time_taipei": "12/24 13:45"
    },
    {
     "symbol": "BZUSD",
     "name": "Brent 原油期貨（近月）",
     "kind": "期貨",
-    "price": 88.41,
+    "price": 87.6,
     "prev_close": 88.45,
-    "chg": -0.04,
-    "chg_pct": -0.04522329,
-    "low": 88.18,
+    "chg": -0.85,
+    "chg_pct": -0.96099,
+    "low": 87.59,
     "high": 88.54,
-    "time_taipei": "12/24 09:23"
+    "time_taipei": "12/24 13:55"
    },
    {
     "symbol": "GCUSD",
     "name": "黃金期貨（近月）",
     "kind": "期貨",
-    "price": 3628.2,
+    "price": 3662.4,
     "prev_close": 3618.6,
-    "chg": 9.6,
-    "chg_pct": 0.2653,
-    "low": 3622.2,
-    "high": 3644.3,
-    "time_taipei": "12/24 09:13"
+    "chg": 43.8,
+    "chg_pct": 1.21041,
+    "low": 3621.4,
+    "high": 3664.3,
+    "time_taipei": "12/24 13:45"
    },
    {
     "symbol": "XAUUSD",
     "name": "黃金現貨",
     "kind": "現貨",
-    "price": 3609.07,
+    "price": 3645.97,
     "prev_close": 3625.635,
-    "chg": -16.565,
-    "chg_pct": -0.45689,
-    "low": 3607.03,
-    "high": 3629.39,
-    "time_taipei": "12/24 09:23"
+    "chg": 20.335,
+    "chg_pct": 0.56087,
+    "low": 3606.64,
+    "high": 3648.735,
+    "time_taipei": "12/24 13:55"
    },
    {
     "symbol": "USDTWD",
     "name": "USD/TWD",
     "kind": "外匯",
-    "price": 33.06,
+    "price": 33.041,
     "prev_close": 33.048,
-    "chg": 0.01200096,
-    "chg_pct": 0.03631372,
-    "low": 33.048,
-    "high": 33.103,
-    "time_taipei": "12/24 09:23"
+    "chg": -0.00700022,
+    "chg_pct": -0.02118197,
+    "low": 33.038,
+    "high": 33.12,
+    "time_taipei": "12/24 13:55"
    },
    {
     "symbol": "USDJPY",
     "name": "USD/JPY",
     "kind": "外匯",
-    "price": 161.839,
+    "price": 161.871,
     "prev_close": 161.767,
-    "chg": 0.072,
-    "chg_pct": 0.04450846,
+    "chg": 0.104,
+    "chg_pct": 0.06429,
     "low": 161.705,
-    "high": 161.862,
-    "time_taipei": "12/24 09:23"
+    "high": 161.882,
+    "time_taipei": "12/24 13:55"
    },
    {
     "symbol": "USDCNH",
     "name": "USD/CNH",
     "kind": "外匯",
-    "price": 6.70624,
-    "prev_close": 6.71008,
-    "chg": -0.00384,
-    "chg_pct": -0.05722734,
-    "low": 6.70518,
+    "price": 6.68657,
+    "prev_close": 6.70747,
+    "chg": -0.0209,
+    "chg_pct": -0.31159,
+    "low": 6.6839,
     "high": 6.7103,
-    "time_taipei": "12/24 09:23"
+    "time_taipei": "12/24 13:55"
    },
    {
     "symbol": "USDKRW",
     "name": "USD/KRW",
     "kind": "外匯",
-    "price": 1335.47995,
-    "prev_close": 1334.43,
-    "chg": 1.04995,
-    "chg_pct": 0.0786814,
-    "low": 1333.08,
-    "high": 1337.85994,
-    "time_taipei": "12/24 09:23"
+    "price": 1331.78,
+    "prev_close": 1334.79,
+    "chg": -3.01,
+    "chg_pct": -0.2255,
+    "low": 1330.62,
+    "high": 1335.52,
+    "time_taipei": "12/24 13:55"
    },
    {
     "symbol": "EURUSD",
     "name": "EUR/USD",
     "kind": "外匯",
-    "price": 1.06747,
+    "price": 1.06845,
     "prev_close": 1.0676,
-    "chg": -0.00013,
-    "chg_pct": -0.01217685,
+    "chg": 0.00085,
+    "chg_pct": 0.07961783,
     "low": 1.06724,
-    "high": 1.06803,
-    "time_taipei": "12/24 09:23"
+    "high": 1.06942,
+    "time_taipei": "12/24 13:55"
    },
    {
     "symbol": "GBPUSD",
     "name": "GBP/USD",
     "kind": "外匯",
-    "price": 1.27531,
+    "price": 1.27683,
     "prev_close": 1.27528,
-    "chg": 3e-05,
-    "chg_pct": 0.00235242,
+    "chg": 0.00155,
+    "chg_pct": 0.12154,
     "low": 1.27419,
-    "high": 1.27564,
-    "time_taipei": "12/24 09:23"
+    "high": 1.278,
+    "time_taipei": "12/24 13:55"
    },
    {
     "symbol": "USDCAD",
     "name": "USD/CAD",
     "kind": "外匯",
-    "price": 1.43615,
+    "price": 1.43559,
     "prev_close": 1.43665,
-    "chg": -0.0005,
-    "chg_pct": -0.03480319,
-    "low": 1.4355,
+    "chg": -0.00106,
+    "chg_pct": -0.07378276,
+    "low": 1.4349,
     "high": 1.43693,
-    "time_taipei": "12/24 09:23"
+    "time_taipei": "12/24 13:55"
    },
    {
     "symbol": "USDSEK",
     "name": "USD/SEK",
     "kind": "外匯",
-    "price": 10.5043,
+    "price": 10.4834,
     "prev_close": 10.50917,
-    "chg": -0.00486925,
-    "chg_pct": -0.04633335,
-    "low": 10.48387,
-    "high": 10.51257,
-    "time_taipei": "12/24 09:23"
+    "chg": -0.02577,
+    "chg_pct": -0.24521,
+    "low": 10.47594,
+    "high": 10.51275,
+    "time_taipei": "12/24 13:55"
    },
    {
     "symbol": "USDCHF",
     "name": "USD/CHF",
     "kind": "外匯",
-    "price": 0.865,
-    "prev_close": 0.86414,
-    "chg": 0.00086000379,
-    "chg_pct": 0.09952135,
-    "low": 0.86453,
+    "price": 0.8642,
+    "prev_close": 0.8649,
+    "chg": -0.000699983771,
+    "chg_pct": -0.08093233,
+    "low": 0.86356,
     "high": 0.86566,
-    "time_taipei": "12/24 09:23"
+    "time_taipei": "12/24 13:55"
    },
    {
     "symbol": "TSM",
@@ -911,7 +911,7 @@
     "symbol": "NVDA",
     "next_date": "2027-02-24",
     "eps_est": 2.87,
-    "rev_est": 130049400000,
+    "rev_est": 130218500000,
     "last_date": "2026-11-17",
     "eps_actual": 2.68,
     "eps_est_last": 2.49,
@@ -1117,81 +1117,11 @@
    {
     "time_taipei": "12/23 21:30",
     "sort": "2026-12-23T21:30:00+08:00",
-    "event": "Durable Goods Orders Ex Defense MoM (Nov)",
-    "impact": "High",
-    "actual": -2.1,
-    "estimate": 0.2,
-    "previous": 0.4,
-    "unit": "%"
-   },
-   {
-    "time_taipei": "12/23 21:30",
-    "sort": "2026-12-23T21:30:00+08:00",
-    "event": "Personal Income MoM (Nov)",
-    "impact": "High",
-    "actual": 0.3,
-    "estimate": 0.3,
-    "previous": 0.8,
-    "unit": "%"
-   },
-   {
-    "time_taipei": "12/23 21:30",
-    "sort": "2026-12-23T21:30:00+08:00",
-    "event": "Durable Goods Orders Ex Transp MoM (Nov)",
-    "impact": "High",
-    "actual": -0.2,
-    "estimate": 0.5,
-    "previous": 0.5,
-    "unit": "%"
-   },
-   {
-    "time_taipei": "12/23 21:30",
-    "sort": "2026-12-23T21:30:00+08:00",
-    "event": "Continuing Jobless Claims (Dec/12)",
-    "impact": "High",
-    "actual": 1652,
-    "estimate": 1695,
-    "previous": 1671,
-    "unit": "K"
-   },
-   {
-    "time_taipei": "12/23 21:30",
-    "sort": "2026-12-23T21:30:00+08:00",
     "event": "Durable Goods Orders MoM (Nov)",
     "impact": "High",
     "actual": -1.6,
     "estimate": -0.6,
     "previous": 0.1,
-    "unit": "%"
-   },
-   {
-    "time_taipei": "12/23 21:30",
-    "sort": "2026-12-23T21:30:00+08:00",
-    "event": "GDP Growth Rate QoQ (Q3)",
-    "impact": "High",
-    "actual": 4.3,
-    "estimate": 4.3,
-    "previous": 2.2,
-    "unit": "%"
-   },
-   {
-    "time_taipei": "12/23 21:30",
-    "sort": "2026-12-23T21:30:00+08:00",
-    "event": "PCE Price Index MoM (Nov)",
-    "impact": "Medium",
-    "actual": 0.1,
-    "estimate": 0.1,
-    "previous": 0.3,
-    "unit": "%"
-   },
-   {
-    "time_taipei": "12/23 21:30",
-    "sort": "2026-12-23T21:30:00+08:00",
-    "event": "GDP Price Index QoQ (Q3)",
-    "impact": "Medium",
-    "actual": 2,
-    "estimate": 1.9,
-    "previous": 6.1,
     "unit": "%"
    },
    {
@@ -1207,32 +1137,32 @@
    {
     "time_taipei": "12/23 21:30",
     "sort": "2026-12-23T21:30:00+08:00",
-    "event": "Initial Jobless Claims (Dec/19)",
-    "impact": "High",
-    "actual": 181,
-    "estimate": 190,
-    "previous": 181,
-    "unit": "K"
-   },
-   {
-    "time_taipei": "12/23 21:30",
-    "sort": "2026-12-23T21:30:00+08:00",
-    "event": "Jobless Claims 4-Week Average (Dec/19)",
-    "impact": "High",
-    "actual": 184.5,
-    "estimate": 186,
-    "previous": 187,
-    "unit": "K"
-   },
-   {
-    "time_taipei": "12/23 21:30",
-    "sort": "2026-12-23T21:30:00+08:00",
     "event": "PCE Price Index YoY (Nov)",
     "impact": "Medium",
     "actual": 3.8,
     "estimate": 3.7,
     "previous": 3.9,
     "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Continuing Jobless Claims (Dec/12)",
+    "impact": "High",
+    "actual": 1652,
+    "estimate": 1695,
+    "previous": 1671,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Initial Jobless Claims (Dec/19)",
+    "impact": "High",
+    "actual": 181,
+    "estimate": 190,
+    "previous": 181,
+    "unit": "K"
    },
    {
     "time_taipei": "12/23 21:30",
@@ -1247,11 +1177,81 @@
    {
     "time_taipei": "12/23 21:30",
     "sort": "2026-12-23T21:30:00+08:00",
+    "event": "PCE Price Index MoM (Nov)",
+    "impact": "Medium",
+    "actual": 0.1,
+    "estimate": 0.1,
+    "previous": 0.3,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
     "event": "Core PCE Price Index YoY (Nov)",
     "impact": "High",
     "actual": 3.4,
     "estimate": 3.4,
     "previous": 3.3,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Jobless Claims 4-Week Average (Dec/19)",
+    "impact": "High",
+    "actual": 184.5,
+    "estimate": 186,
+    "previous": 187,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Personal Income MoM (Nov)",
+    "impact": "High",
+    "actual": 0.3,
+    "estimate": 0.3,
+    "previous": 0.8,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Durable Goods Orders Ex Defense MoM (Nov)",
+    "impact": "High",
+    "actual": -2.1,
+    "estimate": 0.2,
+    "previous": 0.4,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "Durable Goods Orders Ex Transp MoM (Nov)",
+    "impact": "High",
+    "actual": -0.2,
+    "estimate": 0.5,
+    "previous": 0.5,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "GDP Price Index QoQ (Q3)",
+    "impact": "Medium",
+    "actual": 2,
+    "estimate": 1.9,
+    "previous": 6.1,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "12/23 21:30",
+    "sort": "2026-12-23T21:30:00+08:00",
+    "event": "GDP Growth Rate QoQ (Q3)",
+    "impact": "High",
+    "actual": 4.3,
+    "estimate": 4.3,
+    "previous": 2.2,
     "unit": "%"
    },
    {
@@ -1307,11 +1307,11 @@
    {
     "time_taipei": "12/26 04:30",
     "sort": "2026-12-26T04:30:00+08:00",
-    "event": "CFTC Nasdaq 100 speculative net positions",
+    "event": "CFTC Crude Oil speculative net positions",
     "impact": "Medium",
     "actual": null,
     "estimate": null,
-    "previous": 22.3,
+    "previous": 28.8,
     "unit": "K"
    },
    {
@@ -1327,11 +1327,11 @@
    {
     "time_taipei": "12/26 04:30",
     "sort": "2026-12-26T04:30:00+08:00",
-    "event": "CFTC Crude Oil speculative net positions",
+    "event": "CFTC Nasdaq 100 speculative net positions",
     "impact": "Medium",
     "actual": null,
     "estimate": null,
-    "previous": 28.8,
+    "previous": 22.3,
     "unit": "K"
    },
    {
@@ -1343,16 +1343,6 @@
     "estimate": null,
     "previous": 168.6,
     "unit": "K"
-   },
-   {
-    "time_taipei": "12/28 21:30",
-    "sort": "2026-12-28T21:30:00+08:00",
-    "event": "Goods Trade Balance (Nov)",
-    "impact": "High",
-    "actual": null,
-    "estimate": -0.16,
-    "previous": -149.7,
-    "unit": "B"
    },
    {
     "time_taipei": "12/28 21:30",
@@ -1373,6 +1363,16 @@
     "estimate": 0.7,
     "previous": 1,
     "unit": "%"
+   },
+   {
+    "time_taipei": "12/28 21:30",
+    "sort": "2026-12-28T21:30:00+08:00",
+    "event": "Goods Trade Balance (Nov)",
+    "impact": "High",
+    "actual": null,
+    "estimate": -0.16,
+    "previous": -149.7,
+    "unit": "B"
    },
    {
     "time_taipei": "12/28 23:30",
@@ -1457,21 +1457,21 @@
    {
     "time_taipei": "12/31 21:30",
     "sort": "2026-12-31T21:30:00+08:00",
-    "event": "Jobless Claims 4-Week Average (Dec/26)",
-    "impact": "High",
-    "actual": null,
-    "estimate": 187,
-    "previous": 184.5,
-    "unit": "K"
-   },
-   {
-    "time_taipei": "12/31 21:30",
-    "sort": "2026-12-31T21:30:00+08:00",
     "event": "Initial Jobless Claims (Dec/26)",
     "impact": "High",
     "actual": null,
     "estimate": 190,
     "previous": 181,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/31 21:30",
+    "sort": "2026-12-31T21:30:00+08:00",
+    "event": "Jobless Claims 4-Week Average (Dec/26)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 187,
+    "previous": 184.5,
     "unit": "K"
    },
    {
@@ -1485,7 +1485,7 @@
     "unit": null
    }
   ],
-  "dxy_calc": 106.34,
+  "dxy_calc": 106.25,
   "treasury": {
    "date": "2026-12-23",
    "prev_date": "2026-12-22",
