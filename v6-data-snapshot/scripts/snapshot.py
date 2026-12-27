@@ -189,6 +189,14 @@ def futures_daily():
                           "volume": r["volume"], "settlement": r.get("settlement_price") or None,
                           "open_interest": r.get("open_interest") or None}
         out[key] = {"date": d, "main": pick(near), "others": [pick(r) for r in today if r is not near][:2]}
+    if "night" in out:
+        # FinMind/TAIFEX date a night session by the trading day it belongs to (the NEXT trading day).
+        # It actually opens 15:00 on the previous trading day and closes 05:00 the following calendar day.
+        prev = sorted({r["date"] for r in rows if r.get("trading_session") == "position" and r["date"] < out["night"]["date"]})
+        if prev:
+            o = dt.date.fromisoformat(prev[-1])
+            out["night"]["open_date"] = o.isoformat()
+            out["night"]["close_date"] = (o + dt.timedelta(days=1)).isoformat()
     if "day" not in out:
         raise RuntimeError("no day-session rows; sessions seen: %s" % sorted({str(r.get("trading_session")) for r in rows}))
     return out
@@ -219,6 +227,41 @@ def futures_inst(fid):
     return out
 
 
+def taifex_pcr():
+    """Official put/call ratio table from TAIFEX. Returns {date: (volume_pcr, oi_pcr)}; raises on failure."""
+    import re
+    end = dt.datetime.now(TPE).date()
+    start = end - dt.timedelta(days=12)
+    form = urllib.parse.urlencode({"queryStartDate": start.strftime("%Y/%m/%d"), "queryEndDate": end.strftime("%Y/%m/%d")}).encode()
+    hdr = {"User-Agent": "Mozilla/5.0 (v6-data-snapshot)"}
+    last = None
+    for url, data in (("https://www.taifex.com.tw/cht/3/pcRatioDown", form), ("https://www.taifex.com.tw/cht/3/pcRatio", None)):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=hdr), timeout=30) as r:
+                raw = r.read()
+            text = None
+            for enc in ("utf-8", "big5", "cp950"):
+                try:
+                    text = raw.decode(enc)
+                    break
+                except UnicodeDecodeError:
+                    continue
+            if text is None:
+                text = raw.decode("utf-8", "replace")
+            text = re.sub(r"<[^>]+>", " ", text)
+            out = {}
+            pat = r"(\d{4})/(\d{1,2})/(\d{1,2})[\s,]+([\d,]+)[\s,]+([\d,]+)[\s,]+([\d.]+)[\s,]+([\d,]+)[\s,]+([\d,]+)[\s,]+([\d.]+)"
+            for m in re.finditer(pat, text):
+                d = "%s-%02d-%02d" % (m.group(1), int(m.group(2)), int(m.group(3)))
+                out[d] = (float(m.group(6)), float(m.group(9)))
+            if out:
+                return out
+            last = RuntimeError("no rows parsed from %s" % url.rsplit("/", 1)[-1])
+        except Exception as e:  # noqa: BLE001
+            last = e
+    raise last
+
+
 def options_pcr():
     rows = [r for r in fetch("TaiwanOptionDaily", "TXO", 4) if r.get("trading_session") == "position"]
     if not rows:
@@ -240,9 +283,20 @@ def options_pcr():
         by_strike[k] = by_strike.get(k, 0) + o
     top = lambda cp: [{"contract": k[1], "strike": k[2], "oi": int(o)} for k, o in
                       sorted(((k, o) for k, o in by_strike.items() if k[0] == cp), key=lambda x: -x[1])[:3]]
-    return {"date": d, "volume_pcr_pct": round(v["put"] / v["call"] * 100, 2) if v["call"] else None,
-            "oi_pcr_pct": round(oi["put"] / oi["call"] * 100, 2) if oi["call"] else None,
-            "top_call_oi": top("call"), "top_put_oi": top("put")}
+    res = {"date": d, "volume_pcr_pct": round(v["put"] / v["call"] * 100, 2) if v["call"] else None,
+           "oi_pcr_pct": round(oi["put"] / oi["call"] * 100, 2) if oi["call"] else None,
+           "top_call_oi": top("call"), "top_put_oi": top("put"), "source": "computed"}
+    res["computed_volume_pcr_pct"], res["computed_oi_pcr_pct"] = res["volume_pcr_pct"], res["oi_pcr_pct"]
+    try:
+        off = taifex_pcr()
+        if d in off:
+            res["volume_pcr_pct"], res["oi_pcr_pct"] = off[d]
+            res["source"] = "taifex"
+        else:
+            res["source_note"] = "TAIFEX has no row for %s (latest %s)" % (d, max(off))
+    except Exception as e:  # noqa: BLE001
+        res["source_note"] = "TAIFEX: %s" % (type(e).__name__ if not str(e) else str(e)[:80])
+    return res
 
 
 US_INDEX = [("^GSPC", "S&P 500"), ("^DJI", "Dow"), ("^IXIC", "Nasdaq"), ("^VIX", "VIX"), ("^SOX", "費半 SOX")]
@@ -471,7 +525,10 @@ def to_markdown(s):
     for key, title in (("day", "日盤"), ("night", "夜盤")):
         if key in f:
             x = f[key]["main"]
-            L += ["## 台指期%s（%s，合約 %s）" % (title, f[key]["date"], x["contract"]), "",
+            when = f[key]["date"]
+            if key == "night" and f[key].get("open_date"):
+                when = "%s 15:00 開盤～%s 05:00 收盤；期交所歸屬交易日 %s" % (f[key]["open_date"], f[key]["close_date"], f[key]["date"])
+            L += ["## 台指期%s（%s，合約 %s）" % (title, when, x["contract"]), "",
                   "開 %s｜高 %s｜低 %s｜收 %s｜漲跌 %s（%s%%）｜成交量 %s 口｜結算價 %s｜未平倉 %s" % (
                       fmt(x["open"], 0), fmt(x["high"], 0), fmt(x["low"], 0), fmt(x["close"], 0), fmt(x["change"], 0, True),
                       fmt(x["change_pct"], 2, True), fmt(x["volume"], 0), fmt(x["settlement"], 0), fmt(x["open_interest"], 0)), ""]
@@ -490,7 +547,8 @@ def to_markdown(s):
         L.append("")
     p = s.get("txo_pcr")
     if p:
-        L += ["## 台指選擇權 PCR（%s）" % p["date"], "", "成交量 PCR %s%%｜未平倉 PCR %s%%" % (fmt(p["volume_pcr_pct"]), fmt(p["oi_pcr_pct"])),
+        src = "來源：期交所官網" if p.get("source") == "taifex" else "計算值：FinMind 逐筆加總，期交所官網本次未讀到，數值可能與官網不同，引用時須標 [估]"
+        L += ["## 台指選擇權 PCR（%s）" % p["date"], "", "成交量 PCR %s%%｜未平倉 PCR %s%%（%s）" % (fmt(p["volume_pcr_pct"]), fmt(p["oi_pcr_pct"]), src),
               "買權 OI 前三：" + "、".join("%s %s（%s 口）" % (x["contract"], fmt(x["strike"], 0), fmt(x["oi"], 0)) for x in p["top_call_oi"]),
               "賣權 OI 前三：" + "、".join("%s %s（%s 口）" % (x["contract"], fmt(x["strike"], 0), fmt(x["oi"], 0)) for x in p["top_put_oi"]), ""]
     L += ["## 權值股價量", "", "| 代號 名稱 | 日期 | 收盤 | 漲跌% | 成交量(張) | 量比 | SMA20 | SMA60 | RSI14 |", "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
