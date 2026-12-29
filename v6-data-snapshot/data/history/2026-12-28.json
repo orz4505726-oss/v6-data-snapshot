@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2026-12-29 01:35",
+ "generated_at_taipei": "2026-12-29 11:38",
  "source": "FinMind API v4（源 TWSE／TPEx／TAIFEX）",
  "errors": [],
  "taiex": {
@@ -118,47 +118,47 @@
    ]
   },
   "night": {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "main": {
     "contract": "202701",
-    "open": 38190.0,
-    "high": 38746.0,
-    "low": 37901.0,
-    "close": 37988.0,
-    "change": -299.0,
-    "change_pct": -0.78,
-    "volume": 19442,
+    "open": 38038.0,
+    "high": 38675.0,
+    "low": 37490.0,
+    "close": 38627.0,
+    "change": 644.0,
+    "change_pct": 1.7,
+    "volume": 30195,
     "settlement": null,
     "open_interest": null
    },
    "others": [
     {
      "contract": "202702",
-     "open": 38405.0,
-     "high": 38875.0,
-     "low": 38100.0,
-     "close": 38100.0,
-     "change": -334.0,
-     "change_pct": -0.87,
-     "volume": 90,
+     "open": 38000.0,
+     "high": 38764.0,
+     "low": 37720.0,
+     "close": 38764.0,
+     "change": 609.0,
+     "change_pct": 1.6,
+     "volume": 61,
      "settlement": null,
      "open_interest": null
     },
     {
      "contract": "202703",
-     "open": 38509.0,
-     "high": 38660.0,
-     "low": 38509.0,
-     "close": 38622.0,
-     "change": 41.0,
-     "change_pct": 0.11,
-     "volume": 5,
+     "open": 37847.0,
+     "high": 38755.0,
+     "low": 37847.0,
+     "close": 38755.0,
+     "change": 477.0,
+     "change_pct": 1.25,
+     "volume": 10,
      "settlement": null,
      "open_interest": null
     }
    ],
-   "open_date": "2026-12-24",
-   "close_date": "2026-12-25"
+   "open_date": "2026-12-28",
+   "close_date": "2026-12-29"
   }
  },
  "tx_institutional": {
@@ -358,174 +358,174 @@
   "yoy_pct": 63.53
  },
  "gold_spot": {
-  "time_utc": "2026-12-28 16:30:00",
-  "price": 3590.52
+  "time_utc": "2026-12-29 02:30:00",
+  "price": 3603.31
  },
  "us_quotes": [
   {
    "id": "^GSPC",
    "name": "S&P 500",
-   "date": "2026-12-24",
-   "close": 7430.93,
-   "prev_close": 7378.44,
-   "chg": 52.49,
-   "chg_pct": 0.71,
-   "high": 7436.59,
-   "low": 7393.87
+   "date": "2026-12-28",
+   "close": 7418.97,
+   "prev_close": 7430.93,
+   "chg": -11.96,
+   "chg_pct": -0.16,
+   "high": 7422.55,
+   "low": 7379.1
   },
   {
    "id": "^DJI",
    "name": "Dow",
-   "date": "2026-12-24",
-   "close": 50539.15,
-   "prev_close": 50106.46,
-   "chg": 432.69,
-   "chg_pct": 0.86,
-   "high": 50554.51,
-   "low": 50223.47
+   "date": "2026-12-28",
+   "close": 50481.92,
+   "prev_close": 50539.15,
+   "chg": -57.23,
+   "chg_pct": -0.11,
+   "high": 50549.64,
+   "low": 50309.73
   },
   {
    "id": "^IXIC",
    "name": "Nasdaq",
-   "date": "2026-12-24",
-   "close": 25187.15,
-   "prev_close": 25028.96,
-   "chg": 158.19,
-   "chg_pct": 0.63,
-   "high": 25258.41,
-   "low": 25108.72
+   "date": "2026-12-28",
+   "close": 25090.63,
+   "prev_close": 25187.15,
+   "chg": -96.52,
+   "chg_pct": -0.38,
+   "high": 25107.08,
+   "low": 24879.4
   },
   {
    "id": "^VIX",
    "name": "VIX",
-   "date": "2026-12-24",
-   "close": 14.82,
-   "prev_close": 15.68,
-   "chg": -0.86,
-   "chg_pct": -5.48,
-   "high": 15.69,
-   "low": 14.69
+   "date": "2026-12-28",
+   "close": 15.43,
+   "prev_close": 14.82,
+   "chg": 0.61,
+   "chg_pct": 4.12,
+   "high": 17.29,
+   "low": 15.42
   },
   {
    "id": "^SOX",
    "name": "費半 SOX",
-   "date": "2026-12-24",
-   "close": 9743.25,
-   "prev_close": 9831.27,
-   "chg": -88.02,
-   "chg_pct": -0.9,
-   "high": 9875.96,
-   "low": 9678.94
+   "date": "2026-12-28",
+   "close": 9825.07,
+   "prev_close": 9743.25,
+   "chg": 81.82,
+   "chg_pct": 0.84,
+   "high": 9866.03,
+   "low": 9571.59
   },
   {
    "id": "TSM",
    "name": "TSM",
-   "date": "2026-12-24",
-   "close": 348.11,
-   "prev_close": 349.85,
-   "chg": -1.74,
-   "chg_pct": -0.5,
-   "high": 352.81,
-   "low": 346.88
+   "date": "2026-12-28",
+   "close": 348.03,
+   "prev_close": 348.11,
+   "chg": -0.08,
+   "chg_pct": -0.02,
+   "high": 349.2,
+   "low": 341.39
   },
   {
    "id": "NVDA",
    "name": "NVDA",
-   "date": "2026-12-24",
-   "close": 141.83,
-   "prev_close": 140.81,
-   "chg": 1.02,
-   "chg_pct": 0.72,
-   "high": 143.57,
-   "low": 139.88
+   "date": "2026-12-28",
+   "close": 141.85,
+   "prev_close": 141.83,
+   "chg": 0.02,
+   "chg_pct": 0.01,
+   "high": 142.29,
+   "low": 137.71
   },
   {
    "id": "AMD",
    "name": "AMD",
-   "date": "2026-12-24",
-   "close": 481.1,
-   "prev_close": 487.62,
-   "chg": -6.52,
-   "chg_pct": -1.34,
-   "high": 492.17,
-   "low": 478.03
+   "date": "2026-12-28",
+   "close": 484.13,
+   "prev_close": 481.1,
+   "chg": 3.03,
+   "chg_pct": 0.63,
+   "high": 486.53,
+   "low": 467.79
   },
   {
    "id": "AVGO",
    "name": "AVGO",
-   "date": "2026-12-24",
-   "close": 398.38,
-   "prev_close": 399.65,
-   "chg": -1.27,
-   "chg_pct": -0.32,
-   "high": 401.18,
-   "low": 396.32
+   "date": "2026-12-28",
+   "close": 404.12,
+   "prev_close": 398.38,
+   "chg": 5.74,
+   "chg_pct": 1.44,
+   "high": 404.61,
+   "low": 393.62
   },
   {
    "id": "MU",
    "name": "MU",
-   "date": "2026-12-24",
-   "close": 760.19,
-   "prev_close": 771.03,
-   "chg": -10.84,
-   "chg_pct": -1.41,
-   "high": 783.35,
-   "low": 755.28
+   "date": "2026-12-28",
+   "close": 746.26,
+   "prev_close": 760.19,
+   "chg": -13.93,
+   "chg_pct": -1.83,
+   "high": 752.85,
+   "low": 725.32
   },
   {
    "id": "MSFT",
    "name": "MSFT",
-   "date": "2026-12-24",
-   "close": 466.63,
-   "prev_close": 460.21,
-   "chg": 6.42,
-   "chg_pct": 1.4,
-   "high": 466.88,
-   "low": 462.58
+   "date": "2026-12-28",
+   "close": 463.73,
+   "prev_close": 466.63,
+   "chg": -2.9,
+   "chg_pct": -0.62,
+   "high": 467.08,
+   "low": 461.62
   },
   {
    "id": "META",
    "name": "META",
-   "date": "2026-12-24",
-   "close": 736.89,
-   "prev_close": 730.22,
-   "chg": 6.67,
-   "chg_pct": 0.91,
-   "high": 744.64,
-   "low": 729.51
+   "date": "2026-12-28",
+   "close": 729.11,
+   "prev_close": 736.89,
+   "chg": -7.78,
+   "chg_pct": -1.06,
+   "high": 733.0,
+   "low": 722.0
   },
   {
    "id": "GOOGL",
    "name": "GOOGL",
-   "date": "2026-12-24",
-   "close": 292.91,
-   "prev_close": 289.42,
-   "chg": 3.49,
-   "chg_pct": 1.21,
-   "high": 293.52,
-   "low": 290.9
+   "date": "2026-12-28",
+   "close": 290.16,
+   "prev_close": 292.91,
+   "chg": -2.75,
+   "chg_pct": -0.94,
+   "high": 291.13,
+   "low": 287.11
   },
   {
    "id": "AAPL",
    "name": "AAPL",
-   "date": "2026-12-24",
-   "close": 345.67,
-   "prev_close": 342.43,
-   "chg": 3.24,
-   "chg_pct": 0.95,
-   "high": 345.83,
-   "low": 342.6
+   "date": "2026-12-28",
+   "close": 343.76,
+   "prev_close": 345.67,
+   "chg": -1.91,
+   "chg_pct": -0.55,
+   "high": 347.99,
+   "low": 342.71
   },
   {
    "id": "AMZN",
    "name": "AMZN",
-   "date": "2026-12-24",
-   "close": 274.21,
-   "prev_close": 273.24,
-   "chg": 0.97,
-   "chg_pct": 0.35,
-   "high": 275.6,
-   "low": 273.15
+   "date": "2026-12-28",
+   "close": 274.04,
+   "prev_close": 274.21,
+   "chg": -0.17,
+   "chg_pct": -0.06,
+   "high": 274.95,
+   "low": 271.91
   }
  ],
  "us_yields": [
@@ -554,361 +554,361 @@
     "symbol": "^GSPC",
     "name": "S&P 500",
     "kind": "指數",
-    "price": 7403.87,
+    "price": 7417.64,
     "prev_close": 7430.93,
-    "chg": -27.06,
-    "chg_pct": -0.36415,
+    "chg": -13.29,
+    "chg_pct": -0.17885,
     "low": 7379.1,
-    "high": 7408.61,
-    "time_taipei": "12/29 01:35"
+    "high": 7422.55,
+    "time_taipei": "12/29 04:59"
    },
    {
     "symbol": "^DJI",
     "name": "Dow",
     "kind": "指數",
-    "price": 50493.59,
+    "price": 50481.92,
     "prev_close": 50539.15,
-    "chg": -45.56,
-    "chg_pct": -0.09014793,
+    "chg": -57.23,
+    "chg_pct": -0.11324,
     "low": 50309.73,
-    "high": 50520.13,
-    "time_taipei": "12/29 01:35"
+    "high": 50549.64,
+    "time_taipei": "12/29 05:36"
    },
    {
     "symbol": "^IXIC",
     "name": "Nasdaq",
     "kind": "指數",
-    "price": 25001.648,
+    "price": 25090.6305,
     "prev_close": 25187.15,
-    "chg": -185.502,
-    "chg_pct": -0.73649,
+    "chg": -96.5195,
+    "chg_pct": -0.38321,
     "low": 24879.4,
-    "high": 25048.316,
-    "time_taipei": "12/29 01:35"
+    "high": 25107.078,
+    "time_taipei": "12/29 05:00"
    },
    {
     "symbol": "^RUT",
     "name": "Russell 2000",
     "kind": "指數",
-    "price": 2693.44907,
+    "price": 2692.19233,
     "prev_close": 2701.39694,
-    "chg": -7.94787,
-    "chg_pct": -0.29421,
-    "low": 2688.22718,
+    "chg": -9.20461,
+    "chg_pct": -0.34074,
+    "low": 2686.80012,
     "high": 2701.60539,
-    "time_taipei": "12/29 01:35"
+    "time_taipei": "12/29 05:03"
    },
    {
     "symbol": "^VIX",
     "name": "VIX",
     "kind": "指數",
-    "price": 15.93,
+    "price": 15.43,
     "prev_close": 14.82,
-    "chg": 1.11,
-    "chg_pct": 7.48988,
-    "low": 15.89,
+    "chg": 0.61,
+    "chg_pct": 4.11606,
+    "low": 15.42,
     "high": 17.29,
-    "time_taipei": "12/29 01:35"
+    "time_taipei": "12/29 05:13"
    },
    {
     "symbol": "^N225",
     "name": "日經 225",
     "kind": "指數",
-    "price": 59947.27,
-    "prev_close": 60245.04,
-    "chg": -297.77,
-    "chg_pct": -0.49426,
-    "low": 59787.45,
-    "high": 60344.83,
-    "time_taipei": "12/28 14:45"
+    "price": 60563.83,
+    "prev_close": 59947.27,
+    "chg": 616.56,
+    "chg_pct": 1.0285,
+    "low": 60290.57,
+    "high": 60602.9,
+    "time_taipei": "12/29 10:35"
    },
    {
     "symbol": "^HSI",
     "name": "恆生",
     "kind": "指數",
-    "price": 22383.55,
-    "prev_close": 22697.41,
-    "chg": -313.86,
-    "chg_pct": -1.3828,
-    "low": 22330.91,
-    "high": 22684.93,
-    "time_taipei": "12/28 16:08"
+    "price": 22643.32,
+    "prev_close": 22383.56,
+    "chg": 259.76,
+    "chg_pct": 1.16049,
+    "low": 22488,
+    "high": 22653,
+    "time_taipei": "12/29 11:39"
    },
    {
     "symbol": "ESUSD",
     "name": "E-mini S&P 500 期貨",
     "kind": "期貨",
-    "price": 7469.25,
-    "prev_close": 7494.25,
-    "chg": -25,
-    "chg_pct": -0.33359,
-    "low": 7441.25,
-    "high": 7498,
-    "time_taipei": "12/29 01:25"
+    "price": 7482.5,
+    "prev_close": 7480.25,
+    "chg": 2.25,
+    "chg_pct": 0.03007921,
+    "low": 7467,
+    "high": 7486.25,
+    "time_taipei": "12/29 11:29"
    },
    {
     "symbol": "BZUSD",
     "name": "Brent 原油期貨（近月）",
     "kind": "期貨",
-    "price": 87.67,
-    "prev_close": 88.22,
-    "chg": -0.55,
-    "chg_pct": -0.62344,
-    "low": 87.14,
-    "high": 89.4,
-    "time_taipei": "12/29 01:35"
+    "price": 88.92,
+    "prev_close": 87.99,
+    "chg": 0.93,
+    "chg_pct": 1.05694,
+    "low": 87.95,
+    "high": 89,
+    "time_taipei": "12/29 11:39"
    },
    {
     "symbol": "GCUSD",
     "name": "黃金期貨（近月）",
     "kind": "期貨",
-    "price": 3602.5,
-    "prev_close": 3646.7,
-    "chg": -44.2,
-    "chg_pct": -1.21205,
-    "low": 3594.1,
-    "high": 3659.9,
-    "time_taipei": "12/29 01:25"
+    "price": 3618.2,
+    "prev_close": 3603.1,
+    "chg": 15.1,
+    "chg_pct": 0.41908,
+    "low": 3605.5,
+    "high": 3628,
+    "time_taipei": "12/29 11:29"
    },
    {
     "symbol": "XAUUSD",
     "name": "黃金現貨",
     "kind": "現貨",
-    "price": 3588.43,
-    "prev_close": 3637.035,
-    "chg": -48.605,
-    "chg_pct": -1.33639,
-    "low": 3581.675,
-    "high": 3643.405,
-    "time_taipei": "12/29 01:35"
+    "price": 3604.155,
+    "prev_close": 3594.39,
+    "chg": 9.765,
+    "chg_pct": 0.27167,
+    "low": 3591.49,
+    "high": 3614.965,
+    "time_taipei": "12/29 11:39"
    },
    {
     "symbol": "USDTWD",
     "name": "USD/TWD",
     "kind": "外匯",
-    "price": 33.049,
-    "prev_close": 32.983,
-    "chg": 0.06599957,
-    "chg_pct": 0.2001,
-    "low": 32.983,
-    "high": 33.088,
-    "time_taipei": "12/28 23:43"
+    "price": 33.064,
+    "prev_close": 33.057,
+    "chg": 0.007,
+    "chg_pct": 0.02117555,
+    "low": 33.045,
+    "high": 33.111,
+    "time_taipei": "12/29 11:39"
    },
    {
     "symbol": "USDJPY",
     "name": "USD/JPY",
     "kind": "外匯",
-    "price": 162.664,
-    "prev_close": 161.8,
-    "chg": 0.864,
-    "chg_pct": 0.53399,
-    "low": 161.797,
-    "high": 162.912,
-    "time_taipei": "12/29 01:35"
+    "price": 162.75,
+    "prev_close": 162.673,
+    "chg": 0.077,
+    "chg_pct": 0.04733422,
+    "low": 162.545,
+    "high": 162.756,
+    "time_taipei": "12/29 11:39"
    },
    {
     "symbol": "USDCNH",
     "name": "USD/CNH",
     "kind": "外匯",
-    "price": 6.68264,
-    "prev_close": 6.68405,
-    "chg": -0.00141,
-    "chg_pct": -0.02109499,
-    "low": 6.6782,
-    "high": 6.6895,
-    "time_taipei": "12/29 01:35"
+    "price": 6.67618,
+    "prev_close": 6.68107,
+    "chg": -0.00489,
+    "chg_pct": -0.07319187,
+    "low": 6.67224,
+    "high": 6.68343,
+    "time_taipei": "12/29 11:39"
    },
    {
     "symbol": "USDKRW",
     "name": "USD/KRW",
     "kind": "外匯",
-    "price": 1335.37,
-    "prev_close": 1332.78,
-    "chg": 2.59,
-    "chg_pct": 0.19433,
-    "low": 1332.45,
-    "high": 1341.3,
-    "time_taipei": "12/29 01:22"
+    "price": 1334.86,
+    "prev_close": 1338.23,
+    "chg": -3.37,
+    "chg_pct": -0.25183,
+    "low": 1328.53,
+    "high": 1338.81,
+    "time_taipei": "12/29 11:39"
    },
    {
     "symbol": "EURUSD",
     "name": "EUR/USD",
     "kind": "外匯",
-    "price": 1.06668,
-    "prev_close": 1.07036,
-    "chg": -0.00368,
-    "chg_pct": -0.34381,
-    "low": 1.06664,
-    "high": 1.07112,
-    "time_taipei": "12/29 01:35"
+    "price": 1.06652,
+    "prev_close": 1.06689,
+    "chg": -0.00037,
+    "chg_pct": -0.03468024,
+    "low": 1.06649,
+    "high": 1.06786,
+    "time_taipei": "12/29 11:39"
    },
    {
     "symbol": "GBPUSD",
     "name": "GBP/USD",
     "kind": "外匯",
-    "price": 1.27583,
-    "prev_close": 1.27816,
-    "chg": -0.00233,
-    "chg_pct": -0.18229,
-    "low": 1.27515,
-    "high": 1.27952,
-    "time_taipei": "12/29 01:35"
+    "price": 1.27668,
+    "prev_close": 1.27666,
+    "chg": 2e-05,
+    "chg_pct": 0.00156659,
+    "low": 1.27626,
+    "high": 1.27886,
+    "time_taipei": "12/29 11:39"
    },
    {
     "symbol": "USDCAD",
     "name": "USD/CAD",
     "kind": "外匯",
     "price": 1.43704,
-    "prev_close": 1.4342,
-    "chg": 0.00284,
-    "chg_pct": 0.19802,
-    "low": 1.43355,
-    "high": 1.43749,
-    "time_taipei": "12/29 01:35"
+    "prev_close": 1.43488,
+    "chg": 0.00216,
+    "chg_pct": 0.15054,
+    "low": 1.43409,
+    "high": 1.4371,
+    "time_taipei": "12/29 11:39"
    },
    {
     "symbol": "USDSEK",
     "name": "USD/SEK",
     "kind": "外匯",
-    "price": 10.518,
-    "prev_close": 10.4963,
-    "chg": 0.02170031,
-    "chg_pct": 0.20674,
-    "low": 10.4831,
-    "high": 10.54285,
-    "time_taipei": "12/29 01:35"
+    "price": 10.51974,
+    "prev_close": 10.50473,
+    "chg": 0.01500977,
+    "chg_pct": 0.14289,
+    "low": 10.49235,
+    "high": 10.5219,
+    "time_taipei": "12/29 11:39"
    },
    {
     "symbol": "USDCHF",
     "name": "USD/CHF",
     "kind": "外匯",
-    "price": 0.86518,
-    "prev_close": 0.8625,
-    "chg": 0.00268004,
-    "chg_pct": 0.31073,
-    "low": 0.86141,
-    "high": 0.86607,
-    "time_taipei": "12/29 01:35"
+    "price": 0.86594,
+    "prev_close": 0.86423,
+    "chg": 0.00171,
+    "chg_pct": 0.19786,
+    "low": 0.8638,
+    "high": 0.86605,
+    "time_taipei": "12/29 11:39"
    },
    {
     "symbol": "TSM",
     "name": "TSM",
     "kind": "美股",
-    "price": 343.86,
+    "price": 348.03,
     "prev_close": 348.11,
-    "chg": -4.25,
-    "chg_pct": -1.22088,
+    "chg": -0.08,
+    "chg_pct": -0.02298124,
     "low": 341.385,
-    "high": 345.4,
-    "time_taipei": "12/29 01:35"
+    "high": 349.14,
+    "time_taipei": "12/29 05:00"
    },
    {
     "symbol": "NVDA",
     "name": "NVDA",
     "kind": "美股",
-    "price": 140.05,
+    "price": 141.85,
     "prev_close": 141.83,
-    "chg": -1.78,
-    "chg_pct": -1.25502,
+    "chg": 0.02000122,
+    "chg_pct": 0.01410225,
     "low": 137.71,
-    "high": 140.925,
-    "time_taipei": "12/29 01:35"
+    "high": 142.29,
+    "time_taipei": "12/29 05:00"
    },
    {
     "symbol": "AMD",
     "name": "AMD",
     "kind": "美股",
-    "price": 470.65,
+    "price": 484.13,
     "prev_close": 481.1,
-    "chg": -10.45,
-    "chg_pct": -2.17211,
+    "chg": 3.03,
+    "chg_pct": 0.62981,
     "low": 467.79,
-    "high": 476.07,
-    "time_taipei": "12/29 01:35"
+    "high": 486.4772,
+    "time_taipei": "12/29 05:00"
    },
    {
     "symbol": "AVGO",
     "name": "AVGO",
     "kind": "美股",
-    "price": 398,
+    "price": 404.12,
     "prev_close": 398.38,
-    "chg": -0.38,
-    "chg_pct": -0.09538631,
+    "chg": 5.74,
+    "chg_pct": 1.44084,
     "low": 393.6216,
-    "high": 400.5,
-    "time_taipei": "12/29 01:35"
+    "high": 404.58,
+    "time_taipei": "12/29 05:00"
    },
    {
     "symbol": "MU",
     "name": "MU",
     "kind": "美股",
-    "price": 739.58,
+    "price": 746.26,
     "prev_close": 760.04,
-    "chg": -20.46,
-    "chg_pct": -2.69196,
+    "chg": -13.78,
+    "chg_pct": -1.81306,
     "low": 725.3201,
-    "high": 747.08,
-    "time_taipei": "12/29 01:35"
+    "high": 752.61,
+    "time_taipei": "12/29 05:00"
    },
    {
     "symbol": "MSFT",
     "name": "MSFT",
     "kind": "美股",
-    "price": 465.064,
+    "price": 463.73,
     "prev_close": 466.63,
-    "chg": -1.566,
-    "chg_pct": -0.3356,
+    "chg": -2.9,
+    "chg_pct": -0.62148,
     "low": 461.62,
     "high": 467.08,
-    "time_taipei": "12/29 01:35"
+    "time_taipei": "12/29 05:00"
    },
    {
     "symbol": "META",
     "name": "META",
     "kind": "美股",
-    "price": 728.66,
+    "price": 729.11,
     "prev_close": 736.89,
-    "chg": -8.23,
-    "chg_pct": -1.11686,
+    "chg": -7.78,
+    "chg_pct": -1.05579,
     "low": 722,
-    "high": 730.6992,
-    "time_taipei": "12/29 01:35"
+    "high": 733,
+    "time_taipei": "12/29 05:00"
    },
    {
     "symbol": "GOOGL",
     "name": "GOOGL",
     "kind": "美股",
-    "price": 289.435,
+    "price": 290.16,
     "prev_close": 292.91,
-    "chg": -3.475,
-    "chg_pct": -1.18637,
+    "chg": -2.75,
+    "chg_pct": -0.93885,
     "low": 287.11,
-    "high": 289.8151,
-    "time_taipei": "12/29 01:35"
+    "high": 291.13,
+    "time_taipei": "12/29 05:00"
    },
    {
     "symbol": "AAPL",
     "name": "AAPL",
     "kind": "美股",
-    "price": 344.45,
+    "price": 343.76,
     "prev_close": 345.67,
-    "chg": -1.22,
-    "chg_pct": -0.35294,
+    "chg": -1.91,
+    "chg_pct": -0.55255,
     "low": 342.71,
     "high": 347.99,
-    "time_taipei": "12/29 01:35"
+    "time_taipei": "12/29 05:00"
    },
    {
     "symbol": "AMZN",
     "name": "AMZN",
     "kind": "美股",
-    "price": 273.5152,
+    "price": 274.04,
     "prev_close": 274.21,
-    "chg": -0.6948,
-    "chg_pct": -0.25338,
+    "chg": -0.17,
+    "chg_pct": -0.06199628,
     "low": 271.9115,
     "high": 274.95,
-    "time_taipei": "12/29 01:35"
+    "time_taipei": "12/29 05:00"
    }
   ],
   "earnings": [
@@ -1082,22 +1082,22 @@
    {
     "time_taipei": "12/28 21:30",
     "sort": "2026-12-28T21:30:00+08:00",
-    "event": "Goods Trade Balance (Nov)",
-    "impact": "High",
-    "actual": -162.7,
-    "estimate": -146,
-    "previous": -149.68,
-    "unit": "B"
-   },
-   {
-    "time_taipei": "12/28 21:30",
-    "sort": "2026-12-28T21:30:00+08:00",
     "event": "Retail Inventories Ex Autos MoM (Nov)",
     "impact": "Medium",
     "actual": -0.3,
     "estimate": 0.4,
     "previous": 0.5,
     "unit": "%"
+   },
+   {
+    "time_taipei": "12/28 21:30",
+    "sort": "2026-12-28T21:30:00+08:00",
+    "event": "Goods Trade Balance (Nov)",
+    "impact": "High",
+    "actual": -162.7,
+    "estimate": -146,
+    "previous": -149.68,
+    "unit": "B"
    },
    {
     "time_taipei": "12/28 21:30",
@@ -1124,7 +1124,7 @@
     "sort": "2026-12-29T04:30:00+08:00",
     "event": "CFTC Crude Oil speculative net positions",
     "impact": "Medium",
-    "actual": null,
+    "actual": 30,
     "estimate": null,
     "previous": 28.8,
     "unit": "K"
@@ -1132,11 +1132,11 @@
    {
     "time_taipei": "12/29 04:30",
     "sort": "2026-12-29T04:30:00+08:00",
-    "event": "CFTC Gold Speculative net positions",
+    "event": "CFTC Nasdaq 100 speculative net positions",
     "impact": "Medium",
-    "actual": null,
+    "actual": 41.2,
     "estimate": null,
-    "previous": 168.6,
+    "previous": 22.3,
     "unit": "K"
    },
    {
@@ -1144,7 +1144,7 @@
     "sort": "2026-12-29T04:30:00+08:00",
     "event": "CFTC S&P 500 speculative net positions",
     "impact": "Medium",
-    "actual": null,
+    "actual": -112.2,
     "estimate": null,
     "previous": -46.2,
     "unit": "K"
@@ -1152,11 +1152,11 @@
    {
     "time_taipei": "12/29 04:30",
     "sort": "2026-12-29T04:30:00+08:00",
-    "event": "CFTC Nasdaq 100 speculative net positions",
+    "event": "CFTC Gold Speculative net positions",
     "impact": "Medium",
-    "actual": null,
+    "actual": 169.8,
     "estimate": null,
-    "previous": 22.3,
+    "previous": 168.6,
     "unit": "K"
    },
    {
@@ -1202,21 +1202,21 @@
    {
     "time_taipei": "12/30 23:30",
     "sort": "2026-12-30T23:30:00+08:00",
-    "event": "EIA Crude Oil Stocks Change (Dec/25)",
-    "impact": "Medium",
-    "actual": null,
-    "estimate": null,
-    "previous": 0.828,
-    "unit": null
-   },
-   {
-    "time_taipei": "12/30 23:30",
-    "sort": "2026-12-30T23:30:00+08:00",
     "event": "EIA Gasoline Stocks Change (Dec/25)",
     "impact": "Medium",
     "actual": null,
     "estimate": null,
     "previous": 0.877,
+    "unit": null
+   },
+   {
+    "time_taipei": "12/30 23:30",
+    "sort": "2026-12-30T23:30:00+08:00",
+    "event": "EIA Crude Oil Stocks Change (Dec/25)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": 0.828,
     "unit": null
    },
    {
@@ -1232,11 +1232,11 @@
    {
     "time_taipei": "12/31 21:30",
     "sort": "2026-12-31T21:30:00+08:00",
-    "event": "Initial Jobless Claims (Dec/26)",
+    "event": "Jobless Claims 4-Week Average (Dec/26)",
     "impact": "High",
     "actual": null,
-    "estimate": 185,
-    "previous": 181,
+    "estimate": 186,
+    "previous": 184.5,
     "unit": "K"
    },
    {
@@ -1252,31 +1252,11 @@
    {
     "time_taipei": "12/31 21:30",
     "sort": "2026-12-31T21:30:00+08:00",
-    "event": "Jobless Claims 4-Week Average (Dec/26)",
+    "event": "Initial Jobless Claims (Dec/26)",
     "impact": "High",
     "actual": null,
-    "estimate": 186,
-    "previous": 184.5,
-    "unit": "K"
-   },
-   {
-    "time_taipei": "01/05 04:30",
-    "sort": "2027-01-05T04:30:00+08:00",
-    "event": "CFTC Gold Speculative net positions",
-    "impact": "Medium",
-    "actual": null,
-    "estimate": null,
-    "previous": 169.8,
-    "unit": "K"
-   },
-   {
-    "time_taipei": "01/05 04:30",
-    "sort": "2027-01-05T04:30:00+08:00",
-    "event": "CFTC Crude Oil speculative net positions",
-    "impact": "Medium",
-    "actual": null,
-    "estimate": null,
-    "previous": 30,
+    "estimate": 185,
+    "previous": 181,
     "unit": "K"
    },
    {
@@ -1297,6 +1277,26 @@
     "actual": null,
     "estimate": null,
     "previous": 41.2,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "01/05 04:30",
+    "sort": "2027-01-05T04:30:00+08:00",
+    "event": "CFTC Gold Speculative net positions",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": 169.8,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "01/05 04:30",
+    "sort": "2027-01-05T04:30:00+08:00",
+    "event": "CFTC Crude Oil speculative net positions",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": 30,
     "unit": "K"
    },
    {
@@ -1362,7 +1362,7 @@
    {
     "time_taipei": "01/06 23:30",
     "sort": "2027-01-06T23:30:00+08:00",
-    "event": "EIA Crude Oil Stocks Change (Jan/01)",
+    "event": "EIA Gasoline Stocks Change (Jan/01)",
     "impact": "Medium",
     "actual": null,
     "estimate": null,
@@ -1372,7 +1372,7 @@
    {
     "time_taipei": "01/06 23:30",
     "sort": "2027-01-06T23:30:00+08:00",
-    "event": "EIA Gasoline Stocks Change (Jan/01)",
+    "event": "EIA Crude Oil Stocks Change (Jan/01)",
     "impact": "Medium",
     "actual": null,
     "estimate": null,
@@ -1380,29 +1380,29 @@
     "unit": null
    }
   ],
-  "dxy_calc": 106.46,
+  "dxy_calc": 106.48,
   "treasury": {
-   "date": "2026-12-24",
-   "prev_date": "2026-12-23",
+   "date": "2026-12-28",
+   "prev_date": "2026-12-24",
    "rates": {
     "month3": {
-     "value": 4.46,
-     "chg_bp": 0.0
+     "value": 4.5,
+     "chg_bp": 4.0
     },
     "year2": {
      "value": 4.85,
-     "chg_bp": -1.0
+     "chg_bp": 0.0
     },
     "year5": {
-     "value": 4.86,
-     "chg_bp": -1.0
+     "value": 4.87,
+     "chg_bp": 1.0
     },
     "year10": {
      "value": 5.04,
-     "chg_bp": 1.0
+     "chg_bp": 0.0
     },
     "year30": {
-     "value": 5.43,
+     "value": 5.44,
      "chg_bp": 1.0
     }
    }
