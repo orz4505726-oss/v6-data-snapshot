@@ -1,6 +1,6 @@
 # V6 籌碼與價量快照
 
-產生時間（台灣）：2026-12-31 09:40｜來源：FinMind API v4（源 TWSE／TPEx／TAIFEX）
+產生時間（台灣）：2026-12-31 14:04｜來源：FinMind API v4（源 TWSE／TPEx／TAIFEX）
 
 每個區塊各自標示資料日期；日期不是最新交易日代表該資料集尚未更新，不得當成最新資料。
 美股、殖利率、黃金、借券、月營收與 FMP 區塊為 2026-12-19 新增；FinMind 的美股資料通常在美股收盤後數小時才更新。
@@ -121,32 +121,32 @@
 
 ## 黃金現貨（盤中報價，非收盤）
 
-3,519.32 美元／盎司｜報價時間 2026-12-31 00:30:00（FinMind 時戳，時區以 UTC 判讀前請與其他來源核對）
+3,572.70 美元／盎司｜報價時間 2026-12-31 04:30:00（FinMind 時戳，時區以 UTC 判讀前請與其他來源核對）
 
 ## 即時報價快照（FMP；抓取當下的報價。報價時間在該市場收盤之後者即為當日收盤，否則為盤中價）
 
 | 代號 名稱 | 類別 | 報價 | 漲跌% | 前收（正式） | 日低 | 日高 | 報價時間（台灣） |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| ^GSPC S&P 500 | 指數 | 7,334.10 | -0.80 | 7,393.40 | 7,300.64 | 7,401.70 | 12/31 04:59 |
+| ^GSPC S&P 500 | 指數 | 7,331.44 | -0.84 | 7,393.40 | 7,300.64 | 7,401.70 | 12/31 05:31 |
 | ^DJI Dow | 指數 | 49,962.51 | -0.98 | 50,455.94 | 49,858.83 | 50,495.69 | 12/31 05:32 |
-| ^IXIC Nasdaq | 指數 | 24,729.82 | -0.83 | 24,936.33 | 24,565.92 | 24,999.65 | 12/31 05:00 |
-| ^RUT Russell 2000 | 指數 | 2,645.17 | -1.53 | 2,686.33 | 2,634.96 | 2,686.33 | 12/31 05:02 |
-| ^VIX VIX | 指數 | 16.82 | +8.17 | 15.55 | 15.34 | 17.51 | 12/31 05:15 |
-| ^N225 日經 225 | 指數 | 61,060.46 | +0.50 | 60,755.81 | 60,507.19 | 61,155.06 | 12/30 14:45 |
-| ^HSI 恆生 | 指數 | 22,654.00 | -0.31 | 22,723.81 | 22,516.00 | 22,678.60 | 12/31 09:41 |
-| ESUSD E-mini S&P 500 期貨 | 期貨 | 7,380.75 | -0.07 | 7,386.00 | 7,380.75 | 7,390.75 | 12/31 09:30 |
-| BZUSD Brent 原油期貨（近月） | 期貨 | 86.81 | +1.52 | 85.51 | 85.30 | 87.21 | 12/31 09:41 |
-| GCUSD 黃金期貨（近月） | 期貨 | 3,521.60 | -0.44 | 3,537.00 | 3,521.60 | 3,534.50 | 12/31 09:04 |
-| XAUUSD 黃金現貨 | 現貨 | 3,529.70 | +0.09 | 3,526.64 | 3,509.16 | 3,531.64 | 12/31 09:41 |
-| USDTWD USD/TWD | 外匯 | 33.092 | +0.15 | 33.043 | 33.043 | 33.138 | 12/31 09:41 |
-| USDJPY USD/JPY | 外匯 | 162.317 | -0.04 | 162.378 | 162.217 | 162.454 | 12/31 09:41 |
-| USDCNH USD/CNH | 外匯 | 6.6703 | +0.18 | 6.6585 | 6.6572 | 6.6707 | 12/31 09:41 |
-| USDKRW USD/KRW | 外匯 | 1,333.290 | +0.16 | 1,331.130 | 1,330.390 | 1,335.520 | 12/31 09:41 |
-| EURUSD EUR/USD | 外匯 | 1.0597 | -0.01 | 1.0598 | 1.0595 | 1.0602 | 12/31 09:41 |
-| GBPUSD GBP/USD | 外匯 | 1.2696 | -0.03 | 1.2700 | 1.2694 | 1.2703 | 12/31 09:41 |
-| USDCAD USD/CAD | 外匯 | 1.4423 | -0.01 | 1.4425 | 1.4416 | 1.4428 | 12/31 09:41 |
-| USDSEK USD/SEK | 外匯 | 10.5897 | +0.05 | 10.5842 | 10.5809 | 10.5952 | 12/31 09:41 |
-| USDCHF USD/CHF | 外匯 | 0.8693 | +0.20 | 0.8676 | 0.8672 | 0.8693 | 12/31 09:41 |
+| ^IXIC Nasdaq | 指數 | 24,729.82 | -0.83 | 24,936.33 | 24,565.92 | 24,999.65 | 12/31 06:15 |
+| ^RUT Russell 2000 | 指數 | 2,645.17 | -1.53 | 2,686.33 | 2,634.96 | 2,685.65 | 12/31 05:30 |
+| ^VIX VIX | 指數 | 16.82 | +8.17 | 15.55 | 16.82 | 16.82 | 12/31 05:15 |
+| ^N225 日經 225 | 指數 | 61,060.46 | +0.50 | 60,755.81 | 61,060.46 | 61,060.46 | 12/30 14:45 |
+| ^HSI 恆生 | 指數 | 22,708.00 | -0.07 | 22,723.82 | 22,564.56 | 22,715.38 | 12/31 12:08 |
+| ESUSD E-mini S&P 500 期貨 | 期貨 | 7,383.25 | -0.04 | 7,386.00 | 7,380.25 | 7,393.25 | 12/31 11:35 |
+| BZUSD Brent 原油期貨（近月） | 期貨 | 87.47 | +2.29 | 85.51 | 85.30 | 87.47 | 12/31 11:45 |
+| GCUSD 黃金期貨（近月） | 期貨 | 3,580.30 | +1.22 | 3,537.00 | 3,521.60 | 3,580.30 | 12/31 11:04 |
+| XAUUSD 黃金現貨 | 現貨 | 3,564.45 | +1.07 | 3,526.64 | 3,509.16 | 3,579.56 | 12/31 14:04 |
+| USDTWD USD/TWD | 外匯 | 33.046 | +0.01 | 33.043 | 33.038 | 33.138 | 12/31 14:04 |
+| USDJPY USD/JPY | 外匯 | 162.416 | +0.02 | 162.378 | 162.211 | 162.457 | 12/31 14:04 |
+| USDCNH USD/CNH | 外匯 | 6.6691 | +0.16 | 6.6585 | 6.6566 | 6.6735 | 12/31 14:04 |
+| USDKRW USD/KRW | 外匯 | 1,324.060 | -0.67 | 1,333.040 | 1,323.250 | 1,333.040 | 12/31 14:04 |
+| EURUSD EUR/USD | 外匯 | 1.0592 | -0.06 | 1.0598 | 1.0586 | 1.0602 | 12/31 14:04 |
+| GBPUSD GBP/USD | 外匯 | 1.2697 | -0.03 | 1.2700 | 1.2687 | 1.2703 | 12/31 14:04 |
+| USDCAD USD/CAD | 外匯 | 1.4415 | -0.07 | 1.4425 | 1.4410 | 1.4430 | 12/31 14:04 |
+| USDSEK USD/SEK | 外匯 | 10.5866 | +0.02 | 10.5842 | 10.5774 | 10.5996 | 12/31 14:04 |
+| USDCHF USD/CHF | 外匯 | 0.8700 | +0.28 | 0.8676 | 0.8672 | 0.8703 | 12/31 14:04 |
 | TSM TSM | 美股 | 341.38 | -0.35 | 342.59 | 339.95 | 349.74 | 12/31 05:00 |
 | NVDA NVDA | 美股 | 136.67 | -2.46 | 140.11 | 135.24 | 140.48 | 12/31 05:00 |
 | AMD AMD | 美股 | 473.05 | -0.82 | 476.95 | 469.06 | 487.99 | 12/31 05:00 |
@@ -158,7 +158,7 @@
 | AAPL AAPL | 美股 | 339.98 | -1.00 | 343.40 | 338.12 | 343.18 | 12/31 05:00 |
 | AMZN AMZN | 美股 | 271.84 | -0.78 | 273.99 | 269.94 | 275.43 | 12/31 05:00 |
 
-美元指數 DXY（計算值，非 ICE 官方值）：106.98。由上表六組匯率依 ICE 公式計算，引用時標 [估]。
+美元指數 DXY（計算值，非 ICE 官方值）：107.02。由上表六組匯率依 ICE 公式計算，引用時標 [估]。
 
 週末與休市時段的報價時間會停在最後一筆成交；「前收」欄是前一交易日正式收盤，可作為 [收] 引用。
 
@@ -190,50 +190,52 @@
 
 | 時間（台灣） | 指標 | 重要性 | 實際 | 預期 | 前值 |
 | --- | --- | --- | --- | --- | --- |
-| 12/28 21:30 | Retail Inventories Ex Autos MoM (Nov) | Medium | -0.30 | 0.40 | 0.50 |
-| 12/28 21:30 | Wholesale Inventories MoM (Nov) | Medium | 0.20 | 0.50 | 1.10 |
 | 12/28 21:30 | Goods Trade Balance (Nov) | High | -162.70 | -146.00 | -149.68 |
+| 12/28 21:30 | Wholesale Inventories MoM (Nov) | Medium | 0.20 | 0.50 | 1.10 |
+| 12/28 21:30 | Retail Inventories Ex Autos MoM (Nov) | Medium | -0.30 | 0.40 | 0.50 |
 | 12/28 23:30 | Dallas Fed Manufacturing Index (Dec) | Medium | -1.90 | 6.50 | 6.80 |
-| 12/29 04:30 | CFTC Nasdaq 100 speculative net positions | Medium | 41.20 | — | 22.30 |
 | 12/29 04:30 | CFTC Crude Oil speculative net positions | Medium | 30.00 | — | 28.80 |
-| 12/29 04:30 | CFTC Gold Speculative net positions | Medium | 169.80 | — | 168.60 |
 | 12/29 04:30 | CFTC S&P 500 speculative net positions | Medium | -112.20 | — | -46.20 |
+| 12/29 04:30 | CFTC Gold Speculative net positions | Medium | 169.80 | — | 168.60 |
+| 12/29 04:30 | CFTC Nasdaq 100 speculative net positions | Medium | 41.20 | — | 22.30 |
 | 12/29 22:00 | S&P/Case-Shiller Home Price YoY (Oct) | Medium | 2.40 | 2.40 | 2.60 |
 | 12/30 06:00 | API Crude Oil Stock Change (Dec/25) | Medium | 8.50 | -2.10 | 2.48 |
 | 12/30 22:45 | Chicago PMI (Dec) | Medium | 53.90 | 56.60 | 57.40 |
 | 12/30 23:30 | EIA Crude Oil Stocks Change (Dec/25) | Medium | 4.96 | -0.50 | 0.83 |
 | 12/30 23:30 | EIA Gasoline Stocks Change (Dec/25) | Medium | -0.46 | 3.30 | 0.88 |
 | 12/31 03:00 | FOMC Minutes | High | — | — | — |
-| 12/31 21:30 | Continuing Jobless Claims (Dec/19) | High | — | 1,658.00 | 1,652.00 |
 | 12/31 21:30 | Initial Jobless Claims (Dec/26) | High | — | 185.00 | 181.00 |
 | 12/31 21:30 | Jobless Claims 4-Week Average (Dec/26) | High | — | 186.00 | 184.50 |
+| 12/31 21:30 | Continuing Jobless Claims (Dec/19) | High | — | 1,658.00 | 1,652.00 |
+| 01/05 04:30 | CFTC Gold Speculative net positions | Medium | — | — | 169.80 |
+| 01/05 04:30 | CFTC Crude Oil speculative net positions | Medium | — | — | 30.00 |
 | 01/05 04:30 | CFTC S&P 500 speculative net positions | Medium | — | — | -112.20 |
 | 01/05 04:30 | CFTC Nasdaq 100 speculative net positions | Medium | — | — | 41.20 |
-| 01/05 04:30 | CFTC Crude Oil speculative net positions | Medium | — | — | 30.00 |
-| 01/05 04:30 | CFTC Gold Speculative net positions | Medium | — | — | 169.80 |
-| 01/05 23:00 | ISM Manufacturing PMI (Dec) | High | — | 55.10 | 55.40 |
 | 01/05 23:00 | ISM Manufacturing Employment (Dec) | Medium | — | 54.20 | 54.20 |
 | 01/05 23:00 | JOLTs Job Openings (Nov) | High | — | 7.75 | 7.74 |
+| 01/05 23:00 | ISM Manufacturing PMI (Dec) | High | — | 55.10 | 55.40 |
 | 01/06 05:30 | API Crude Oil Stock Change (Jan/01) | Medium | — | — | 8.50 |
 | 01/06 20:00 | MBA 30-Year Mortgage Rate (Dec/25) | Medium | — | — | 7.30 |
 | 01/06 20:00 | MBA 30-Year Mortgage Rate (Jan/01) | Medium | — | — | — |
 | 01/06 21:15 | ADP Employment Change (Dec) | High | — | 45.00 | 76.00 |
 | 01/06 22:45 | S&P Global Composite PMI (Dec) | Medium | — | 51.30 | 53.70 |
-| 01/06 23:30 | EIA Gasoline Stocks Change (Jan/01) | Medium | — | — | -0.46 |
 | 01/06 23:30 | EIA Crude Oil Stocks Change (Jan/01) | Medium | — | — | 4.96 |
-| 01/07 21:30 | Imports (Nov) | Medium | — | 458.30 | 451.60 |
-| 01/07 21:30 | Jobless Claims 4-Week Average (Jan/02) | High | — | 189.00 | — |
+| 01/06 23:30 | EIA Gasoline Stocks Change (Jan/01) | Medium | — | — | -0.46 |
+| 01/07 21:30 | Continuing Jobless Claims (Dec/26) | High | — | 1,702.00 | — |
 | 01/07 21:30 | Initial Jobless Claims (Jan/02) | High | — | 193.00 | — |
 | 01/07 21:30 | Exports (Nov) | Medium | — | 325.00 | 331.40 |
+| 01/07 21:30 | Imports (Nov) | Medium | — | 458.30 | 451.60 |
+| 01/07 21:30 | Jobless Claims 4-Week Average (Jan/02) | High | — | 189.00 | — |
 | 01/07 21:30 | Balance of Trade (Nov) | Medium | — | -117.50 | -120.30 |
-| 01/07 21:30 | Continuing Jobless Claims (Dec/26) | High | — | 1,702.00 | — |
 | 01/07 23:00 | Factory Orders MoM (Nov) | Medium | — | -0.90 | 1.00 |
 | 01/07 23:00 | ISM Services PMI (Dec) | High | — | 55.30 | 55.80 |
 | 01/08 21:30 | Unemployment Rate (Dec) | High | — | 4.10 | 4.00 |
-| 01/08 21:30 | Participation Rate (Dec) | Medium | — | — | 61.80 |
+| 01/08 21:30 | Non Farm Payrolls (Dec) | High | — | 70.00 | -6.00 |
 | 01/08 21:30 | Average Hourly Earnings YoY (Dec) | Medium | — | 3.00 | 3.00 |
+| 01/08 21:30 | U-6 Unemployment Rate (Dec) | High | — | 7.60 | 7.50 |
 | 01/08 21:30 | Average Hourly Earnings MoM (Dec) | Medium | — | 0.20 | 0.20 |
-| 01/08 21:30 | Non Farm Payrolls (Dec) | High | — | — | -6.00 |
+| 01/08 21:30 | Participation Rate (Dec) | Medium | — | 61.80 | 61.80 |
+| 01/08 21:30 | Nonfarm Payrolls Private (Dec) | High | — | 60.00 | 6.00 |
 
 ## 未取得
 
