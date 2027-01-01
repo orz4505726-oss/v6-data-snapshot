@@ -1,5 +1,5 @@
 {
- "generated_at_taipei": "2027-01-01 14:39",
+ "generated_at_taipei": "2027-01-01 23:39",
  "source": "FinMind API v4（源 TWSE／TPEx／TAIFEX）",
  "errors": [],
  "taiex": {
@@ -359,7 +359,7 @@
   "yoy_pct": 63.53
  },
  "gold_spot": {
-  "time_utc": "2027-01-01 05:55:00",
+  "time_utc": "2027-01-01 13:05:00",
   "price": 3577.17
  },
  "us_quotes": [
@@ -448,7 +448,7 @@
    "prev_close": 473.05,
    "chg": -6.68,
    "chg_pct": -1.41,
-   "high": 473.74,
+   "high": 473.77,
    "low": 459.07
   },
   {
@@ -526,27 +526,27 @@
    "chg": -1.82,
    "chg_pct": -0.67,
    "high": 271.97,
-   "low": 267.48
+   "low": 267.47
   }
  ],
  "us_yields": [
   {
    "name": "美 2 年",
-   "date": "2026-12-30",
-   "value": 4.83,
-   "chg_bp": -2.0
+   "date": "2026-12-31",
+   "value": 4.98,
+   "chg_bp": 15.0
   },
   {
    "name": "美 10 年",
-   "date": "2026-12-30",
-   "value": 5.06,
-   "chg_bp": -1.0
+   "date": "2026-12-31",
+   "value": 5.21,
+   "chg_bp": 15.0
   },
   {
    "name": "美 30 年",
-   "date": "2026-12-30",
-   "value": 5.47,
-   "chg_bp": 1.0
+   "date": "2026-12-31",
+   "value": 5.59,
+   "chg_bp": 12.0
   }
  ],
  "fmp": {
@@ -705,7 +705,7 @@
     "chg_pct": -0.12289,
     "low": 162.55,
     "high": 162.864,
-    "time_taipei": "01/01 14:38"
+    "time_taipei": "01/01 23:35"
    },
    {
     "symbol": "USDCNH",
@@ -729,7 +729,7 @@
     "chg_pct": -0.4681,
     "low": 1323.2,
     "high": 1333.04,
-    "time_taipei": "01/01 14:16"
+    "time_taipei": "01/01 18:30"
    },
    {
     "symbol": "EURUSD",
@@ -765,7 +765,7 @@
     "chg_pct": 0.27314,
     "low": 1.44057,
     "high": 1.4469,
-    "time_taipei": "01/01 14:00"
+    "time_taipei": "01/01 23:00"
    },
    {
     "symbol": "USDSEK",
@@ -773,11 +773,11 @@
     "kind": "外匯",
     "price": 10.6584,
     "prev_close": 10.6584,
-    "chg": 0,
-    "chg_pct": 0,
+    "chg": -8.40393e-07,
+    "chg_pct": -7.884799e-06,
     "low": 10.6584,
     "high": 10.6584,
-    "time_taipei": "01/01 14:00"
+    "time_taipei": "01/01 23:00"
    },
    {
     "symbol": "USDCHF",
@@ -928,7 +928,7 @@
     "symbol": "AVGO",
     "next_date": "2027-03-03",
     "eps_est": 4.25,
-    "rev_est": 38519100000,
+    "rev_est": 38511420000,
     "last_date": "2026-12-09",
     "eps_actual": 3.91,
     "eps_est_last": 3.83,
@@ -938,8 +938,8 @@
    {
     "symbol": "MU",
     "next_date": "2027-03-24",
-    "eps_est": 43.38,
-    "rev_est": 68177440000,
+    "eps_est": 43.49,
+    "rev_est": 68321450000,
     "last_date": "2026-12-17",
     "eps_actual": 39.93,
     "eps_est_last": 38.51,
@@ -1143,6 +1143,16 @@
    {
     "time_taipei": "12/31 21:30",
     "sort": "2026-12-31T21:30:00+08:00",
+    "event": "Continuing Jobless Claims (Dec/19)",
+    "impact": "High",
+    "actual": 1637,
+    "estimate": 1658,
+    "previous": 1638,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "12/31 21:30",
+    "sort": "2026-12-31T21:30:00+08:00",
     "event": "Jobless Claims 4-Week Average (Dec/26)",
     "impact": "High",
     "actual": 186.25,
@@ -1161,13 +1171,23 @@
     "unit": "K"
    },
    {
-    "time_taipei": "12/31 21:30",
-    "sort": "2026-12-31T21:30:00+08:00",
-    "event": "Continuing Jobless Claims (Dec/19)",
-    "impact": "High",
-    "actual": 1637,
-    "estimate": 1658,
-    "previous": 1638,
+    "time_taipei": "01/05 04:30",
+    "sort": "2027-01-05T04:30:00+08:00",
+    "event": "CFTC Gold Speculative net positions",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": 169.8,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "01/05 04:30",
+    "sort": "2027-01-05T04:30:00+08:00",
+    "event": "CFTC S&P 500 speculative net positions",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": null,
+    "previous": -112.2,
     "unit": "K"
    },
    {
@@ -1183,31 +1203,11 @@
    {
     "time_taipei": "01/05 04:30",
     "sort": "2027-01-05T04:30:00+08:00",
-    "event": "CFTC Gold Speculative net positions",
-    "impact": "Medium",
-    "actual": null,
-    "estimate": null,
-    "previous": 169.8,
-    "unit": "K"
-   },
-   {
-    "time_taipei": "01/05 04:30",
-    "sort": "2027-01-05T04:30:00+08:00",
     "event": "CFTC Crude Oil speculative net positions",
     "impact": "Medium",
     "actual": null,
     "estimate": null,
     "previous": 30,
-    "unit": "K"
-   },
-   {
-    "time_taipei": "01/05 04:30",
-    "sort": "2027-01-05T04:30:00+08:00",
-    "event": "CFTC S&P 500 speculative net positions",
-    "impact": "Medium",
-    "actual": null,
-    "estimate": null,
-    "previous": -112.2,
     "unit": "K"
    },
    {
@@ -1223,21 +1223,21 @@
    {
     "time_taipei": "01/05 23:00",
     "sort": "2027-01-05T23:00:00+08:00",
-    "event": "ISM Manufacturing PMI (Dec)",
-    "impact": "High",
-    "actual": null,
-    "estimate": 55.1,
-    "previous": 55.4,
-    "unit": null
-   },
-   {
-    "time_taipei": "01/05 23:00",
-    "sort": "2027-01-05T23:00:00+08:00",
     "event": "ISM Manufacturing Employment (Dec)",
     "impact": "Medium",
     "actual": null,
     "estimate": 54.2,
     "previous": 54.2,
+    "unit": null
+   },
+   {
+    "time_taipei": "01/05 23:00",
+    "sort": "2027-01-05T23:00:00+08:00",
+    "event": "ISM Manufacturing PMI (Dec)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 55.1,
+    "previous": 55.4,
     "unit": null
    },
    {
@@ -1293,16 +1293,6 @@
    {
     "time_taipei": "01/06 23:30",
     "sort": "2027-01-06T23:30:00+08:00",
-    "event": "EIA Gasoline Stocks Change (Jan/01)",
-    "impact": "Medium",
-    "actual": null,
-    "estimate": null,
-    "previous": -0.463,
-    "unit": null
-   },
-   {
-    "time_taipei": "01/06 23:30",
-    "sort": "2027-01-06T23:30:00+08:00",
     "event": "EIA Crude Oil Stocks Change (Jan/01)",
     "impact": "Medium",
     "actual": null,
@@ -1311,34 +1301,24 @@
     "unit": null
    },
    {
-    "time_taipei": "01/07 21:30",
-    "sort": "2027-01-07T21:30:00+08:00",
-    "event": "Balance of Trade (Nov)",
+    "time_taipei": "01/06 23:30",
+    "sort": "2027-01-06T23:30:00+08:00",
+    "event": "EIA Gasoline Stocks Change (Jan/01)",
     "impact": "Medium",
     "actual": null,
-    "estimate": -117.5,
-    "previous": -120.3,
-    "unit": "B"
+    "estimate": null,
+    "previous": -0.463,
+    "unit": null
    },
    {
-    "time_taipei": "01/07 21:30",
-    "sort": "2027-01-07T21:30:00+08:00",
-    "event": "Jobless Claims 4-Week Average (Jan/02)",
-    "impact": "High",
-    "actual": null,
-    "estimate": 189,
-    "previous": 186.25,
-    "unit": "K"
-   },
-   {
-    "time_taipei": "01/07 21:30",
-    "sort": "2027-01-07T21:30:00+08:00",
-    "event": "Imports (Nov)",
+    "time_taipei": "01/07 06:00",
+    "sort": "2027-01-07T06:00:00+08:00",
+    "event": "Fed Bowman Speech",
     "impact": "Medium",
     "actual": null,
-    "estimate": 458.3,
-    "previous": 451.6,
-    "unit": "B"
+    "estimate": null,
+    "previous": null,
+    "unit": null
    },
    {
     "time_taipei": "01/07 21:30",
@@ -1363,12 +1343,42 @@
    {
     "time_taipei": "01/07 21:30",
     "sort": "2027-01-07T21:30:00+08:00",
+    "event": "Jobless Claims 4-Week Average (Jan/02)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 189,
+    "previous": 186.25,
+    "unit": "K"
+   },
+   {
+    "time_taipei": "01/07 21:30",
+    "sort": "2027-01-07T21:30:00+08:00",
+    "event": "Balance of Trade (Nov)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": -117.5,
+    "previous": -120.3,
+    "unit": "B"
+   },
+   {
+    "time_taipei": "01/07 21:30",
+    "sort": "2027-01-07T21:30:00+08:00",
     "event": "Initial Jobless Claims (Jan/02)",
     "impact": "High",
     "actual": null,
-    "estimate": 193,
+    "estimate": 185,
     "previous": 188,
     "unit": "K"
+   },
+   {
+    "time_taipei": "01/07 21:30",
+    "sort": "2027-01-07T21:30:00+08:00",
+    "event": "Imports (Nov)",
+    "impact": "Medium",
+    "actual": null,
+    "estimate": 458.3,
+    "previous": 451.6,
+    "unit": "B"
    },
    {
     "time_taipei": "01/07 23:00",
@@ -1393,32 +1403,12 @@
    {
     "time_taipei": "01/08 21:30",
     "sort": "2027-01-08T21:30:00+08:00",
-    "event": "Unemployment Rate (Dec)",
+    "event": "Non Farm Payrolls (Dec)",
     "impact": "High",
     "actual": null,
-    "estimate": 4.1,
-    "previous": 4,
-    "unit": "%"
-   },
-   {
-    "time_taipei": "01/08 21:30",
-    "sort": "2027-01-08T21:30:00+08:00",
-    "event": "Nonfarm Payrolls Private (Dec)",
-    "impact": "High",
-    "actual": null,
-    "estimate": 60,
-    "previous": 6,
+    "estimate": 70,
+    "previous": -6,
     "unit": "K"
-   },
-   {
-    "time_taipei": "01/08 21:30",
-    "sort": "2027-01-08T21:30:00+08:00",
-    "event": "U-6 Unemployment Rate (Dec)",
-    "impact": "High",
-    "actual": null,
-    "estimate": 7.6,
-    "previous": 7.5,
-    "unit": "%"
    },
    {
     "time_taipei": "01/08 21:30",
@@ -1453,11 +1443,31 @@
    {
     "time_taipei": "01/08 21:30",
     "sort": "2027-01-08T21:30:00+08:00",
-    "event": "Non Farm Payrolls (Dec)",
+    "event": "U-6 Unemployment Rate (Dec)",
     "impact": "High",
     "actual": null,
-    "estimate": 70,
-    "previous": -6,
+    "estimate": 7.6,
+    "previous": 7.5,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "01/08 21:30",
+    "sort": "2027-01-08T21:30:00+08:00",
+    "event": "Unemployment Rate (Dec)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 4.1,
+    "previous": 4,
+    "unit": "%"
+   },
+   {
+    "time_taipei": "01/08 21:30",
+    "sort": "2027-01-08T21:30:00+08:00",
+    "event": "Nonfarm Payrolls Private (Dec)",
+    "impact": "High",
+    "actual": null,
+    "estimate": 60,
+    "previous": 6,
     "unit": "K"
    },
    {

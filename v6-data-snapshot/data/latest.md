@@ -1,6 +1,6 @@
 # V6 籌碼與價量快照
 
-產生時間（台灣）：2027-01-01 14:39｜來源：FinMind API v4（源 TWSE／TPEx／TAIFEX）
+產生時間（台灣）：2027-01-01 23:39｜來源：FinMind API v4（源 TWSE／TPEx／TAIFEX）
 
 每個區塊各自標示資料日期；日期不是最新交易日代表該資料集尚未更新，不得當成最新資料。
 美股、殖利率、黃金、借券、月營收與 FMP 區塊為 2026-12-19 新增；FinMind 的美股資料通常在美股收盤後數小時才更新。
@@ -117,11 +117,11 @@
 
 ## 美國公債殖利率（各列自帶日期）
 
-美 2 年 4.83%（2026-12-30，日變化 -2.0 bp）｜美 10 年 5.06%（2026-12-30，日變化 -1.0 bp）｜美 30 年 5.47%（2026-12-30，日變化 +1.0 bp）
+美 2 年 4.98%（2026-12-31，日變化 +15.0 bp）｜美 10 年 5.21%（2026-12-31，日變化 +15.0 bp）｜美 30 年 5.59%（2026-12-31，日變化 +12.0 bp）
 
 ## 黃金現貨（盤中報價，非收盤）
 
-3,577.17 美元／盎司｜報價時間 2027-01-01 05:55:00（FinMind 時戳，時區以 UTC 判讀前請與其他來源核對）
+3,577.17 美元／盎司｜報價時間 2027-01-01 13:05:00（FinMind 時戳，時區以 UTC 判讀前請與其他來源核對）
 
 ## 即時報價快照（FMP；抓取當下的報價。報價時間在該市場收盤之後者即為當日收盤，否則為盤中價）
 
@@ -139,13 +139,13 @@
 | GCUSD 黃金期貨（近月） | 期貨 | 3,596.70 | +1.79 | 3,533.60 | 3,519.40 | 3,606.00 | 01/01 06:00 |
 | XAUUSD 黃金現貨 | 現貨 | 3,575.90 | +1.40 | 3,526.64 | 3,509.16 | 3,594.11 | 01/01 08:00 |
 | USDTWD USD/TWD | 外匯 | 33.147 | +0.32 | 33.043 | 33.043 | 33.160 | 01/01 08:00 |
-| USDJPY USD/JPY | 外匯 | 162.550 | -0.12 | 162.750 | 162.550 | 162.864 | 01/01 14:38 |
+| USDJPY USD/JPY | 外匯 | 162.550 | -0.12 | 162.750 | 162.550 | 162.864 | 01/01 23:35 |
 | USDCNH USD/CNH | 外匯 | 6.6670 | +0.00 | 6.6668 | 6.6670 | 6.6670 | 01/01 11:45 |
-| USDKRW USD/KRW | 外匯 | 1,326.800 | -0.47 | 1,333.040 | 1,323.200 | 1,333.040 | 01/01 14:16 |
+| USDKRW USD/KRW | 外匯 | 1,326.800 | -0.47 | 1,333.040 | 1,323.200 | 1,333.040 | 01/01 18:30 |
 | EURUSD EUR/USD | 外匯 | 1.0552 | -0.43 | 1.0598 | 1.0537 | 1.0611 | 01/01 12:29 |
 | GBPUSD GBP/USD | 外匯 | 1.2667 | -0.26 | 1.2700 | 1.2661 | 1.2727 | 01/01 08:00 |
-| USDCAD USD/CAD | 外匯 | 1.4464 | +0.27 | 1.4425 | 1.4406 | 1.4469 | 01/01 14:00 |
-| USDSEK USD/SEK | 外匯 | 10.6584 | +0.00 | 10.6584 | 10.6584 | 10.6584 | 01/01 14:00 |
+| USDCAD USD/CAD | 外匯 | 1.4464 | +0.27 | 1.4425 | 1.4406 | 1.4469 | 01/01 23:00 |
+| USDSEK USD/SEK | 外匯 | 10.6584 | -0.00 | 10.6584 | 10.6584 | 10.6584 | 01/01 23:00 |
 | USDCHF USD/CHF | 外匯 | 0.8743 | +0.04 | 0.8740 | 0.8743 | 0.8743 | 01/01 11:45 |
 | TSM TSM | 美股 | 339.09 | -0.67 | 341.38 | 336.69 | 343.03 | 01/01 05:00 |
 | NVDA NVDA | 美股 | 134.85 | -1.33 | 136.67 | 133.91 | 136.64 | 01/01 05:00 |
@@ -171,8 +171,8 @@
 | 代號 | 下次財報日 | 預估 EPS | 預估營收 | 最近一次財報日 | 實際 EPS／預估 | 實際營收／預估 |
 | --- | --- | --- | --- | --- | --- | --- |
 | NVDA | 2027-02-24 | 2.87 | 1,302.67 | 2026-11-17 | 2.68／2.49 | 1,158.44／1,092.80 |
-| AVGO | 2027-03-03 | 4.25 | 385.19 | 2026-12-09 | 3.91／3.83 | 354.42／348.89 |
-| MU | 2027-03-24 | 43.38 | 681.77 | 2026-12-17 | 39.93／38.51 | 636.13／623.07 |
+| AVGO | 2027-03-03 | 4.25 | 385.11 | 2026-12-09 | 3.91／3.83 | 354.42／348.89 |
+| MU | 2027-03-24 | 43.49 | 683.21 | 2026-12-17 | 39.93／38.51 | 636.13／623.07 |
 | AMD | 2027-02-02 | 2.90 | 170.84 | 2026-11-03 | 2.09／1.95 | 133.77／131.00 |
 | TSM | 2027-01-14 | 5.07 | 525.80 | 2026-10-15 | 4.60／4.45 | 460.60／456.67 |
 | MSFT | 2027-01-27 | 4.86 | 966.27 | 2026-10-28 | 4.89／4.72 | 922.79／906.17 |
@@ -196,38 +196,39 @@
 | 12/30 23:30 | EIA Gasoline Stocks Change (Dec/25) | Medium | -0.46 | 3.30 | 0.88 |
 | 12/30 23:30 | EIA Crude Oil Stocks Change (Dec/25) | Medium | 4.96 | -0.50 | 0.83 |
 | 12/31 03:00 | FOMC Minutes | High | — | — | — |
+| 12/31 21:30 | Continuing Jobless Claims (Dec/19) | High | 1,637.00 | 1,658.00 | 1,638.00 |
 | 12/31 21:30 | Jobless Claims 4-Week Average (Dec/26) | High | 186.25 | 186.00 | 184.50 |
 | 12/31 21:30 | Initial Jobless Claims (Dec/26) | High | 188.00 | 185.00 | 182.00 |
-| 12/31 21:30 | Continuing Jobless Claims (Dec/19) | High | 1,637.00 | 1,658.00 | 1,638.00 |
-| 01/05 04:30 | CFTC Nasdaq 100 speculative net positions | Medium | — | — | 41.20 |
 | 01/05 04:30 | CFTC Gold Speculative net positions | Medium | — | — | 169.80 |
-| 01/05 04:30 | CFTC Crude Oil speculative net positions | Medium | — | — | 30.00 |
 | 01/05 04:30 | CFTC S&P 500 speculative net positions | Medium | — | — | -112.20 |
+| 01/05 04:30 | CFTC Nasdaq 100 speculative net positions | Medium | — | — | 41.20 |
+| 01/05 04:30 | CFTC Crude Oil speculative net positions | Medium | — | — | 30.00 |
 | 01/05 23:00 | JOLTs Job Openings (Nov) | High | — | 7.75 | 7.74 |
-| 01/05 23:00 | ISM Manufacturing PMI (Dec) | High | — | 55.10 | 55.40 |
 | 01/05 23:00 | ISM Manufacturing Employment (Dec) | Medium | — | 54.20 | 54.20 |
+| 01/05 23:00 | ISM Manufacturing PMI (Dec) | High | — | 55.10 | 55.40 |
 | 01/06 05:30 | API Crude Oil Stock Change (Jan/01) | Medium | — | — | 8.50 |
 | 01/06 20:00 | MBA 30-Year Mortgage Rate (Jan/01) | Medium | — | — | — |
 | 01/06 20:00 | MBA 30-Year Mortgage Rate (Dec/25) | Medium | — | — | 7.30 |
 | 01/06 21:15 | ADP Employment Change (Dec) | High | — | 45.00 | 76.00 |
 | 01/06 22:45 | S&P Global Composite PMI (Dec) | Medium | — | 51.30 | 53.70 |
-| 01/06 23:30 | EIA Gasoline Stocks Change (Jan/01) | Medium | — | — | -0.46 |
 | 01/06 23:30 | EIA Crude Oil Stocks Change (Jan/01) | Medium | — | — | 4.96 |
-| 01/07 21:30 | Balance of Trade (Nov) | Medium | — | -117.50 | -120.30 |
-| 01/07 21:30 | Jobless Claims 4-Week Average (Jan/02) | High | — | 189.00 | 186.25 |
-| 01/07 21:30 | Imports (Nov) | Medium | — | 458.30 | 451.60 |
+| 01/06 23:30 | EIA Gasoline Stocks Change (Jan/01) | Medium | — | — | -0.46 |
+| 01/07 06:00 | Fed Bowman Speech | Medium | — | — | — |
 | 01/07 21:30 | Continuing Jobless Claims (Dec/26) | High | — | 1,702.00 | 1,637.00 |
 | 01/07 21:30 | Exports (Nov) | Medium | — | 325.00 | 331.40 |
-| 01/07 21:30 | Initial Jobless Claims (Jan/02) | High | — | 193.00 | 188.00 |
+| 01/07 21:30 | Jobless Claims 4-Week Average (Jan/02) | High | — | 189.00 | 186.25 |
+| 01/07 21:30 | Balance of Trade (Nov) | Medium | — | -117.50 | -120.30 |
+| 01/07 21:30 | Initial Jobless Claims (Jan/02) | High | — | 185.00 | 188.00 |
+| 01/07 21:30 | Imports (Nov) | Medium | — | 458.30 | 451.60 |
 | 01/07 23:00 | Factory Orders MoM (Nov) | Medium | — | -0.90 | 1.00 |
 | 01/07 23:00 | ISM Services PMI (Dec) | High | — | 55.30 | 55.80 |
-| 01/08 21:30 | Unemployment Rate (Dec) | High | — | 4.10 | 4.00 |
-| 01/08 21:30 | Nonfarm Payrolls Private (Dec) | High | — | 60.00 | 6.00 |
-| 01/08 21:30 | U-6 Unemployment Rate (Dec) | High | — | 7.60 | 7.50 |
+| 01/08 21:30 | Non Farm Payrolls (Dec) | High | — | 70.00 | -6.00 |
 | 01/08 21:30 | Average Hourly Earnings MoM (Dec) | Medium | — | 0.30 | 0.20 |
 | 01/08 21:30 | Average Hourly Earnings YoY (Dec) | Medium | — | 3.00 | 3.00 |
 | 01/08 21:30 | Participation Rate (Dec) | Medium | — | 61.80 | 61.80 |
-| 01/08 21:30 | Non Farm Payrolls (Dec) | High | — | 70.00 | -6.00 |
+| 01/08 21:30 | U-6 Unemployment Rate (Dec) | High | — | 7.60 | 7.50 |
+| 01/08 21:30 | Unemployment Rate (Dec) | High | — | 4.10 | 4.00 |
+| 01/08 21:30 | Nonfarm Payrolls Private (Dec) | High | — | 60.00 | 6.00 |
 | 01/08 23:00 | Michigan Consumer Sentiment (Jan) | High | — | 55.00 | 56.40 |
 
 ## 未取得
